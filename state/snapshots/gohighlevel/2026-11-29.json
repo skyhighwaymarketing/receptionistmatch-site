@@ -1,0 +1,88 @@
+{
+ "vendor": "GoHighLevel AI Employee",
+ "url": "https://www.gohighlevel.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/gohighlevel/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter (monthly)",
+   "price": "$97 /Month",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 42
+  },
+  {
+   "name": "Starter (annual)",
+   "price": "$970 /Year",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 43
+  },
+  {
+   "name": "Unlimited (monthly)",
+   "price": "$297 /Month",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 70
+  },
+  {
+   "name": "Unlimited (annual)",
+   "price": "$4970 /Year",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 71
+  },
+  {
+   "name": "Founder (monthly)",
+   "price": "$497 /Month",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 56
+  },
+  {
+   "name": "Founder (annual)",
+   "price": "$2970 /Year",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 57
+  },
+  {
+   "name": "Enterprise plan",
+   "price": "Speak with Our Enterprise Team",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 80
+  },
+  {
+   "name": "AI Employee Growth Plan (add-on)",
+   "price": "$50/month per sub-account",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 119
+  },
+  {
+   "name": "AI Employee Unlimited Plan (add-on)",
+   "price": "$97/month per sub-account",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 121
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has no separate price list for AI Employee. It is sold as an add-on to the platform plans: the Growth Plan is $50/month per sub-account (line 119) and the Unlimited Plan is $97/month per sub-account (line 121). The page does not say what usage either add-on includes. Annual prices are copied exactly as shown, but they look wrong: Founder is $2970/Year (line 57), which is less than Unlimited at $4970/Year (line 71), even though Founder costs more per month ($497 vs $297). The two figures may be swapped on the page. The FAQ calls the $497/mo plan 'Pro' (line 176), but its plan card calls it 'Founder' (line 55). The FAQ says Agency Starter includes 3 Sub-Accounts and Unlimited/Pro include unlimited Sub-Accounts (lines 175, 179). All plans include unlimited contacts and users (line 38). Extra usage-based charges apply for Conversation AI, Voice AI, Reviews AI, Email+SMS, and calling (lines 85-95, 110). Hidden-fee FAQ: you pay usage costs for phone numbers, SMS, emails, and premium AI usage (line 183). Billing starts automatically when the trial ends, and usage fees may apply during the trial (line 188). Plans are month-to-month with no long-term contract (line 167). Other paid add-ons listed: HIPAA compliance $297/month (line 129), Premium support $500/month (line 135), and White label mobile app $497/month (line 141), among others. Enterprise pricing is custom and not shown.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start with a FREE 14-day trial on any plan below!",
+  "line": 37
+ }
+}

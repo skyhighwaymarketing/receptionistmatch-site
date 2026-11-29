@@ -1,0 +1,64 @@
+{
+ "vendor": "Housecall Pro (AI Team / CSR AI)",
+ "url": "https://www.housecallpro.com/pricing/",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/housecall-pro/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic (annual)",
+   "price": "$59 /mo",
+   "billing": "annual",
+   "included": "1 user included",
+   "overage": "",
+   "line": 320
+  },
+  {
+   "name": "Basic (monthly)",
+   "price": "$79 /mo",
+   "billing": "monthly",
+   "included": "1 user included",
+   "overage": "",
+   "line": 321
+  },
+  {
+   "name": "Essentials (annual)",
+   "price": "$149 /mo",
+   "billing": "annual",
+   "included": "5 users included",
+   "overage": "",
+   "line": 357
+  },
+  {
+   "name": "Essentials (monthly)",
+   "price": "$189 /mo",
+   "billing": "monthly",
+   "included": "5 users included",
+   "overage": "",
+   "line": 358
+  },
+  {
+   "name": "Max (annual)",
+   "price": "$299 /mo",
+   "billing": "annual",
+   "included": "8 users included",
+   "overage": "*$35/mo per additional user",
+   "line": 394
+  },
+  {
+   "name": "Max (monthly)",
+   "price": "$329 /mo",
+   "billing": "monthly",
+   "included": "8 users included",
+   "overage": "*$35/mo per additional user",
+   "line": 395
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page names CSR AI (lines 52-54, 432-433) and AI Team (lines 41-42, 426) but gives no price for either. Its listed prices are for the general Housecall Pro plans. Per-plan savings: Basic 'Saving $20/mo' (line 319), Essentials 'Saving $40/mo' (line 356), Max 'Saving $30/mo' (line 393). The monthly figures are inferred: on lines 321, 358 and 395 the page shows the higher prices ($79, $189, $329) without labeling them monthly. Each also equals the annual price plus the stated saving. Promotional offer '50% off for 3 months' (lines 316, 353, 390): Basic $39.50 /mo (line 318), Essentials $94.50 /mo (line 355), Max $164.50 /mo (line 392). Lines 2-3 show a Cyber Monday banner offering 50% off the first 3 months. Placeholder prices '$XX /mo' appear on lines 322-323, 359-360 and 396-397. Per the FAQ (line 503), the trial gives full access to the MAX plan for 14 days. Card processing rates as low as 2.59% (line 422); FAQ (line 498): 1% fee on bank payments. Line 403 says '*$35/mo per additional user' under Max only. Line 405 lists 'Sales proposal tool ($40/mo value)' as included in Max. Prices are in USD and exclude sales tax (line 198). Franchises get customized pricing (lines 500-501).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try 14 days free. No credit card required. Cancel anytime.",
+  "line": 138
+ }
+}

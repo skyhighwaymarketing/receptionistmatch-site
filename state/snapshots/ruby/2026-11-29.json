@@ -1,0 +1,96 @@
+{
+ "vendor": "Ruby",
+ "url": "https://www.ruby.com/pricing/",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/ruby/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Virtual receptionist - 50 minutes (Great for startups)",
+   "price": "$250/month",
+   "billing": "monthly",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 167
+  },
+  {
+   "name": "Virtual receptionist - 100 minutes (Great for one-person businesses)",
+   "price": "$395/month",
+   "billing": "monthly",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 173
+  },
+  {
+   "name": "Virtual receptionist - 200 minutes (Most popular; Great for small businesses of all kinds)",
+   "price": "$720/month",
+   "billing": "monthly",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 180
+  },
+  {
+   "name": "Virtual receptionist - 500 minutes (Great for larger and growing businesses)",
+   "price": "$1,725/month",
+   "billing": "monthly",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 186
+  },
+  {
+   "name": "Live chat - 10 chats (Great for startups)",
+   "price": "$143/month",
+   "billing": "monthly",
+   "included": "10 chats per month",
+   "overage": "",
+   "line": 250
+  },
+  {
+   "name": "Live chat - 30 chats (Great for solo practices and one-person businesses)",
+   "price": "$335/month",
+   "billing": "monthly",
+   "included": "30 chats per month",
+   "overage": "",
+   "line": 256
+  },
+  {
+   "name": "Live chat - 50 chats (Most popular; Great for organizations of all kinds)",
+   "price": "$520/month",
+   "billing": "monthly",
+   "included": "50 chats per month",
+   "overage": "",
+   "line": 263
+  },
+  {
+   "name": "Bundled - 10 chats added to your virtual receptionist plan",
+   "price": "$115",
+   "billing": "monthly",
+   "included": "Up to 10 chats",
+   "overage": "",
+   "line": 91
+  },
+  {
+   "name": "Bundled - 30 chats added to your virtual receptionist plan",
+   "price": "$268",
+   "billing": "monthly",
+   "included": "Up to 30 chats",
+   "overage": "",
+   "line": 98
+  },
+  {
+   "name": "Bundled - 50 chats added to your virtual receptionist plan (Most popular)",
+   "price": "$416",
+   "billing": "monthly",
+   "included": "Up to 50 chats",
+   "overage": "",
+   "line": 106
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Bundled plans are chat add-ons priced on top of \"Your virtual receptionist plan\" and are marked \"(a 20% savings)\" (lines 91-107). Lines 288-289 say: \"you can save 20% off chat pricing by adding chat to any virtual receptionist plan.\" The bundled prices don't say /month, but each tier is listed as \"chats per month,\" so they were recorded as monthly. The page doesn't list overage rates for minutes or chats. It says larger plans are available if you talk to sales (lines 133, 215, 286). Optional AI enhancements are included in all plans at no extra cost (lines 217-218). Each plan block appears twice on the page; the line numbers are from the first time each appears.",
+ "setup_fee": {
+  "text": "There are no additional or hidden fees for activation, onboarding, setup, customization, or coverage during certain periods.",
+  "line": 137
+ },
+ "free_trial": null
+}

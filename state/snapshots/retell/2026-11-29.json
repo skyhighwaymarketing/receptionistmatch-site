@@ -1,0 +1,48 @@
+{
+ "vendor": "Retell AI",
+ "url": "https://www.retellai.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/retell/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay as you go (AI Voice Agents)",
+   "price": "$0.07-$0.31",
+   "billing": "per-minute",
+   "included": "20 Free Concurrent Calls",
+   "overage": "",
+   "line": 106
+  },
+  {
+   "name": "Pay as you go (AI Chat Agents)",
+   "price": "$0.002+",
+   "billing": "usage",
+   "included": "",
+   "overage": "",
+   "line": 108
+  },
+  {
+   "name": "Enterprise Plan (AI Voice Agents)",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 121
+  },
+  {
+   "name": "Enterprise Plan (AI Chat Agents)",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 123
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The voice price is shown per minute: \"$0.07-$0.31 / min\" on lines 106-107, and \"$0.07-$0.31/minute\" in the comparison table on line 227. The chat price is \"/ msg\" on line 109. The page says there are no platform fees, minimums or contracts (lines 732-734). The Pay-as-you-go plan includes 20 concurrent calls. Extra concurrency costs \"$8.00/Concurrency/month\" (line 579). There is also a separate Concurrency Burst option at \"+$0.10/min\" (line 462). Enterprise concurrency is described three different ways on the page: \"High Cap on Concurrent Calls\" (line 132), \"No Cap on Concurrent Calls\" (line 231), and \"custom concurrency starting at 50+ calls\" (line 752). The page has no platform setup fee. The only one-time fee listed is \"One-time $10 fee\" for Verified Phone Number (line 727), next to $10.00/Phone number/month (line 726), and it appears only in the second, duplicate subscription table. Other monthly items: Retell Phone Numbers $2.00/month (line 573), Retell SMS $20.00/month (line 576), and Knowledge Base $8.00/Knowledge Base/month (line 582). The first 10 knowledge bases are free (lines 581 and 724). Voice cost is built from components: Retell Voice Infra $0.055/minute (line 267), plus TTS, LLM and telephony. Twilio telephony is $0.015/min in the default US example (line 438), and custom telephony is free (line 434). The estimator's example total is $0.11/min (line 213). The model list in the estimator (GPT 5.5, Claude 4.6 sonnet, etc.) is not the same as the models in the detailed pricing tables (GPT 6.x, Claude 5.x). AI Quality Assurance gives the first 100 minutes free, then $0.10/min (lines 456-457). Billing is to the nearest second (line 742). The chat pricing and subscription tables appear twice on the page.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Go live in minutes with $10 in free credits. Full platform access, no commitments.",
+  "line": 105
+ }
+}

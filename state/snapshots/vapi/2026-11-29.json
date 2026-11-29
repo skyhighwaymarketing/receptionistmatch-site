@@ -1,0 +1,57 @@
+{
+ "vendor": "Vapi",
+ "url": "https://vapi.ai/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/vapi/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "No Success Package",
+   "price": "$0",
+   "billing": "usage",
+   "included": "$5 free credits to get you started; 1 included Vapi phone number; 4 concurrent calls",
+   "overage": "",
+   "line": 184
+  },
+  {
+   "name": "Vapi hosting fee (No Success Package)",
+   "price": "$0.05/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 186
+  },
+  {
+   "name": "Core",
+   "price": "$29/month",
+   "billing": "monthly",
+   "included": "5 included Vapi phone numbers; 10 concurrent calls",
+   "overage": "",
+   "line": 204
+  },
+  {
+   "name": "Premier",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "Custom number of Vapi phone numbers",
+   "overage": "",
+   "line": 244
+  }
+ ],
+ "dropped_untraced": [
+  {
+   "name": "Pro",
+   "price": "10% of Vapi hosting fee, $999/mo minimum",
+   "billing": "monthly",
+   "included": "10 included Vapi phone numbers; 30 concurrent calls",
+   "overage": "",
+   "line": 225
+  }
+ ],
+ "notes": "No Success Package: \"Pre-paid, $0.05/min Vapi hosting.\" (line 186). Core: \"Pre-paid, auto-renew\" (line 206). Pro: \"10% of Vapi hosting fee\" (lines 223-224), \"$999/mo minimum\" (line 225); the summary section also shows \"$999\" (line 61). Premier: \"Custom\", \"Direct sales only\" (lines 244-245). Every package says \"Models pass-through at cost\". No included minutes are listed, and the page says \"No minimum minutes required\" (line 181). Add-ons: HIPAA compliance $2,000 / month (line 106); Additional concurrency $10 / line / month (line 110); Additional organizations $20 / organization / month (line 114). Transport fees are charged by the provider, not Vapi (line 86): Vapi Telephony/SIP, Vapi WebSockets and Daily WebRTC are Free; Twilio Inbound $0.008 / min (line 95); Twilio Outbound $0.014 / min (line 97); Vonage $0.00814 / min (line 99); Telnyx $0.0055 / min (line 101). Example provider ranges from the calculator: Deepgram $0.0095 - $0.0099/min, OpenAI $0.0077 - $0.0452/min, ElevenLabs $0.0146 - $0.0238/min (lines 27, 30, 33). The calculator estimate for 1,000 min: hosting $50, total $82\u2013$129/mo (lines 132, 150-153). No setup fee is mentioned. The free_trial field records the $5 starting credit; the page doesn't describe a time-limited trial.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "$5 free credits to get you started",
+  "line": 189
+ }
+}

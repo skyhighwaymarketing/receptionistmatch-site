@@ -1,0 +1,59 @@
+{
+ "vendor": "Abby Connect",
+ "url": "https://www.abby.com/pricing/",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/abby-connect/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$164 per month",
+   "billing": "monthly",
+   "included": "50 Abby Minutes",
+   "overage": "Overage is billed at your plan's Abby Minute rate.",
+   "line": 89
+  },
+  {
+   "name": "Essential",
+   "price": "$329 per month",
+   "billing": "monthly",
+   "included": "100 Abby Minutes",
+   "overage": "Overage is billed at your plan's Abby Minute rate.",
+   "line": 97
+  },
+  {
+   "name": "Professional",
+   "price": "$599 per month",
+   "billing": "monthly",
+   "included": "200 Abby Minutes",
+   "overage": "Overage is billed at your plan's Abby Minute rate.",
+   "line": 105
+  },
+  {
+   "name": "Growth",
+   "price": "$1,380 per month",
+   "billing": "monthly",
+   "included": "500 Abby Minutes",
+   "overage": "Overage is billed at your plan's Abby Minute rate.",
+   "line": 114
+  },
+  {
+   "name": "Enterprise",
+   "price": "Contact Us",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 124
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The overage wording is on line 125 and again on line 160. The page never gives the actual Abby Minute rate as a dollar figure, so the overage cost per minute isn't stated. 1 human minute = 1 Abby Minute and 1 AI minute = half an Abby Minute (\"Double your Abby minutes when you choose AI\", lines 162-164, 250). Enterprise is a custom plan with no price listed. Month-to-month, no long-term contract (lines 140, 257). The prices are split over two lines on the page (for example line 89 \"$164\", line 90 \"per month\"). Price lines are given.",
+ "setup_fee": {
+  "text": "No Setup Fee",
+  "line": 126
+ },
+ "free_trial": {
+  "text": "Free Trial On Every Plan",
+  "line": 128
+ }
+}

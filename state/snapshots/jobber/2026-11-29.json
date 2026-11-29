@@ -1,0 +1,40 @@
+{
+ "vendor": "Jobber (AI Receptionist add-on)",
+ "url": "https://www.getjobber.com/pricing/",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/jobber/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Jobber AI Receptionist (add-on)",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 741
+  },
+  {
+   "name": "Plus (Includes 5 users; Receptionist included) \u2013 Monthly, no commitment list price",
+   "price": "$499/mo",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 107
+  },
+  {
+   "name": "Plus (Includes 5 users; Receptionist included) \u2013 Annual promo",
+   "price": "$280/mo",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 118
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The Receptionist add-on is listed as \"$99\" (line 741) with \"/mo\" on line 742. The page lists no included minutes or calls and no overage rates. The feature table shows Receptionist as an \"Add-on\" on Grow, Connect and Core (lines 512-514), and it is included in Plus (lines 170, 467). Plus 5-user pricing: monthly no-commitment list price $499/mo (line 107), promo $300/mo for 3 months (lines 109-110); monthly 1-year-commitment promo $220/mo for 3 months, then $439/mo (lines 113-114); annual promo $280/mo for 12 months, then $399/mo, billed annually (lines 118-120). Plus 10 users: $599/mo list. Plus 15 users: $699/mo list. Extra users cost $29/mo each. The promotion ends Nov 30, 2026 and is for new customers only (line 479). All prices are in USD and exclude sales tax.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "For 14 days you get full access to all of Jobber's features on the Grow plan\u2014no credit card required.",
+  "line": 765
+ }
+}

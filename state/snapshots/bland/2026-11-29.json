@@ -1,0 +1,40 @@
+{
+ "vendor": "Bland AI",
+ "url": "https://www.bland.ai/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/bland/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Start",
+   "price": "$0.14/min",
+   "billing": "per-minute",
+   "included": "2 credits + an inbound number ($15/mo value).",
+   "overage": "",
+   "line": 50
+  },
+  {
+   "name": "Build",
+   "price": "$0.12/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 61
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 72
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices are split across lines on the plan cards: \"$0.14\" (line 50) + \"/min\" (line 51); \"$0.12\" (line 61) + \"/min\" (line 62). The comparison table shows \"$0.14/min\" / \"$0.12/min\" / \"Custom\" (lines 92-94). Platform fees: Start \"$0 platform fee. No card required.\" (line 52); Build \"$299/month platform fee\" (line 63). Enterprise: \"Contracted to your volume.\" (line 73). Transfer time rates: Start \"$0.05/transfer min\" (line 54, table line 96); Build \"$0.04/transfer min\" (line 65, table line 97); Enterprise Custom (line 98). Limits: Start 10 concurrent / 100 calls/day / 100 hourly / 1 voice / 10 knowledge bases; Build 50 concurrent / 2,000 calls/day / 1,000 hourly / 5 voices / 50 knowledge bases; Enterprise custom concurrency, other limits unlimited (lines 99-118). Per-minute rate includes LLM, STT, and TTS with no token charges (lines 79-85, 213). Phone is billed separately, on the customer's own carrier or Bland's at pass-through cost (lines 209, 213). BYOT customers do not pay transfer fees (line 211). The page does not state a time-limited free trial. \"Try for free\" is a nav button (line 21), and the FAQ says the Start plan gives two credits plus an inbound number valued at $15/month, with no card required (line 207). No overage pricing is stated beyond the per-minute rates. No setup fee is mentioned.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try for free",
+  "line": 21
+ }
+}

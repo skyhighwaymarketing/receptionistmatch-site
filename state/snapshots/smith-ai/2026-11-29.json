@@ -1,0 +1,48 @@
+{
+ "vendor": "Smith.ai",
+ "url": "https://smith.ai/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/smith-ai/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$300 / month",
+   "billing": "monthly",
+   "included": "30 calls",
+   "overage": "$11.50/call over 30",
+   "line": 37
+  },
+  {
+   "name": "Basic",
+   "price": "$810 / month",
+   "billing": "monthly",
+   "included": "90 calls",
+   "overage": "$10.50/call over 90",
+   "line": 44
+  },
+  {
+   "name": "Pro",
+   "price": "$2,100 / month",
+   "billing": "monthly",
+   "included": "300 calls",
+   "overage": "$8.50/call over 300",
+   "line": 51
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 57
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "These plans are on the Human-first (Virtual Front Desk) tab. The page lists AI-first and Hybrid options but gives no prices for them. Enterprise: 'Ask about enterprise pricing' (line 58), 'Price adjusted based on your needs' (line 60). The page offers no free trial. It does offer a money-back guarantee: 'All plans include a 30-day money-back guarantee' (line 61). The FAQ disagrees with itself: it says 'If you decide Smith.ai isn't for you in the first two weeks, we'll refund your initial plan' (line 197) and also says to email 'within 30 days', with refunds capped at $1,000 and overage not covered (lines 198-199). Plans are month-to-month with no long-term contract (line 201). 'We offer a 10% discount for subscribing for 12 months' (line 216). Billing is per call, not per minute (line 208). Spam calls are not charged (line 68, line 206). Each plan includes free transfer destinations: Starter 1 (lines 39-40), Basic 2 (lines 46-47), Pro 10 (lines 53-54). More cost $15.00/month each (line 156). Per-call add-ons include Book appointments $1.50 (line 94), SMS/Slack notifications $0.50 (line 98), and Call recording & transcription $0.25 (line 114), among others. The first CRM integration is free, then $0.50/call for each additional CRM (lines 72-75). A blog link mentions 'The Smith.ai Free Plan' (line 343), but the pricing page does not list a free plan. The page content is repeated on lines 354-468, so the numbers above use the first time each item appears.",
+ "setup_fee": {
+  "text": "No setup fees",
+  "line": 65
+ },
+ "free_trial": null
+}

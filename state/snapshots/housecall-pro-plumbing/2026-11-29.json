@@ -1,0 +1,56 @@
+{
+ "vendor": "Housecall Pro for plumbers",
+ "url": "https://www.housecallpro.com/industries/plumbing-software/",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/housecall-pro-plumbing/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic",
+   "price": "$79 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 317
+  },
+  {
+   "name": "Essentials (Individual)",
+   "price": "$229 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 356
+  },
+  {
+   "name": "Essentials (Teams)",
+   "price": "$299 /mo",
+   "billing": "unknown",
+   "included": "5 users included",
+   "overage": "*$100/mo per additional user",
+   "line": 357
+  },
+  {
+   "name": "Max (Individual)",
+   "price": "$349 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 397
+  },
+  {
+   "name": "Max (Teams)",
+   "price": "$649 /mo",
+   "billing": "unknown",
+   "included": "8 users included",
+   "overage": "*$75/mo per additional user",
+   "line": 398
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has an Annual/Monthly billing toggle (lines 296-299, 'Save with annual') and an Individual/Teams user toggle (lines 300-302). The snapshot doesn't say which billing cycle the listed prices belong to, so billing is recorded as 'unknown'. All prices are shown as '/mo'. Individual vs Teams is inferred from the order of the prices and the user counts (1 user vs 5 or 8 users included). Basic shows $79 /mo twice (lines 317-318) with only '1 user' listed. Cyber Monday promo: 'get 50% off your first 3 months' (line 3). Discounted prices: Basic $39.50 /mo (lines 314, 316), Essentials $114.50 /mo / $149.50 /mo (lines 353, 355), Max $174.50 /mo / $324.50 /mo (lines 394, 396), each labeled '50% off for 3 months'. Placeholder '$XX /mo' values also appear. Max uses 'Book Demo' instead of 'Get Started'. No minutes or call allowances are stated. CSR AI and call answering are mentioned without prices. 'No credit card required' for the trial (line 137); the trial is also mentioned on line 476.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "We also provide a 14-day free trial so you can explore our features before committing.",
+  "line": 453
+ }
+}

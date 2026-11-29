@@ -1,0 +1,40 @@
+{
+ "vendor": "My AI Front Desk",
+ "url": "https://www.myaifrontdesk.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/my-ai-front-desk/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business-in-a-Box",
+   "price": "$99 /mo",
+   "billing": "monthly",
+   "included": "200 voice minutes / month; 100 chatbot convos \u00b7 400 SMS; 500 drafts/mo emails; 300 subs/mo website forms; 20 / day outbound calls; 1,000 monthly overage credits + auto-reload",
+   "overage": "Voice (per minute) 25 credits; SMS (per message) 4 credits; Chatbot (per conversation) 5 credits; Form Submission (per lead) 4 credits; Web Voicebot (per minute) 25 credits; 1 credit = $0.01; Auto-reload: $10 for 1,000 credits",
+   "line": 62
+  },
+  {
+   "name": "Business-in-a-Box (annual)",
+   "price": "$79/mo billed annually",
+   "billing": "annual",
+   "included": "200 voice minutes / month; 100 chatbot convos \u00b7 400 SMS; 1,000 monthly overage credits + auto-reload",
+   "overage": "Voice (per minute) 25 credits; SMS (per message) 4 credits; Chatbot (per conversation) 5 credits; Form Submission (per lead) 4 credits; Web Voicebot (per minute) 25 credits; 1 credit = $0.01; Auto-reload: $10 for 1,000 credits",
+   "line": 26
+  },
+  {
+   "name": "Partner / Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "Custom",
+   "overage": "Volume pricing (voice from 7 credits/min); Voice and Web Voicebot as low as 7 credits per minute; SMS, Chatbot, Form Submission: Custom",
+   "line": 40
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The Business-in-a-Box price is also written as \"$99\" on line 24 and \"/mo\" on line 25. The annual option is listed as \"Annually Save 20%\" (line 20). The page does not mention a setup fee. Line 15 says \"No contracts, no hidden fees\", but it does not mention a setup fee specifically. Lines 29, 402 and 416 say: \"Trial included usage and any usage charges depend on your chosen plan or agreed written offer.\" Line 418 says \"No credit card required\". Line 388 says \"Frontdesk does not offer a permanently free plan.\" Line 394 states the voice overage directly: \"each extra minute draws 25 credits ($0.25)\", and says the 1,000-credit pool \"covers about 40 more minutes\". Line 112 says \"Unused credits expire monthly.\" Line 172 says auto-reload credits \"Never expire.\" The \"Most Popular\" label on line 36 sits between the two plan blocks, so it is unclear which plan it refers to. Line 75 mentions \"all three plans\", but the page only lists two: Business-in-a-Box and Partner / Enterprise. Line 396 says \"There are no separate Starter or Pro tiers.\"",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start 7-day free trial",
+  "line": 28
+ }
+}

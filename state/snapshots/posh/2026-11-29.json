@@ -1,0 +1,72 @@
+{
+ "vendor": "Posh",
+ "url": "https://www.posh.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/posh/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Ch\u00efc",
+   "price": "$65.00",
+   "billing": "monthly",
+   "included": "0 Receptionist minutes",
+   "overage": "$2.30/ per minute",
+   "line": 71
+  },
+  {
+   "name": "Vogue",
+   "price": "$130.00",
+   "billing": "monthly",
+   "included": "50 Receptionist minutes",
+   "overage": "$2.20/ per add. minute",
+   "line": 77
+  },
+  {
+   "name": "Elegant",
+   "price": "$215.00",
+   "billing": "monthly",
+   "included": "100 Receptionist minutes",
+   "overage": "$2.15/ per add. minute",
+   "line": 83
+  },
+  {
+   "name": "Luxurious",
+   "price": "$420.00",
+   "billing": "monthly",
+   "included": "200 Receptionist minutes",
+   "overage": "$2.10/ per add. minute",
+   "line": 89
+  },
+  {
+   "name": "Prestigious",
+   "price": "$700.00",
+   "billing": "monthly",
+   "included": "350 Receptionist minutes",
+   "overage": "$2.00/ per add. minute",
+   "line": 95
+  },
+  {
+   "name": "Lavish",
+   "price": "$975.00",
+   "billing": "monthly",
+   "included": "500 Receptionist minutes",
+   "overage": "$1.95/ per add. minute",
+   "line": 101
+  },
+  {
+   "name": "Exclusive",
+   "price": "$1,900.00",
+   "billing": "monthly",
+   "included": "1000 Receptionist minutes",
+   "overage": "$1.90/ per add. minute",
+   "line": 107
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices are per month (\"Per month\", e.g. line 72). The plan lists are marked \"*Effective 1/1/26\" (lines 189, 233). Elegant is labeled \"Most popular\" (line 202), and the later plan list shows prices as \"from $X month\". The page does not mention a setup fee. It says there are no other fees: \"Are there any other fees? Nope.\" (lines 286-288). Billing is month-to-month with no long-term contract (line 292) on a true monthly cycle (line 290). Setup takes 24-48 hours (line 294). Example Chic bill: (15 minutes x $2.30) + $65 = $99.50 (line 281). Pricing for the AI-enabled plans is mentioned (line 234) but not listed on this page.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "The free trial period is good for seven days or 250 receptionist minutes, whichever comes first. ... We don't even require any credit card info.",
+  "line": 296
+ }
+}

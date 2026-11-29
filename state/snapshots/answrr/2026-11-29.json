@@ -1,0 +1,59 @@
+{
+ "vendor": "Answrr",
+ "url": "https://tryanswrr.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/answrr/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Solo",
+   "price": "$ 49",
+   "billing": "monthly",
+   "included": "250 minutes included",
+   "overage": "top-ups at $ 0.25 /min",
+   "line": 14
+  },
+  {
+   "name": "Growth",
+   "price": "$ 99",
+   "billing": "monthly",
+   "included": "700 minutes included",
+   "overage": "top-ups at $ 0.20 /min",
+   "line": 24
+  },
+  {
+   "name": "Pro",
+   "price": "$ 199",
+   "billing": "monthly",
+   "included": "1,600 minutes included",
+   "overage": "top-ups at $ 0.15 /min",
+   "line": 33
+  },
+  {
+   "name": "Agency Reseller",
+   "price": "$ 247",
+   "billing": "monthly",
+   "included": "2,000 pooled minutes",
+   "overage": "top-ups at $ 0.10 /min",
+   "line": 44
+  },
+  {
+   "name": "Agency White-Label",
+   "price": "$ 497",
+   "billing": "monthly",
+   "included": "6,000 pooled minutes",
+   "overage": "top-ups at $ 0.08 /min",
+   "line": 53
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices are followed by '/month' on the next line (lines 15, 25, 34, 45, 54). The page does not show a dollar setup fee. It says 'Setup on us.' (line 11) and every plan includes a 'Free setup call' (line 12). The page offers a free trial ('Start free trial' on line 8 and others) but doesn't say how long it lasts. Line 12 says plans differ only in minutes, top-up rate and receptionist count. Receptionist limits: Solo 3, Growth 10, Pro 25, Agency plans 100 each. Agency minutes are pooled across clients, and only the Agency plans include client portals and white-label. No annual pricing is shown. The FAQ lists rollover, cancellation and credit-card questions but doesn't show the answers.",
+ "setup_fee": {
+  "text": "Setup on us.",
+  "line": 11
+ },
+ "free_trial": {
+  "text": "Try it free. We'll set it up with you.",
+  "line": 104
+ }
+}

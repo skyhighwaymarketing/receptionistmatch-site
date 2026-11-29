@@ -1,0 +1,112 @@
+{
+ "vendor": "Nextiva",
+ "url": "https://www.nextiva.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/nextiva/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Go",
+   "price": "$ 10 /mo/user",
+   "billing": "unknown",
+   "included": "XBert, 10 free conversations",
+   "overage": "",
+   "line": 307
+  },
+  {
+   "name": "Business",
+   "price": "$ 25 /mo/user",
+   "billing": "unknown",
+   "included": "XBert, 10 free conversations",
+   "overage": "",
+   "line": 330
+  },
+  {
+   "name": "CX",
+   "price": "$ 75 /mo/user",
+   "billing": "unknown",
+   "included": "XBert, 10 free conversations",
+   "overage": "",
+   "line": 354
+  },
+  {
+   "name": "AI Front Office",
+   "price": "$500/month",
+   "billing": "monthly",
+   "included": "AI Agents conversations: 100 included; Up to 1,000 conversations a month; Team access up to 5",
+   "overage": "",
+   "line": 394
+  },
+  {
+   "name": "AI Growth",
+   "price": "$3,500/month",
+   "billing": "monthly",
+   "included": "AI Agents conversations: 1000 included; Team access up to 30 employees",
+   "overage": "Additional employees are $100 per user per month.",
+   "line": 414
+  },
+  {
+   "name": "XBert Pay as you go",
+   "price": "$1.50 per interaction",
+   "billing": "usage",
+   "included": "10 free conversations to start",
+   "overage": "",
+   "line": 529
+  },
+  {
+   "name": "XBert Premium",
+   "price": "$100 per month",
+   "billing": "monthly",
+   "included": "100 conversations included",
+   "overage": "then $0.99",
+   "line": 535
+  },
+  {
+   "name": "XBert Premium+",
+   "price": "$2,500 per month",
+   "billing": "monthly",
+   "included": "1,000 conversations included",
+   "overage": "",
+   "line": 541
+  },
+  {
+   "name": "AI Super Pack (add-on)",
+   "price": "$10 per user / month",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 450
+  },
+  {
+   "name": "AI Super Pack (add-on)",
+   "price": "$15",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 452
+  },
+  {
+   "name": "Messaging Super Pack (add-on)",
+   "price": "$20 per user / month",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 487
+  },
+  {
+   "name": "Messaging Super Pack (add-on)",
+   "price": "$25",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 489
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page doesn't show which Monthly/Annual toggle is selected for the Go, Business and CX prices (lines 299-301). Line 909 says: \"Annual pricing reflects per-user, per-month rates with annual billing. Monthly billing rates are higher.\" The add-on billing labels are my reading of the page: $10 and $20 are the lower prices, and $15 and $25 have \"Save 33%\" and \"Save 20%\" next to them (lines 453 and 490). Line 504 also lists the add-ons at \"$15/mo\" and \"$25/mo\". Line 454 says \"Billed monthly\" next to the AI Super Pack. The CX Super Pack is \"Contact us\" and is only available with CX plans (lines 511-512). Line 1 has a Cyber Week promo: \"3 months FREE on every call, text, chat, and the AI that runs them.\" On the XBert pay-as-you-go line, line 651 says \"then $1.50 ($0.99 with Premium or Premium+)\". International calling is charged at per-minute rates (lines 627-629). Toll-free is an add-on on Go, \"1 + 2,000 min\" on Business and \"3 + 10,000 min\" on CX (lines 599-601). Virtual fax and professional services are add-ons. Hardware is sold separately (line 909).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try XBert free with every plan.",
+  "line": 523
+ }
+}

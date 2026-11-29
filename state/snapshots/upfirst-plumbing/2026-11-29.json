@@ -1,0 +1,24 @@
+{
+ "vendor": "Upfirst for plumbers",
+ "url": "https://upfirst.ai/industries/plumbing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/upfirst-plumbing/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Entry-level plan (unnamed on page)",
+   "price": "$24.95 per month",
+   "billing": "monthly",
+   "included": "30 handled calls every billing cycle",
+   "overage": "$1.50 per additional call",
+   "line": 187
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "This is the plumbing industry landing page, not a full pricing page. The only price shown is in the FAQ on line 187: \"Our plans start at just $24.95 per month,\" with 30 handled calls included, $1.50 per additional call, and the option to upgrade or change plans anytime. The page doesn't name the plan or show any higher tiers. It says \"No hidden fees\" but doesn't mention a setup fee. The free trial also appears on line 166 (\"free to try for 14 days\"), and \"No credit card required\" appears on lines 98 and 205.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try Upfirst for free for 14 days.",
+  "line": 203
+ }
+}

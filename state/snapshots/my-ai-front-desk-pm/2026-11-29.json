@@ -1,0 +1,15 @@
+{
+ "vendor": "My AI Front Desk for property management",
+ "url": "https://www.myaifrontdesk.com/property-management",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/my-ai-front-desk-pm/2026-11-29.txt",
+ "published": false,
+ "plans": [],
+ "dropped_untraced": [],
+ "notes": "The snapshot shows no prices. It is the Bevado property-management landing page, not a pricing page, and never mentions the name 'My AI Front Desk'. The only pricing information is the FAQ at line 678: 'Business-in-a-Box is billed monthly with included usage. Enterprise pricing reflects your volume, integrations, and rollout. See the pricing page for plan details.' No dollar amounts, included minutes or overage rates are given, so no plan entries were recorded. Free trial: 'Try it Free' appears only as a button or link (lines 36, 136, 764). Line 676 says 'Try it Free to explore Bevado'. No trial length or terms are stated. No setup fee is mentioned. The actual pricing page must be captured to get plan prices.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try it Free",
+  "line": 36
+ }
+}

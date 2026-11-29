@@ -1,0 +1,69 @@
+{
+ "vendor": "Smith.ai AI Receptionist",
+ "url": "https://smith.ai/pricing/ai-receptionist",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/smith-ai-ai/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Free",
+   "price": "$0/mo",
+   "billing": "monthly",
+   "included": "25 calls/month",
+   "overage": "$3.00",
+   "line": 97
+  },
+  {
+   "name": "Pro ($150 tier)",
+   "price": "$150/mo",
+   "billing": "monthly",
+   "included": "75 calls/month",
+   "overage": "$2.50",
+   "line": 98
+  },
+  {
+   "name": "Pro ($270 tier)",
+   "price": "$270/mo",
+   "billing": "monthly",
+   "included": "150",
+   "overage": "$2.30",
+   "line": 99
+  },
+  {
+   "name": "Pro ($500 tier)",
+   "price": "$500/mo",
+   "billing": "monthly",
+   "included": "300",
+   "overage": "$2.17",
+   "line": 100
+  },
+  {
+   "name": "Enterprise ($500 tier)",
+   "price": "$500/mo",
+   "billing": "monthly",
+   "included": "300 calls/month",
+   "overage": "$2.17",
+   "line": 101
+  },
+  {
+   "name": "Enterprise ($800 tier)",
+   "price": "$800/mo",
+   "billing": "monthly",
+   "included": "500",
+   "overage": "$2.10",
+   "line": 102
+  },
+  {
+   "name": "Enterprise (custom tier)",
+   "price": "$1,000+",
+   "billing": "monthly",
+   "included": "1000+",
+   "overage": "Custom",
+   "line": 76
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Billing is per call, with monthly tiers. Per-call rates for the included calls (lines 130-140): Free 'Free', $2.00, $1.80, $1.67, $1.67, $1.60, Custom. Overage is the 'Extra per real call rate' (lines 141-151). The Free plan's $3.00 overage comes from that table. The page doesn't explain how a free plan charges overage. The Enterprise custom tier is listed as 'Custom' in the feature guide (line 103) and '$1,000+' on the plan card (line 76). There is no time-limited trial. Instead there is a 'Free forever' plan (line 40), and the page says 'Then go live for free' (line 34). Month-to-month with no long-term contract; cancelling requires 30 days' notice (line 255). Plan changes take effect from the next month's billing (line 258). Up to 10% of calls per billing cycle can be removed from the bill as spam, and calls from known spammers that are filtered out don't count toward the quota (line 250). A 6-month plan offers rollover calls and a lower per-call rate, but no price is given (lines 85-86). Volume discounts and custom plans are available through sales (line 264). Inconsistencies on the page: the discount for the $800 Enterprise tier is shown as -4% (lines 75, 139) but as -10% in the condensed table (line 176). The Pro discount labels -10%/-17% (lines 59-60) don't clearly match the per-call rates. Each plan includes test calls and simulated calls equal to 1x and 2x its real calls (lines 114-129). The free plan includes 'Free forever' (line 40); there is no separate setup fee mentioned. Pro includes dedicated onboarding setup (line 64), and Enterprise includes full-service setup (line 80).",
+ "setup_fee": null,
+ "free_trial": null
+}

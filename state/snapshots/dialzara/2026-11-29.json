@@ -1,0 +1,99 @@
+{
+ "vendor": "Dialzara",
+ "url": "https://www.dialzara.com/pricing",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/dialzara/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business Lite",
+   "price": "$ 29",
+   "billing": "monthly",
+   "included": "Up to 60 minutes",
+   "overage": "$0.48/min",
+   "line": 13
+  },
+  {
+   "name": "Business Pro",
+   "price": "$ 99",
+   "billing": "monthly",
+   "included": "Up to 220 minutes",
+   "overage": "$0.45/min",
+   "line": 32
+  },
+  {
+   "name": "Business Plus",
+   "price": "$ 199",
+   "billing": "monthly",
+   "included": "Up to 500 minutes",
+   "overage": "$0.40/min",
+   "line": 52
+  },
+  {
+   "name": "Business Elite",
+   "price": "$ 349",
+   "billing": "monthly",
+   "included": "Up to 1000 minutes",
+   "overage": "$0.35/min",
+   "line": 71
+  },
+  {
+   "name": "Done for You!",
+   "price": "$ 1,500 +",
+   "billing": "monthly",
+   "included": "Inquire for details",
+   "overage": "Inquire for details",
+   "line": 90
+  },
+  {
+   "name": "Outbound Starter",
+   "price": "$ 750",
+   "billing": "monthly",
+   "included": "1,500 contacts included",
+   "overage": "",
+   "line": 236
+  },
+  {
+   "name": "Outbound Growth",
+   "price": "$ 1,000",
+   "billing": "monthly",
+   "included": "2,000 contacts included",
+   "overage": "",
+   "line": 251
+  },
+  {
+   "name": "Outbound Scale",
+   "price": "$ 1,500",
+   "billing": "monthly",
+   "included": "3,000 contacts included",
+   "overage": "",
+   "line": 265
+  },
+  {
+   "name": "AI SMS Agent",
+   "price": "$19",
+   "billing": "monthly",
+   "included": "",
+   "overage": "$0.05 per AI message",
+   "line": 284
+  },
+  {
+   "name": "AI Website Chatbot (standalone)",
+   "price": "$39",
+   "billing": "monthly",
+   "included": "Standalone plan includes unlimited sessions.",
+   "overage": "",
+   "line": 293
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page's price lines show only the number, e.g. \"$ 29\". The period is on the next line (\"/month\", or \"per month\" for Done for You!). Done for You! is listed as \"Starting at $1,500 \u2014 inquire for a quote\" (line 152). Its included minutes and overage say \"Inquire for details\". Outbound plans are priced by contacts, not minutes (line 278). The page gives no outbound overage rate, and custom outbound plans are available on request (line 279). AI SMS Agent: \"/month + $0.05 per AI message\" (line 285). SMS carrier fees are passed through at $0.0083 per segment (line 286). AI Website Chatbot is \"Free with voice plans\" (line 294). Bundled with a voice plan, it includes 100 sessions/month free, then $0.15 per additional session (line 295). Line 328 says \"Prices shown are monthly. Annual pricing available.\" No annual prices are listed. All plans are no-contract and can be canceled anytime (line 329). White-label/partner pricing is custom per partner, with no price listed (line 303).",
+ "setup_fee": {
+  "text": "No setup fees.",
+  "line": 329
+ },
+ "free_trial": {
+  "text": "7-day free trial",
+  "line": 11
+ }
+}

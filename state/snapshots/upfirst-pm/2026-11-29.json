@@ -1,0 +1,21 @@
+{
+ "vendor": "Upfirst for property management",
+ "url": "https://upfirst.ai/industries/property-management",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/upfirst-pm/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starting price (plan name not given)",
+   "price": "$24.95",
+   "billing": "unknown",
+   "included": "30 calls",
+   "overage": "",
+   "line": 195
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has no pricing table. The only price is in the FAQ on line 195: \"Our service starts at just $24.95 for 30 calls ... No hidden fees, no long-term contracts.\" It doesn't give a plan name, a billing period (monthly or annual), overage charges, or any higher tiers. The page never mentions a setup fee. \"Try for free\" appears on lines 97 and 222, with \"No credit card required\" on lines 98 and 223, but the length of the trial isn't stated.",
+ "setup_fee": null,
+ "free_trial": null
+}

@@ -1,0 +1,77 @@
+{
+ "vendor": "VoiceNation",
+ "url": "https://www.voicenation.com/pricing/",
+ "checked": "2026-11-29",
+ "source": "state/snapshots/voicenation/2026-11-29.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "People Answering - 50 minutes",
+   "price": "$165/mo",
+   "billing": "monthly",
+   "included": "50 minutes",
+   "overage": "Extra minutes $2.85",
+   "line": 79
+  },
+  {
+   "name": "People Answering - 100 minutes",
+   "price": "$265/mo",
+   "billing": "monthly",
+   "included": "100 minutes",
+   "overage": "Extra minutes $2.65",
+   "line": 90
+  },
+  {
+   "name": "People Answering - 200 minutes (Most popular)",
+   "price": "$422/mo",
+   "billing": "monthly",
+   "included": "200 minutes",
+   "overage": "Extra minutes $2.39",
+   "line": 102
+  },
+  {
+   "name": "People Answering - 500 minutes",
+   "price": "$985/mo",
+   "billing": "monthly",
+   "included": "500 minutes",
+   "overage": "Extra minutes $2.09",
+   "line": 113
+  },
+  {
+   "name": "AI Answering - 50 calls",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "50 calls",
+   "overage": "Extra calls $2.39",
+   "line": 123
+  },
+  {
+   "name": "AI Answering - 100 calls (Most Popular)",
+   "price": "$199/mo",
+   "billing": "monthly",
+   "included": "100 calls",
+   "overage": "Extra calls $2.19",
+   "line": 133
+  },
+  {
+   "name": "AI Answering - 250 calls",
+   "price": "$435/mo",
+   "billing": "monthly",
+   "included": "250 calls",
+   "overage": "Extra calls $1.89",
+   "line": 142
+  },
+  {
+   "name": "AI Answering - 500 calls",
+   "price": "$775/mo",
+   "billing": "monthly",
+   "included": "500 calls",
+   "overage": "Extra calls $1.69",
+   "line": 151
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has VoiceNation's phone numbers but carries Moneypenny branding (lines 16, 61, 177, 242). Every price has an 'Original price:' label above it (e.g. line 78), but no sale or discounted price appears in the snapshot, so a discount may be missing. The page doesn't mention a setup fee or a free trial. There is no contract; cancelling needs 30 days' notice, effective from the next billing date (line 184). The page says 'No feature tiers, no upsells' (line 158). Live plans include warm transfer, bilingual answering, 24/7 service, CRM integrations, the mobile app and a free forwarding number (line 180). AI plans include 24/7 service, a reporting dashboard and human escalation (line 180). Two sales numbers appear: 866-202-0005 (line 6) and (877) 305-4386 (line 193).",
+ "setup_fee": null,
+ "free_trial": null
+}
