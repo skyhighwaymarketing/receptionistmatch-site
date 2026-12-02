@@ -66,7 +66,7 @@ Before you sign, ask each vendor four things: what counts as an emergency, who d
 - Law firms taking urgent intake calls.
 - Any business whose on-call tech doesn't reliably answer transfers.
 
-AnswerHero has the lowest live entry prices and lists call dispatching on all plans. PATLive spells out emergency dispatch on every plan. Smith.ai fits if you want to accept or reject each transfer.
+AnswerHero has the lowest live entry prices and lists call dispatching on all plans. PATLive spells out emergency dispatch on every plan. Smith.ai fits if you want to accept or reject each transfer. To see what those transfer pings and other per-call add-ons do to the monthly bill, read our [Smith.ai pricing guide](/smith-ai-pricing/).
 
 **Not for you if** your night calls are mostly booking requests and "are you open Saturday?" You'd pay live rates, like $1.89 a minute past AnswerHero's Starter plan or $2.99 on PATLive's pay-as-you-go plan, for answers software can give.
 

@@ -22,7 +22,7 @@ These are live people answering your phone. If most of your calls are booking an
 | [Ruby](https://www.ruby.com/pricing/) | $250 | $720 | $1,725 | Not stated |
 | [Continental Message Solution](https://www.continentalmessage.com/pricing/) | $150 per 28 days (100 min) | $300 per 28 days (250 min) | $575 per 28 days | Ask for your plan's rate |
 
-[Smith.ai](https://smith.ai/pricing) prices live answering by the call, not the minute: $300 a month for 30 calls, $810 for 90 calls and $2,100 for 300 calls, with $11.50 for each extra call on the starter plan.
+[Smith.ai](https://smith.ai/pricing) prices live answering by the call, not the minute: $300 a month for 30 calls, $810 for 90 calls and $2,100 for 300 calls, with $11.50 for each extra call on the starter plan. To see which Smith.ai plan is cheapest at your call count and what its add-ons cost, read our [Smith.ai pricing breakdown](/smith-ai-pricing/).
 
 ## What that works out to per minute
 

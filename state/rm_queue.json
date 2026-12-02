@@ -129,7 +129,7 @@
    "slug": "smith-ai-pricing",
    "keyword": "smith.ai pricing",
    "type": "pricing",
-   "status": "ready",
+   "status": "published",
    "gate": "passed",
    "gate_note": "2026-11-24 BF57: Google 140 KD12 (+ 'smith ai cost' 30, 'smith.ai alternatives' 30), Bing 10; top 10 = review/affiliate sites and competitor comparison pages (appscribed, allisonvoice, myaifrontdesk blog, trtc, aurionx, peakaiagency, ody, pulseai); no page that works the bill out from Smith.ai's own plans. Distinct from ai-receptionist-cost (one row there). Data: ~/blog-analytics/state/rm_topic_fill_2026-11-24/.",
    "angle": "What Smith.ai actually costs, from its own pricing pages: every AI Receptionist and Virtual Receptionist (live) plan, what counts as a call, what is included, the per-call overage, and setup or add-on fees. Work the monthly bill at 25, 75 and 200 calls for both products. Then who Smith.ai fits (needs live backup, legal or high-value calls) and where a cheaper option does the same job: compare 2-3 AI and live alternatives at the same call counts from their own pages. No ranking by payout.",
@@ -141,7 +141,8 @@
     "goodcall",
     "my-ai-front-desk",
     "answrr"
-   ]
+   ],
+   "published": "2026-12-02"
   },
   {
    "slug": "legal-answering-service",
