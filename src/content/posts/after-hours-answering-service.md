@@ -63,7 +63,7 @@ Before you sign, ask each vendor four things: what counts as an emergency, who d
 
 - HVAC and plumbing shops where someone has to judge whether a no-heat call is worth a truck roll. See our [HVAC answering service guide](/hvac-answering-service/).
 - Dental and medical offices whose night callers are in pain or scared.
-- Law firms taking urgent intake calls.
+- Law firms taking urgent intake calls. Law firms can compare intake scripts, Spanish coverage and per-minute rounding in our [legal answering service guide](/legal-answering-service/).
 - Any business whose on-call tech doesn't reliably answer transfers.
 
 AnswerHero has the lowest live entry prices and lists call dispatching on all plans. PATLive spells out emergency dispatch on every plan. Smith.ai fits if you want to accept or reject each transfer. To see what those transfer pings and other per-call add-ons do to the monthly bill, read our [Smith.ai pricing guide](/smith-ai-pricing/).

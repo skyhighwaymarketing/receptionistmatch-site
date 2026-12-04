@@ -45,7 +45,7 @@ Two pages don't list languages at all: [Smith.ai's AI Receptionist](https://smit
 
 **Smith.ai** is the one that charges. A dedicated Spanish line costs $1.00 per call, and every call on it goes to a fully bilingual receptionist. On the $300 Starter plan with 30 calls, that's about $30 more, or about $330 a month.
 
-**Who it's for:** law firms taking intake, dental and medical offices, and HVAC or plumbing shops where a Spanish-speaking caller has an emergency. A person can calm someone down and decide what's urgent.
+**Who it's for:** law firms taking intake, dental and medical offices, and HVAC or plumbing shops where a Spanish-speaking caller has an emergency. A person can calm someone down and decide what's urgent. Law firms that need intake in English and Spanish can compare the legal options in our [legal answering service guide](/legal-answering-service/).
 
 **Not for you if** most of your Spanish calls are hours, prices and booking. You'd pay live rates, like PATLive's $2.29 extra minute, for answers software gives. For per-minute math on every plan, see [answering service cost](/answering-service-cost/).
 

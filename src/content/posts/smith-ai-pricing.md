@@ -73,7 +73,7 @@ At 75 live calls, Starter plus 45 extra calls is about $817.50, so Basic is the 
 
 ## Who Smith.ai fits
 
-- **Law firms.** Clio integration, conflict checks, collect calls and payment collection are all on the price list.
+- **Law firms.** Clio integration, conflict checks, collect calls and payment collection are all on the price list. To compare Smith.ai with legal specialists like LEX Reception and Answering Legal, see our [legal answering service guide](/legal-answering-service/).
 - **High-value leads.** If one missed client is worth more than a month of fees, per-call pricing with intake is easy to justify.
 - **You want a person behind the AI.** Upfirst, for example, transfers callers to you or your team. Smith.ai's AI can hand off to its own staff. Compare others in [AI phone answering services with live backup](/ai-phone-answering-service/).
 - **Long calls.** Per-call billing doesn't punish a 10-minute intake.

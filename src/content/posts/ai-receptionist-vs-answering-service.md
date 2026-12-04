@@ -34,7 +34,7 @@ Prices come from each vendor's own pricing page, checked November 11, 2026.
 - You miss calls because you're on a job, not because callers need a person.
 - Your budget is under $100 a month. See [how much an AI receptionist costs](/ai-receptionist-cost/).
 
-**Not for you if** a wrong answer is expensive, like emergency triage or legal intake, unless it passes those calls to a person.
+**Not for you if** a wrong answer is expensive, like emergency triage or legal intake, unless it passes those calls to a person. Law firms weighing an AI receptionist against live intake can see both side by side in our [legal answering service guide](/legal-answering-service/).
 
 ## Choose a live answering service if
 
