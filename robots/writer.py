@@ -89,18 +89,19 @@ def item_vendors(item):
 
 
 def earners(item):
-    """Vendors this post grounds on that pay us or have a pending application (vendors.json "affiliate")."""
-    return [s for s in item_vendors(item) if s in honesty.G and honesty.G[s]["v"].get("affiliate") in ("approved", "pending")]
+    """Vendors this post grounds on that pay us today (vendors.json "affiliate": "approved").
+    Pending applications do NOT count (Michael 2026-12-04: "only write for what we have affiliates for")."""
+    return [s for s in item_vendors(item) if s in honesty.G and honesty.G[s]["v"].get("affiliate") == "approved"]
 
 
 def pick(queue):
     # Money gate (Michael 2026-11-13, "Yes, do all three"): no post is written unless at least one vendor
-    # it grounds on can pay us (approved or pending). Payout still never decides the ranking INSIDE a post.
+    # it grounds on pays us today (approved only since 2026-12-04). Payout still never decides the ranking INSIDE a post.
     for item in queue["items"]:
         if item.get("status") == "ready" and item.get("gate") == "passed" \
                 and not os.path.exists(os.path.join(POSTS, item["slug"] + ".md")):
             if not earners(item):
-                print(f"money gate: skip {item['slug']} (no vendor in its grounding has an affiliate program)")
+                print(f"money gate: skip {item['slug']} (no vendor in its grounding has an APPROVED affiliate program)")
                 continue
             return item
     return None
