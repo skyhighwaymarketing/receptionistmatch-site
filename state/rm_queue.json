@@ -1,5 +1,5 @@
 {
- "_note": "Writer queue (robots/writer.py). The robot writes only status=ready + gate=passed. The desk passes the gate by hand (0c.1): log Bing 13-wk volume + top-10 owners in ~/blog-analytics/state/rm_top10_owners_*.md, then set gate=passed. vendors = snapshot slugs to ground on (blank = all). One post per search; check existing slugs first. MONEY GATE (2026-11-13): the writer skips a ready item unless a vendor it grounds on has affiliate approved/pending in vendors.json. Ready items are ordered by earning power.",
+ "_note": "Writer queue (robots/writer.py). The robot writes only status=ready + gate=passed. The desk passes the gate by hand (0c.1): log Bing 13-wk volume + top-10 owners in ~/blog-analytics/state/rm_top10_owners_*.md, then set gate=passed. vendors = snapshot slugs to ground on (blank = all). One post per search; check existing slugs first. MONEY GATE (2026-11-13; APPROVED ONLY since 2026-12-04, rcm-site#22): the writer skips a ready item unless a vendor it grounds on has affiliate approved in vendors.json. Ready items are ordered by earning power.",
  "items": [
   {
    "slug": "ai-receptionist-free-trial",
@@ -167,6 +167,38 @@
     "my-ai-front-desk"
    ],
    "published": "2026-12-04"
+  },
+  {
+   "slug": "gohighlevel-ai-receptionist-pricing",
+   "keyword": "gohighlevel ai employee pricing",
+   "type": "pricing",
+   "status": "ready",
+   "gate": "passed",
+   "gate_note": "2026-12-06 BF58 GATE PASSED (Michael 'Yes, queue GHL topics'; GHL = only approved affiliate): cluster gohighlevel ai employee pricing 30 KD0 + voice ai pricing 30 KD0 + ai receptionist 40 KD8 + voice ai 50 KD13 + ai employee 40 KD7, Bing 10-20; parent 'gohighlevel pricing' 5,400 KD11 (Bing 160). Top 10 = GHL agency affiliates and YouTube aimed at agencies; no page prices it for a local business owner who only wants the phone answered. Grounding: GHL pricing page (plans $97/$297/$497, AI Employee add-ons) + new snapshot of GHL's AI product pricing help article. DataForSEO Google US + Bing 13wk, 2026-12-06 BF58; files ~/blog-analytics/state/rm_topic_fill_2026-12-06/, log ~/blog-analytics/state/rm_top10_owners_2026-12-06.md",
+   "angle": "What a local business actually pays to use GoHighLevel's AI Employee (Voice AI) as its receptionist, from GoHighLevel's own pricing page and its AI product pricing article: the HighLevel plan you need first, the AI Employee plan (Growth or Unlimited), what each includes for Voice AI, and the pay-per-use rates once an allowance runs out. Work the monthly bill at 100, 300 and 1,000 call minutes. Be plain that HighLevel is built for agencies, so many owners get it through an agency that resells it, and say what that changes. Then who it fits (you also want the CRM, booking, texting and reviews in one place) and who it does NOT fit (you only want calls answered: compare 2 simpler AI receptionists at the same minutes from their own pages). No ranking by payout.",
+   "vendors": [
+    "gohighlevel",
+    "gohighlevel-ai-pricing",
+    "my-ai-front-desk",
+    "upfirst"
+   ]
+  },
+  {
+   "slug": "missed-call-text-back",
+   "keyword": "missed call text back",
+   "type": "pillar",
+   "status": "ready",
+   "gate": "passed",
+   "gate_note": "2026-12-06 BF58 GATE PASSED (Michael 'Yes, queue GHL topics'): Google 480 KD9 (CPC $19), Bing 20. Top 10 = SaaS feature pages, GHL agency playbooks (pintox, responsebird, ghlstars), Kixie templates, a Reddit thread; no neutral page on when text-back is enough versus answering the call. Grounding: new snapshot of GHL's official missed call text back help article + vendors whose snapshots mention missed-call texting (Nextiva, Smith.ai AI, My AI Front Desk, Upfirst). DataForSEO Google US + Bing 13wk, 2026-12-06 BF58; files ~/blog-analytics/state/rm_topic_fill_2026-12-06/, log ~/blog-analytics/state/rm_top10_owners_2026-12-06.md",
+   "angle": "Missed call text back, answer first: an automatic text sent to anyone whose call you miss, so the caller is not lost to the next business on the list. Explain how it works (call forwarding or a tracked number, the trigger, the message), what it can and cannot do (it does not answer the call, qualify an emergency or book a job unless someone replies), and the honest limits (callers who hang up and dial a competitor, landlines that cannot get texts, texting consent and A2P 10DLC registration). Then when text-back alone is enough, when you want an AI receptionist that answers and texts, and when you need a live answering service. Show who offers it from each vendor's own page: GoHighLevel's missed call text back setup, and the AI receptionists whose pages mention missed-call texting. Who it is NOT for: emergency trades where a 2 a.m. caller needs a person now (link /after-hours-answering-service/). No ranking by payout.",
+   "vendors": [
+    "gohighlevel",
+    "gohighlevel-missed-call",
+    "nextiva",
+    "smith-ai-ai",
+    "my-ai-front-desk",
+    "upfirst"
+   ]
   },
   {
    "slug": "answering-service-for-plumbers",
