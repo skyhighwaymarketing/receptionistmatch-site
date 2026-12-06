@@ -366,6 +366,26 @@
    "affiliate": "none",
    "payout": null,
    "industry": "plumbing"
+  },
+  {
+   "slug": "gohighlevel-ai-pricing",
+   "name": "GoHighLevel AI Employee and Voice AI pricing",
+   "host": "help.gohighlevel.com",
+   "pricingUrl": "https://help.gohighlevel.com/support/solutions/articles/155000006652-ai-product-pricing",
+   "kind": "ai",
+   "affiliate": "none",
+   "payout": null,
+   "industry": "ghl-ai-pricing"
+  },
+  {
+   "slug": "gohighlevel-missed-call",
+   "name": "GoHighLevel missed call text back",
+   "host": "help.gohighlevel.com",
+   "pricingUrl": "https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature",
+   "kind": "ai",
+   "affiliate": "none",
+   "payout": null,
+   "industry": "ghl-missed-call"
   }
  ]
 }
