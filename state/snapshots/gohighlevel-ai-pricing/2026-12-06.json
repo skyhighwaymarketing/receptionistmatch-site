@@ -1,0 +1,141 @@
+{
+ "vendor": "GoHighLevel AI Employee and Voice AI pricing",
+ "url": "https://help.gohighlevel.com/support/solutions/articles/155000006652-ai-product-pricing",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/gohighlevel-ai-pricing/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "AI Employee Starter",
+   "price": "$20/month",
+   "billing": "monthly",
+   "included": "Voice AI: Not included; Pay-per-use",
+   "overage": "Voice AI and other AI agents billed separately at applicable pay-per-use rates",
+   "line": 203
+  },
+  {
+   "name": "AI Employee Growth",
+   "price": "$50/month",
+   "billing": "monthly",
+   "included": "100 AI Agent minutes/month",
+   "overage": "Additional usage paused by default; with Extra Usage enabled, billed at applicable pay-per-use rates",
+   "line": 209
+  },
+  {
+   "name": "AI Employee Unlimited",
+   "price": "$97/month",
+   "billing": "monthly",
+   "included": "Unlimited, subject to fair use",
+   "overage": "Additional usage is billed at the applicable pay-per-use rates (Extra Usage)",
+   "line": 214
+  },
+  {
+   "name": "Voice AI Pay-Per-Use \u2013 Voice Engine (May 20, 2026 onward)",
+   "price": "$0.045/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 680
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 Google Gemini 3.8 Live",
+   "price": "$0.10/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 609
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 Google Gemini 3.1 Flash Live Preview",
+   "price": "$0.10/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 612
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 OpenAI GPT Realtime 2.1",
+   "price": "$0.20/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 615
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 OpenAI GPT Realtime 2",
+   "price": "$0.20/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 618
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 OpenAI GPT Live 1",
+   "price": "$0.12/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 621
+  },
+  {
+   "name": "Voice AI TTS \u2013 OpenAI TTS-1, GPT-4o Mini TTS",
+   "price": "$0.015/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 688
+  },
+  {
+   "name": "Voice AI TTS \u2013 Cartesia Sonic 3, Sonic 3 Latest",
+   "price": "$0.015/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 691
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs Flash V2.5, Flash V2",
+   "price": "$0.035/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 694
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs Multilingual V2",
+   "price": "$0.05/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 697
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs V3",
+   "price": "$0.17/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 700
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs V4",
+   "price": "$0.17/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 703
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs V4 Turbo",
+   "price": "$0.07/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 706
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Page modified Fri, 4 Dec, 2026 (line 30). Starter ($20/mo) is only for agencies on the $497 Founder plan (line 119/203). Phone System charges apply on top of every plan (lines 200, 596). On top of the per-minute charges, traditional Voice AI also bills LLM tokens: cost = minutes \u00d7 (Voice Engine + TTS) + LLM token cost + phone charges (line 640). Voice AI external LLM table lists Anthropic 'Claude 4.5 Sonnet' twice at different prices: $3.00 (line 744) and $1.00 (line 750). Discrepancy: glossary line 1016 says Phone System charges apply 'even when Voice AI Inbound is covered by AI Employee Unlimited', but the Unlimited row elsewhere says only 'Unlimited, subject to fair use' and does not limit it to inbound calls. Growth's 100 Voice AI minutes cover inbound, outbound and widget use combined (line 1033). Voice AI Prompt Optimizer: Growth includes 100 minutes/month, Unlimited is unlimited under fair use, and extra use is billed at Voice AI rates. The page names the same product 'Flow Agents', 'Agent Studio' and 'Agent Studio (Flow Builder)', and it is pay-per-use on all plans. The only free usage mentioned is Managed Agents: 30 free test runs/month (line 955). This is a testing allowance, not a free trial. Page warns pricing may change; confirm in-app (line 36).",
+ "setup_fee": null,
+ "free_trial": null
+}
