@@ -1,0 +1,72 @@
+{
+ "vendor": "Jobber (AI Receptionist add-on)",
+ "url": "https://www.getjobber.com/pricing/",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/jobber/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Receptionist (add-on)",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 420
+  },
+  {
+   "name": "Grow",
+   "price": "$199/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 83
+  },
+  {
+   "name": "Grow",
+   "price": "$149/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 85
+  },
+  {
+   "name": "Connect",
+   "price": "$139/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 100
+  },
+  {
+   "name": "Connect",
+   "price": "$99/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 102
+  },
+  {
+   "name": "Core",
+   "price": "$49/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 116
+  },
+  {
+   "name": "Core",
+   "price": "$29/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 118
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Receptionist is a paid add-on listed at $99/mo (line 420). It is marked 'Add-on' on the Grow, Connect and Core plans (lines 166-168), so a base plan is also needed. The page states no included call or minute allowance and no overage rates for Receptionist. The 14-day free trial does not cover paid add-ons, so Receptionist is not part of the trial. Base plans show two prices each with 'Applied: Annual' and 'Billed annually' (lines 80, 88). The lower price is the annual prepaid rate. The page does not say what the higher price is, but it is likely the monthly-billing rate, so its billing is recorded as unknown. No price is shown for the Plus plan. All prices are in USD and exclude sales tax (line 131). Card processing is 2.9% + 30\u00a2, Tap to Pay is 2.7% + 30\u00a2, ACH is 1%, and instant payouts cost an extra 1%. No setup fee is mentioned. White glove onboarding is listed only as a '$599 Value', not as a fee.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "For 14 days you get full access to all of Jobber's features on the Plus plan, with the exception of paid add-ons\u2014no credit card required.",
+  "line": 443
+ }
+}

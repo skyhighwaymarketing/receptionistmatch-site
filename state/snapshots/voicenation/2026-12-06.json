@@ -1,0 +1,77 @@
+{
+ "vendor": "VoiceNation",
+ "url": "https://www.voicenation.com/pricing/",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/voicenation/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "People Answering - 50 minutes (Great for startups)",
+   "price": "$165/mo",
+   "billing": "monthly",
+   "included": "50 minutes",
+   "overage": "Extra minutes $2.85",
+   "line": 79
+  },
+  {
+   "name": "People Answering - 100 minutes (Great for sole traders)",
+   "price": "$265/mo",
+   "billing": "monthly",
+   "included": "100 minutes",
+   "overage": "Extra minutes $2.65",
+   "line": 90
+  },
+  {
+   "name": "People Answering - 250 minutes (Great for small businesses, Most popular)",
+   "price": "$555/mo",
+   "billing": "monthly",
+   "included": "250 minutes",
+   "overage": "Extra minutes $2.39",
+   "line": 102
+  },
+  {
+   "name": "People Answering - 500 minutes (Great for growing teams)",
+   "price": "$985/mo",
+   "billing": "monthly",
+   "included": "500 minutes",
+   "overage": "Extra minutes $2.09",
+   "line": 113
+  },
+  {
+   "name": "AI Answering - 50 calls",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "50 calls",
+   "overage": "Extra calls $2.39",
+   "line": 123
+  },
+  {
+   "name": "AI Answering - 100 calls (Most Popular)",
+   "price": "$199/mo",
+   "billing": "monthly",
+   "included": "100 calls",
+   "overage": "Extra calls $2.19",
+   "line": 133
+  },
+  {
+   "name": "AI Answering - 250 calls",
+   "price": "$435/mo",
+   "billing": "monthly",
+   "included": "250 calls",
+   "overage": "Extra calls $1.89",
+   "line": 142
+  },
+  {
+   "name": "AI Answering - 500 calls",
+   "price": "$775/mo",
+   "billing": "monthly",
+   "included": "500 calls",
+   "overage": "Extra calls $1.69",
+   "line": 151
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The snapshot was provided as VoiceNation's pricing page, but all content is branded Moneypenny (e.g., lines 16, 177, 242). Every listed price follows an \"Original price:\" label (e.g., lines 78, 122), so a discounted or current price may be shown on the live page but is not in the snapshot; prices are recorded as shown. No contract; 30 days' notice needed to cancel, effective from the next billing date (line 184). FAQ (line 178) confirms live plans $165-$985/mo and AI plans $99-$775/mo; overage ranges $2.09-$2.85/min live and $1.69-$2.39/call AI (line 182). \"No feature tiers, no upsells - everything's included from day one\" (line 158). Free forwarding number included (line 168). No setup fee or free trial mentioned.",
+ "setup_fee": null,
+ "free_trial": null
+}

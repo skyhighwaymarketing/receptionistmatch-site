@@ -1,0 +1,85 @@
+{
+ "vendor": "LEX Reception",
+ "url": "https://www.lexreception.com/plans",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/lex-reception/2026-12-06.txt",
+ "published": false,
+ "plans": [],
+ "dropped_untraced": [
+  {
+   "name": "Initio",
+   "price": "",
+   "billing": "monthly",
+   "included": "150 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Utilitas",
+   "price": "",
+   "billing": "monthly",
+   "included": "300 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Pactum",
+   "price": "",
+   "billing": "monthly",
+   "included": "500 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Amplio",
+   "price": "",
+   "billing": "monthly",
+   "included": "750 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Ordo",
+   "price": "",
+   "billing": "monthly",
+   "included": "950 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Validus",
+   "price": "",
+   "billing": "monthly",
+   "included": "1,250 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Magnus",
+   "price": "",
+   "billing": "monthly",
+   "included": "1,500 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Consilium",
+   "price": "",
+   "billing": "monthly",
+   "included": "2,000 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Universum",
+   "price": "",
+   "billing": "monthly",
+   "included": "2,500 minutes",
+   "overage": "",
+   "line": 0
+  }
+ ],
+ "notes": "The snapshot gives no dollar price, overage rate, or setup fee for any plan, so price and overage are left blank (line 0). The FAQ (line 186) says each plan shows its monthly price, setup fee and per-minute rate for extra minutes, but none of those figures appear in this snapshot. They may load dynamically. Plan names and included minutes are on lines 13-55. Calls per day: Initio 0\u20133 (line 15), Utilitas 3\u20137 (line 21), Pactum 7\u201310 (line 26), Amplio 11\u201315 (line 31), Ordo 15\u201319 (line 36), Validus 19\u201324 (line 41), Magnus 24\u201331 (line 46), Consilium 31\u201339 (line 51), Universum 39\u201347 (line 56). Billing is marked 'monthly' because of line 188: 'Plans are billed monthly'. Line 59: 'All interactions are rounded up to the nearest minute and billed in 1-minute increments.' Line 179: no charge to change plans. Add-ons: call transcription 'Only $30 per month.' (line 141); international transfers have 'Tiered, transparent pricing' but no amounts are given (line 139). Line 128: 'Your first 30 calls under 30 seconds each month are screened for free.' The page doesn't mention a free trial or a setup fee amount.",
+ "setup_fee": null,
+ "free_trial": null
+}

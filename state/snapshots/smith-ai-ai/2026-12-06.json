@@ -1,0 +1,69 @@
+{
+ "vendor": "Smith.ai AI Receptionist",
+ "url": "https://smith.ai/pricing/ai-receptionist",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/smith-ai-ai/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic",
+   "price": "$50/mo",
+   "billing": "monthly",
+   "included": "25 calls/month",
+   "overage": "$3.00 extra per real call",
+   "line": 39
+  },
+  {
+   "name": "Pro ($150 tier)",
+   "price": "$150",
+   "billing": "monthly",
+   "included": "75 calls/month",
+   "overage": "$2.50 extra per real call",
+   "line": 56
+  },
+  {
+   "name": "Pro ($270 tier)",
+   "price": "$270 -10%",
+   "billing": "monthly",
+   "included": "150 real calls /mo",
+   "overage": "$2.30 extra per real call",
+   "line": 57
+  },
+  {
+   "name": "Pro ($500 tier)",
+   "price": "$500 -17%",
+   "billing": "monthly",
+   "included": "300 real calls /mo",
+   "overage": "$2.17 extra per real call",
+   "line": 58
+  },
+  {
+   "name": "Custom ($500 tier)",
+   "price": "$500",
+   "billing": "monthly",
+   "included": "300 calls/month",
+   "overage": "$2.17 extra per real call",
+   "line": 71
+  },
+  {
+   "name": "Custom ($800 tier)",
+   "price": "$800 -4%",
+   "billing": "monthly",
+   "included": "500 real calls /mo",
+   "overage": "$2.10 extra per real call",
+   "line": 72
+  },
+  {
+   "name": "Custom ($1,000+ tier)",
+   "price": "$1,000+",
+   "billing": "monthly",
+   "included": "1000+ real calls /mo",
+   "overage": "Custom",
+   "line": 73
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page offers no free trial. Basic has a \"30-day money-back guarantee\" (line 38). The page also gives a per-call rate for each tier: Basic $2.00, Pro $2.00/$1.80/$1.67, and Custom $1.67/$1.60/Custom (lines 124-134). Included real-call counts for the higher tiers come from the feature table (lines 100-107), and extra per-call rates come from lines 135-145. \"Dedicated onboarding setup (from $270/month)\" (line 482) is listed as a feature, not a setup fee. Service is month-to-month with no long-term contract, and cancelling takes 30 days' notice (line 249). Customers can remove up to 10% of calls from their bill for spam (line 244). Plan changes are billed from the next month (line 252). The page shows test and simulated call allowances for each tier. Conflict: the duplicate mobile table (lines 168-170) shows \"500\" with \"-10%\" for the $800 Custom tier, but line 72 shows \"-4%\".",
+ "setup_fee": null,
+ "free_trial": null
+}

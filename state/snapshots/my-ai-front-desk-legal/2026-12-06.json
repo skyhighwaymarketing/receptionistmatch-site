@@ -1,0 +1,15 @@
+{
+ "vendor": "My AI Front Desk for law firms",
+ "url": "https://www.myaifrontdesk.com/industries-we-serve/legal",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/my-ai-front-desk-legal/2026-12-06.txt",
+ "published": false,
+ "plans": [],
+ "dropped_untraced": [],
+ "notes": "This is the law-firm landing page, not a pricing table. It lists no plan names, prices, included minutes or overage rates. Related free/trial wording: 'Start for Free' (lines 10, 109), 'Try Frontdesk free' (line 102), 'No credit card required' (lines 103, 113), 'Cancel anytime' (lines 105, 117), 'Create your account for free.' (line 107). The dollar figures on the page ($8,500 avg case value on line 31, $102,000 lost annually on line 39, $95,000 settlement on lines 65 and 80) are marketing claims, not product prices. No setup fee is mentioned. 'Pricing' shows up only as a navigation link (lines 5, 275).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Trial included usage and any usage charges depend on your chosen plan or agreed written offer. Review trial and cancellation terms",
+  "line": 111
+ }
+}

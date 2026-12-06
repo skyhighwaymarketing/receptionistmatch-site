@@ -1,0 +1,128 @@
+{
+ "vendor": "Ruby",
+ "url": "https://www.ruby.com/pricing/",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/ruby/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Virtual receptionist 50 minutes (Great for startups) - set A",
+   "price": "$255/month",
+   "billing": "monthly",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 167
+  },
+  {
+   "name": "Virtual receptionist 100 minutes (Great for one-person businesses) - set A",
+   "price": "$405/month",
+   "billing": "monthly",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 173
+  },
+  {
+   "name": "Virtual receptionist 200 minutes (Most popular) - set A",
+   "price": "$740/month",
+   "billing": "monthly",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 180
+  },
+  {
+   "name": "Virtual receptionist 500 minutes (Great for larger and growing businesses) - set A",
+   "price": "$1,770/month",
+   "billing": "monthly",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 186
+  },
+  {
+   "name": "Virtual receptionist 50 minutes (Great for startups) - set B",
+   "price": "$250/month",
+   "billing": "unknown",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 192
+  },
+  {
+   "name": "Virtual receptionist 100 minutes (Great for one-person businesses) - set B",
+   "price": "$395/month",
+   "billing": "unknown",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 198
+  },
+  {
+   "name": "Virtual receptionist 200 minutes - set B",
+   "price": "$720/month",
+   "billing": "unknown",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 204
+  },
+  {
+   "name": "Virtual receptionist 500 minutes - set B",
+   "price": "$1,725/month",
+   "billing": "unknown",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 210
+  },
+  {
+   "name": "Live chat 10 chats (Great for startups)",
+   "price": "$143/month",
+   "billing": "monthly",
+   "included": "10 chats per month",
+   "overage": "",
+   "line": 250
+  },
+  {
+   "name": "Live chat 30 chats (Great for solo practices and one-person businesses)",
+   "price": "$335/month",
+   "billing": "monthly",
+   "included": "30 chats per month",
+   "overage": "",
+   "line": 256
+  },
+  {
+   "name": "Live chat 50 chats (Most popular)",
+   "price": "$520/month",
+   "billing": "monthly",
+   "included": "50 chats per month",
+   "overage": "",
+   "line": 263
+  },
+  {
+   "name": "Bundled chat add-on 10 chats",
+   "price": "$115",
+   "billing": "unknown",
+   "included": "Up to 10 chats (added to your virtual receptionist plan)",
+   "overage": "",
+   "line": 91
+  },
+  {
+   "name": "Bundled chat add-on 30 chats",
+   "price": "$268",
+   "billing": "unknown",
+   "included": "Up to 30 chats (added to your virtual receptionist plan)",
+   "overage": "",
+   "line": 98
+  },
+  {
+   "name": "Bundled chat add-on 50 chats (Most popular)",
+   "price": "$416",
+   "billing": "unknown",
+   "included": "Up to 50 chats (added to your virtual receptionist plan)",
+   "overage": "",
+   "line": 106
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page lists the virtual receptionist plans twice with different prices: set A on lines 167-186 ($255/$405/$740/$1,770) and set B on lines 192-210 ($250/$395/$720/$1,725). Both sets say \"/month\". The page never says what separates them (it may be a monthly vs. annual toggle, but that isn't stated), so set B's billing is recorded as unknown. Chat plans appear twice with the same prices (lines 250-281). The bundled chat add-on prices are \"a 20% savings\" (lines 92, 99, 107) and are added to a virtual receptionist plan. The page doesn't say whether they are billed monthly. Overage rates are not stated. \"We have larger offerings\u2014 just talk to us\" (lines 133, 215, 286). Optional AI enhancements are included at no extra cost (lines 217-218). No free trial is mentioned.",
+ "setup_fee": {
+  "text": "There are no additional or hidden fees for activation, onboarding, setup, customization, or coverage during certain periods.",
+  "line": 137
+ },
+ "free_trial": null
+}

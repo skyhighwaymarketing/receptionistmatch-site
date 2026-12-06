@@ -1,0 +1,59 @@
+{
+ "vendor": "Answrr",
+ "url": "https://tryanswrr.com/pricing",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/answrr/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Solo",
+   "price": "$ 49",
+   "billing": "monthly",
+   "included": "250 minutes included",
+   "overage": "top-ups at $ 0.25 /min",
+   "line": 14
+  },
+  {
+   "name": "Growth",
+   "price": "$ 99",
+   "billing": "monthly",
+   "included": "700 minutes included",
+   "overage": "top-ups at $ 0.20 /min",
+   "line": 24
+  },
+  {
+   "name": "Pro",
+   "price": "$ 199",
+   "billing": "monthly",
+   "included": "1,600 minutes included",
+   "overage": "top-ups at $ 0.15 /min",
+   "line": 33
+  },
+  {
+   "name": "Agency Reseller",
+   "price": "$ 247",
+   "billing": "monthly",
+   "included": "2,000 pooled minutes",
+   "overage": "top-ups at $ 0.10 /min",
+   "line": 44
+  },
+  {
+   "name": "Agency White-Label",
+   "price": "$ 497",
+   "billing": "monthly",
+   "included": "6,000 pooled minutes",
+   "overage": "top-ups at $ 0.08 /min",
+   "line": 53
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "All prices are shown as \"/month\" (lines 15, 25, 34, 45, 54). The page doesn't list any annual pricing. Line 12 says every plan includes every feature and a free setup call, and plans differ only in minutes, top-up rate and number of receptionists. Receptionist limits: Solo 3, Growth 10, Pro 25, and 100 for both agency plans. Agency plans use pooled minutes and include client portals on your domain and white-label. Agency plans use the CTA \"Talk to us about agency\" (lines 51, 60). Line 96: top-ups can be bought from the dashboard at the plan's top-up rate. The page doesn't say how long the free trial lasts. The FAQ questions on rollover, cancellation and credit card (lines 97\u2013103) have no answers in the snapshot.",
+ "setup_fee": {
+  "text": "Setup on us.",
+  "line": 11
+ },
+ "free_trial": {
+  "text": "Try it free. We'll set it up with you.",
+  "line": 104
+ }
+}

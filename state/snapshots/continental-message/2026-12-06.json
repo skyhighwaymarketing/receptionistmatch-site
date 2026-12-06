@@ -1,0 +1,56 @@
+{
+ "vendor": "Continental Message Solution",
+ "url": "https://www.continentalmessage.com/pricing/",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/continental-message/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay As You Go",
+   "price": "$50 /28-day",
+   "billing": "unknown",
+   "included": "No included minutes",
+   "overage": "",
+   "line": 65
+  },
+  {
+   "name": "Starter Plan",
+   "price": "$150 /28-day",
+   "billing": "unknown",
+   "included": "100 minutes included",
+   "overage": "",
+   "line": 70
+  },
+  {
+   "name": "Small Biz Plan",
+   "price": "$300 /28-day",
+   "billing": "unknown",
+   "included": "250 minutes included",
+   "overage": "",
+   "line": 75
+  },
+  {
+   "name": "Standard Plan",
+   "price": "$575 /28-day",
+   "billing": "unknown",
+   "included": "500 minutes included",
+   "overage": "",
+   "line": 80
+  },
+  {
+   "name": "Custom Program (Enterprise)",
+   "price": "Personalized Quote",
+   "billing": "unknown",
+   "included": "For 1,000+ minute plans and multi-location accounts",
+   "overage": "",
+   "line": 85
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices are billed per \"/28-day\" cycle, not per calendar month, so billing is set to 'unknown' instead of 'monthly'. Line 60 says \"Plans start as low as $50/month\" and that quotes can be tailored. Line 87 says every plan and price can be customised and negotiated. On overage, line 132 says you are \"billed at your plan's Additional Minute rate... Ask your rep for the exact rate on your plan.\" No per-minute overage rate is published, so overage fields are left blank. Line 136 says plans are month-to-month with a 28-day cancellation policy. Line 102 says \"Zero hidden platform fees\". No free trial is mentioned.",
+ "setup_fee": {
+  "text": "Setup fees vary depending on account complexity. Your rep will walk you through this when you get your quote.",
+  "line": 128
+ },
+ "free_trial": null
+}

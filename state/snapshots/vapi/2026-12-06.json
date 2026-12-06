@@ -1,0 +1,45 @@
+{
+ "vendor": "Vapi",
+ "url": "https://vapi.ai/pricing",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/vapi/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "No Success Package",
+   "price": "$0",
+   "billing": "usage",
+   "included": "$5 free credits to get you started",
+   "overage": "",
+   "line": 184
+  },
+  {
+   "name": "Core",
+   "price": "$29",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 50
+  },
+  {
+   "name": "Pro",
+   "price": "$999",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 61
+  },
+  {
+   "name": "Premier",
+   "price": "Contact Sales",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 74
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page does not mention a free trial. The No Success Package includes \"$5 free credits to get you started\" (lines 38, 189), so I recorded that under included, not as a trial. No Success Package: \"$0 to start\" (lines 184-185), \"Pre-paid, $0.05/min Vapi hosting.\" (line 186), \"Models pass-through at cost\" (line 187). Core: \"$29 / month\" (lines 50-51, also lines 204-205), \"Pre-paid, auto-renew\" (line 206). Pro: \"$999\" (line 61), \"10% of Vapi hosting fee\" (line 62), \"$999/mo minimum\" (line 63). Premier: \"Contact Sales\" (line 74), also shown as \"Custom\" / \"Direct sales only\" (lines 244-245). Add-ons: HIPAA compliance \"$2,000 / month\" (lines 106-107); Additional concurrency \"$10 / line / month\" (lines 110-111); Additional organizations \"$20 / organization / month\" (lines 114-115). Transport fees, which the page says are charged by the provider, not Vapi: Vapi Telephony / SIP Free (line 89); Vapi WebSockets Free (line 91); Daily WebRTC Free (line 93); Twilio Inbound \"$0.008 / min\" (line 95); Twilio Outbound \"$0.014 / min\" (line 97); Vonage \"$0.00814 / min\" (line 99); Telnyx \"$0.0055 / min\" (line 101). Calculator provider ranges: Deepgram \"$0.0095 - $0.0099/min\" (line 27); OpenAI \"$0.0077 - $0.0452/min\" (line 30); ElevenLabs \"$0.0146 - $0.0238/min\" (line 33).",
+ "setup_fee": null,
+ "free_trial": null
+}

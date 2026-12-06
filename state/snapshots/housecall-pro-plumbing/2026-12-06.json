@@ -1,0 +1,56 @@
+{
+ "vendor": "Housecall Pro for plumbers",
+ "url": "https://www.housecallpro.com/industries/plumbing-software/",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/housecall-pro-plumbing/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic (Individual)",
+   "price": "$79 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 319
+  },
+  {
+   "name": "Essentials (Individual)",
+   "price": "$229 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 358
+  },
+  {
+   "name": "Essentials (Teams)",
+   "price": "$299 /mo",
+   "billing": "unknown",
+   "included": "5 users included",
+   "overage": "*$100/mo per additional user",
+   "line": 359
+  },
+  {
+   "name": "Max (Individual)",
+   "price": "$349 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 400
+  },
+  {
+   "name": "Max (Teams)",
+   "price": "$649 /mo",
+   "billing": "unknown",
+   "included": "8 users included",
+   "overage": "*$75/mo per additional user",
+   "line": 401
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has an Annual/Monthly toggle (lines 298-301, 'Save with annual') and an Individual/Teams toggle (lines 302-304). The snapshot doesn't say which listed prices go with which billing cycle, so billing is recorded as unknown. A promotion reads '50% off for 3 months' (lines 314, 352-353, 394-395), with discounted prices shown: Basic $39.50 /mo (lines 316, 318); Essentials $114.50 /mo (line 355, from $229) and $149.50 /mo (line 357, from $299); Max $174.50 /mo (line 397, from $349) and $324.50 /mo (line 399, from $649). The banner says 'Last chance: 50% off 3 months + free coaching.' (line 4). Basic shows only a 1-user option. Lines 367 and 409 say 'Additional users available for an extra fee' for the Individual options, with no amount given. Max uses 'Book Demo' instead of 'Get Started'. Placeholder prices '$XX /mo' also appear. 'No credit card required.' (line 137). Trial is also stated as 'Start a 14-day free trial.' (line 480). No usage-based or per-minute pricing (e.g., CSR AI or call answering) is given.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "We also provide a 14-day free trial so you can explore our features before committing.",
+  "line": 457
+ }
+}

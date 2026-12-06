@@ -1,0 +1,99 @@
+{
+ "vendor": "Dialzara",
+ "url": "https://www.dialzara.com/pricing",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/dialzara/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business Lite",
+   "price": "$ 29 /month",
+   "billing": "monthly",
+   "included": "Up to 60 minutes of talk time included",
+   "overage": "$0.48/min",
+   "line": 13
+  },
+  {
+   "name": "Business Pro",
+   "price": "$ 99 /month",
+   "billing": "monthly",
+   "included": "Up to 220 minutes of talk time included",
+   "overage": "$0.45/min",
+   "line": 32
+  },
+  {
+   "name": "Business Plus",
+   "price": "$ 199 /month",
+   "billing": "monthly",
+   "included": "Up to 500 minutes of talk time included",
+   "overage": "$0.40/min",
+   "line": 52
+  },
+  {
+   "name": "Business Elite",
+   "price": "$ 349 /month",
+   "billing": "monthly",
+   "included": "Up to 1000 minutes of talk time included",
+   "overage": "$0.35/min",
+   "line": 71
+  },
+  {
+   "name": "Done for You!",
+   "price": "$ 1,500 + per month",
+   "billing": "monthly",
+   "included": "Inquire for details",
+   "overage": "Inquire for details",
+   "line": 90
+  },
+  {
+   "name": "Outbound Starter",
+   "price": "$ 750 /month",
+   "billing": "monthly",
+   "included": "1,500 contacts included",
+   "overage": "",
+   "line": 236
+  },
+  {
+   "name": "Outbound Growth",
+   "price": "$ 1,000 /month",
+   "billing": "monthly",
+   "included": "2,000 contacts included",
+   "overage": "",
+   "line": 251
+  },
+  {
+   "name": "Outbound Scale",
+   "price": "$ 1,500 /month",
+   "billing": "monthly",
+   "included": "3,000 contacts included",
+   "overage": "",
+   "line": 265
+  },
+  {
+   "name": "AI SMS Agent",
+   "price": "$19 /month + $0.05 per AI message",
+   "billing": "usage",
+   "included": "",
+   "overage": "$0.05 per AI message; SMS carrier fees passed through at $0.0083 per segment",
+   "line": 284
+  },
+  {
+   "name": "AI Website Chatbot",
+   "price": "$39 /month standalone \u00b7 Free with voice plans",
+   "billing": "monthly",
+   "included": "Standalone plan includes unlimited sessions. Bundled with any voice plan: 100 sessions/month free",
+   "overage": "$0.15 per additional session (bundled with voice plan)",
+   "line": 293
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page labels the inbound plans no-contract and says you can cancel anytime. Line 328: 'Prices shown are monthly. Annual pricing available.' The page doesn't list annual prices. Done for You! is a starting price, and you have to inquire for a quote (lines 123, 138, 152). Outbound plans are priced by contacts, not minutes, and are separate from inbound plans. Custom outbound plans are available on request (line 279). White-label and partner pricing is custom per partner, with no price listed (lines 302-303). Phone number pricing is asked in the FAQ (line 314), but the answer isn't shown in the snapshot. Business Elite includes Initial Prompt Setup (line 77).",
+ "setup_fee": {
+  "text": "No setup fees. No long-term contracts. Cancel anytime.",
+  "line": 329
+ },
+ "free_trial": {
+  "text": "7-day free trial",
+  "line": 11
+ }
+}

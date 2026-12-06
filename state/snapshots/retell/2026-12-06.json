@@ -1,0 +1,48 @@
+{
+ "vendor": "Retell AI",
+ "url": "https://www.retellai.com/pricing",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/retell/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay as you go (AI Voice Agents)",
+   "price": "$0.07-$0.31",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 108
+  },
+  {
+   "name": "Pay as you go (AI Chat Agents)",
+   "price": "$0.002+",
+   "billing": "usage",
+   "included": "",
+   "overage": "",
+   "line": 110
+  },
+  {
+   "name": "Enterprise Plan (AI Voice Agents)",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 123
+  },
+  {
+   "name": "Enterprise Plan (AI Chat Agents)",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 125
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The pay-as-you-go unit for voice is \"/ min for AI Voice Agents\" (line 109), and for chat it is \"/ msg for AI Chat Agents\" (line 111). The comparison table also shows \"$0.07-$0.31/minute\" (line 229). No minutes are included. Instead, pay-as-you-go includes \"20 Free Concurrent Calls\" (line 119). Extra concurrency costs \"$8.00/Concurrency/month\" (line 581). Concurrency Burst costs \"+$0.10/min\" (line 464). Enterprise concurrency is described three different ways: \"High Cap on Concurrent Calls\" (line 134), \"No Cap on Concurrent Calls\" (line 233), and \"custom concurrency starting at 50+ calls\" (line 754). The page says there is no platform fee, minimum spend, or annual contract (lines 734, 736, 760). No plan-level setup fee is listed. The only one-time fee is \"One-time $10 fee\" for a Verified Phone Number (line 729), on top of \"$10.00/Phone number/month\" (line 728). The per-minute rate is built from parts: Retell Voice Infra costs $0.055/minute (line 269), plus TTS (line 274 onward), LLM (line 303 onward), and telephony, which is $0.015/min by default (line 440). The calculator's default total is $0.11/min (line 191). The calculator's LLM dropdown (GPT 5.5, GPT 4.1, and others, lines 144-161) does not match the newer models in the component price table (GPT 6.x, Claude 5.x, Gemini 4, and others). The free Knowledge Base allowance is worded two ways: \"$80/month free value (10 KBs)\" (line 583) and \"Free for first 10 knowledge bases\" (line 726). The Chat Agent Pricing and Monthly Subscription sections appear twice (lines 465-586 and 607-729).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Go live in minutes with $10 in free credits. Full platform access, no commitments.",
+  "line": 107
+ }
+}

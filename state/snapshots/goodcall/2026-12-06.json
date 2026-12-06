@@ -1,0 +1,40 @@
+{
+ "vendor": "Goodcall",
+ "url": "https://www.goodcall.com/pricing",
+ "checked": "2026-12-06",
+ "source": "state/snapshots/goodcall/2026-12-06.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$79",
+   "billing": "monthly",
+   "included": "100 unique customers a month",
+   "overage": "then 79\u00a2 each",
+   "line": 13
+  },
+  {
+   "name": "Growth",
+   "price": "$129",
+   "billing": "monthly",
+   "included": "500 unique customers a month",
+   "overage": "then 26\u00a2 each",
+   "line": 28
+  },
+  {
+   "name": "Scale",
+   "price": "$299",
+   "billing": "monthly",
+   "included": "2,000 unique customers a month",
+   "overage": "then 15\u00a2 each",
+   "line": 42
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Each price is followed by \"a month\" on the next line (lines 14, 29, 43). Billing is per unique customer (one phone number, once a month), not per minute. The page says minutes, calls and tokens are never charged (line 59). Overage is billed at the plan's own rate with no penalty rate (line 60). Rough call estimates: Starter \"About 150 calls/month\" (line 18), Growth \"About 750 calls/month\" (line 33), Scale \"About 3,000 calls/month\" (line 47). Enterprise (line 55) is for \"More than 2,000 customers a month, several connected systems, or a franchise group\" with \"Volume pricing, onboarding and an SLA\" and no price listed; the button says \"Contact sales\" (line 56). Every plan includes a local phone number (line 62). AI usage (test runs) can be topped up \"$5 at a time\" (line 66). Line 11: \"Start free with a demo agent. Add a number when you're ready.\"",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Is there a free trial? Better: a free demo agent. Build it, test it, hear it answer, and only pay when you connect a number. Nothing is locked while you're trying it out.",
+  "line": 67
+ }
+}
