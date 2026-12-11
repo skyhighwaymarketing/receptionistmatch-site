@@ -55,7 +55,7 @@ Change plans before the heat hits. PATLive and Upfirst let you upgrade or downgr
 
 **Housecall Pro CSR AI** "answers calls and books jobs 24/7." The pricing page doesn't show its price. Plans start at $79 a month for Basic, billed monthly, with a 14-day trial and no card. Book a demo to get a number.
 
-**Not for you if** you need a guaranteed path to a human on emergency calls. Neither page says how that works. Ask before you rely on it.
+**Not for you if** you need a guaranteed path to a human on emergency calls. Neither page says how that works. Ask before you rely on it. If your marketing agency already runs your CRM on GoHighLevel, see [what its AI Employee costs as a receptionist](/gohighlevel-ai-receptionist-pricing/) before you add it.
 
 ## Standalone AI receptionists
 

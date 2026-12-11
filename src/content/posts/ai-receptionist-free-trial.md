@@ -51,7 +51,7 @@ Developer platforms give small credits instead of trials: [Retell](https://www.r
 **Rosie, Dialzara and My AI Front Desk** give 7 days. That's enough for one full week of calls, which is the test below.
 **Not for you if** you can't spend an hour setting it up on day one. A slow start eats the trial.
 
-**GoHighLevel** bills automatically when the 14 days end, and usage fees can apply during the trial.
+**GoHighLevel** bills automatically when the 14 days end, and usage fees can apply during the trial. To see what the bill looks like once the trial ends, read our [GoHighLevel AI receptionist pricing breakdown](/gohighlevel-ai-receptionist-pricing/).
 **Not for you if** you just want calls answered. It's a full marketing platform; see [what an AI receptionist really costs](/ai-receptionist-cost/).
 
 ## How to test an AI receptionist in one week

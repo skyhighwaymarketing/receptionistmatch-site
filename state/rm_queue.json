@@ -172,7 +172,7 @@
    "slug": "gohighlevel-ai-receptionist-pricing",
    "keyword": "gohighlevel ai employee pricing",
    "type": "pricing",
-   "status": "ready",
+   "status": "published",
    "gate": "passed",
    "gate_note": "2026-12-06 BF58 GATE PASSED (Michael 'Yes, queue GHL topics'; GHL = only approved affiliate): cluster gohighlevel ai employee pricing 30 KD0 + voice ai pricing 30 KD0 + ai receptionist 40 KD8 + voice ai 50 KD13 + ai employee 40 KD7, Bing 10-20; parent 'gohighlevel pricing' 5,400 KD11 (Bing 160). Top 10 = GHL agency affiliates and YouTube aimed at agencies; no page prices it for a local business owner who only wants the phone answered. Grounding: GHL pricing page (plans $97/$297/$497, AI Employee add-ons) + new snapshot of GHL's AI product pricing help article. DataForSEO Google US + Bing 13wk, 2026-12-06 BF58; files ~/blog-analytics/state/rm_topic_fill_2026-12-06/, log ~/blog-analytics/state/rm_top10_owners_2026-12-06.md",
    "angle": "What a local business actually pays to use GoHighLevel's AI Employee (Voice AI) as its receptionist, from GoHighLevel's own pricing page and its AI product pricing article: the HighLevel plan you need first, the AI Employee plan (Growth or Unlimited), what each includes for Voice AI, and the pay-per-use rates once an allowance runs out. Work the monthly bill at 100, 300 and 1,000 call minutes. Be plain that HighLevel is built for agencies, so many owners get it through an agency that resells it, and say what that changes. Then who it fits (you also want the CRM, booking, texting and reviews in one place) and who it does NOT fit (you only want calls answered: compare 2 simpler AI receptionists at the same minutes from their own pages). No ranking by payout.",
@@ -181,7 +181,8 @@
     "gohighlevel-ai-pricing",
     "my-ai-front-desk",
     "upfirst"
-   ]
+   ],
+   "published": "2026-12-11"
   },
   {
    "slug": "missed-call-text-back",
