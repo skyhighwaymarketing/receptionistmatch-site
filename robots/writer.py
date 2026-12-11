@@ -64,7 +64,7 @@ TOOL = {
             "body_markdown": {"type": "string", "description": "post body in Markdown, no frontmatter, no H1"},
             "link_insertions": {
                 "type": "array",
-                "description": "3-4 sentences to add to EXISTING guides, each linking to the new post",
+                "description": "4-5 sentences to add to EXISTING guides (each a different guide), each linking to the new post",
                 "items": {"type": "object", "properties": {
                     "slug": {"type": "string", "description": "existing post slug"},
                     "after_text": {"type": "string", "description": "exact text (20-120 chars) copied from that post, ending a sentence; the new sentence goes right after it"},
@@ -252,6 +252,27 @@ def assemble(item, out, checked):
     return "\n".join(fm) + "\n" + body
 
 
+_QUOTES = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"'})
+
+
+def find_anchor(text, after):
+    """(start, end) of the ONE place `after` occurs in text, or (None, count). Exact first; then tolerant of
+    curly vs straight quotes and runs of whitespace (BF58 2026-12-11: two runs aborted on one near-miss anchor)."""
+    if text.count(after) == 1:
+        i = text.index(after)
+        return i, i + len(after)
+    norm = after.translate(_QUOTES).strip()
+    if len(norm) < 20:
+        return None, text.count(after)
+    parts = [re.escape(w) for w in norm.split()]
+    pat = r"\s+".join(parts)
+    pat = pat.replace("'", "['\u2018\u2019]").replace('"', '["\u201c\u201d]')
+    hits = list(re.finditer(pat, text))
+    if len(hits) == 1:
+        return hits[0].start(), hits[0].end()
+    return None, len(hits)
+
+
 def apply_links(item, insertions):
     done, notes = {}, []
     for ins in insertions:
@@ -264,10 +285,11 @@ def apply_links(item, insertions):
             notes.append(f"skip {slug}: sentence must link /{item['slug']}/ with no $ and no banned words")
             continue
         text = open(f).read()
-        if text.count(after) != 1:
-            notes.append(f"skip {slug}: anchor found {text.count(after)} times")
+        start, end = find_anchor(text, after)
+        if start is None:
+            notes.append(f"skip {slug}: anchor found {end} times: {after[:80]!r}")
             continue
-        done[slug] = text.replace(after, after + " " + sent, 1)
+        done[slug] = text[:end] + " " + sent + text[end:]
     return done, notes
 
 
