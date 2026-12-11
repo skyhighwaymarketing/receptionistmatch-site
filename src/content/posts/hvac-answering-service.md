@@ -3,7 +3,7 @@ title: "HVAC Answering Service: AI, Live, and July Call Math"
 description: "HVAC answering service prices: Jobber's AI add-on, standalone AI receptionists, and live services like PATLive, with July call-spike math by billing unit."
 type: trade
 published: 2026-11-12
-pricesChecked: 2026-11-11
+pricesChecked: 2026-12-06
 keyword: hvac answering service
 draft: false
 ---
@@ -22,7 +22,7 @@ An AI receptionist is software that answers your phone. An answering service is 
 | [Upfirst](https://www.upfirst.ai/pricing) | AI | $24.95 for 30 calls | Calls | Warm and waterfall transfers to your team, every plan |
 | [Goodcall](https://www.goodcall.com/pricing) | AI | $79 for 100 unique callers | Unique callers | You choose who receives transfers |
 | [Rosie](https://heyrosie.com/pricing) | AI | $49 for 250 minutes | Minutes | Transfers from the $149 plan |
-| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | AI, live backup | $0 for 25 calls, $150 for 75 | Calls | Transfers to a Smith.ai live receptionist, day or night |
+| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | AI, live backup | $50 for 25 calls, $150 for 75 | Calls | Transfers to a Smith.ai live receptionist, day or night |
 | [VoiceNation AI](https://www.voicenation.com/pricing/) | AI | $99 for 50 calls | Calls | "Human escalation"; page doesn't say whose staff |
 | [PATLive](https://www.patlive.com/pricing/) | Live | $99 for 50 minutes | Minutes | Every call; emergency dispatch included |
 | [VoiceNation live](https://www.voicenation.com/pricing/) | Live | $165 for 50 minutes | Minutes | Every call; warm transfer included |
@@ -39,7 +39,7 @@ Here is a worked example, not a statistic. Say your phone takes 80 calls in a mi
 | [Smith.ai AI](https://smith.ai/pricing/ai-receptionist) | about $162.50 | about $385 | 75 calls plus extras at $2.50; 150 calls plus extras at $2.30 |
 | [VoiceNation AI](https://www.voicenation.com/pricing/) | about $170.70 | about $418 | 50 calls plus extras at $2.39; 100 calls plus extras at $2.19 |
 | [PATLive](https://www.patlive.com/pricing/) | $349 | $759 | 200-minute plan, then 500-minute plan |
-| [VoiceNation live](https://www.voicenation.com/pricing/) | $422 | $985 | 200-minute plan, then 500-minute plan |
+| [VoiceNation live](https://www.voicenation.com/pricing/) | $555 | $985 | 250-minute plan, then 500-minute plan |
 
 What this shows:
 

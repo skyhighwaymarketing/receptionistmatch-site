@@ -3,11 +3,11 @@ title: "Smith.ai Pricing: AI and Live Plans, Worked Out"
 description: "Every Smith.ai AI Receptionist and live Virtual Receptionist plan, what counts as a call, add-on fees, and the monthly bill at 25, 75 and 200 calls."
 type: pricing
 published: 2026-12-02
-pricesChecked: 2026-11-29
+pricesChecked: 2026-12-06
 keyword: smith.ai pricing
 draft: false
 ---
-Smith.ai's live Virtual Receptionist starts at $300 a month for 30 calls on its [pricing page](https://smith.ai/pricing). Its [AI Receptionist](https://smith.ai/pricing/ai-receptionist) is free for 25 calls a month, then $150 for 75.
+Smith.ai's live Virtual Receptionist starts at $300 a month for 30 calls on its [pricing page](https://smith.ai/pricing). Its [AI Receptionist](https://smith.ai/pricing/ai-receptionist) starts at $50 for 25 calls a month (Basic), then $150 for 75.
 
 Prices come from each vendor's own pricing page, checked November 29, 2026.
 
@@ -17,7 +17,7 @@ Smith.ai sells two different products. The AI Receptionist is software. It answe
 
 | Product | Plan | Price a month | Calls included | Each extra call |
 |---|---|---|---|---|
-| AI Receptionist | Free | $0 | 25 | $3.00 |
+| AI Receptionist | Basic | $50 | 25 | $3.00 |
 | AI Receptionist | Pro | $150 | 75 | $2.50 |
 | AI Receptionist | Pro | $270 | 150 | $2.30 |
 | AI Receptionist | Pro | $500 | 300 | $2.17 |
@@ -65,7 +65,7 @@ The cheapest plan mix at each volume, from Smith.ai's own rates, before add-ons.
 
 | Calls a month | AI Receptionist | Live Virtual Receptionist |
 |---|---|---|
-| 25 | $0 (Free) | $300 (Starter, 30 calls) |
+| 25 | $50 (Basic) | $300 (Starter, 30 calls) |
 | 75 | $150 (Pro, 75 calls) | $810 (Basic, 90 calls) |
 | 200 | about $385 ($270 plan plus 50 extra at $2.30) | about $1,965 (Basic plus 110 extra at $10.50) |
 
@@ -101,7 +101,7 @@ Same call counts. For the minute-based vendors, this assumes 3-minute calls. Che
 1. **Pull last month's calls.** Count them and note average length. Long calls favor Smith.ai's per-call billing.
 2. **Count the calls that need a person.** If it's rare, an AI plan will do. See [AI receptionist vs answering service](/ai-receptionist-vs-answering-service/).
 3. **Price your add-ons.** Booking, recording and transfer pings are per call on live plans.
-4. **Test cheaply.** Start on the AI Free plan or use the live money-back guarantee. Other options are in our [AI receptionist free trial guide](/ai-receptionist-free-trial/).
+4. **Test cheaply.** Start on the AI Basic plan, which has a 30-day money-back guarantee, or use the live plans' guarantee. Other options are in our [AI receptionist free trial guide](/ai-receptionist-free-trial/).
 
 For every live plan size, see [answering service cost](/answering-service-cost/). For AI plans, see [how much an AI receptionist costs](/ai-receptionist-cost/).
 

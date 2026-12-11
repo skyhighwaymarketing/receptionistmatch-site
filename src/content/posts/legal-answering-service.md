@@ -3,7 +3,7 @@ title: "Legal Answering Service: AI and Live Intake Prices"
 description: "Legal answering services and AI receptionists for law firms: intake, after-hours and Spanish coverage, and how each one bills. Prices from vendor pages."
 type: trade
 published: 2026-12-04
-pricesChecked: 2026-11-29
+pricesChecked: 2026-12-06
 keyword: legal answering service
 draft: false
 ---
@@ -20,7 +20,7 @@ An answering service is live people. An AI receptionist is software. For a law f
 | [AnswerHero](https://answerhero.com/pricing-plans/) | Live (AI and hybrid plans too) | $79 for 50 min ($39 for 10) | Minutes | Screening, intake, consultation booking; names Clio Grow, MyCase, LawPay | "100% Bilingual," every plan |
 | [Ruby](https://www.ruby.com/pricing/) | Live | $250 for 50 min | Minutes | Intake, consultation booking, payments | Bilingual "available" |
 | [Smith.ai](https://smith.ai/pricing) | Live | $300 for 30 calls | Calls | 5 intake questions free; conflict checks $0.50 a call; first CRM, like Clio, free | Spanish line $1.00 a call |
-| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | AI, live backup | $0 for 25 calls, $150 for 75 | Calls | Lead qualification, call routing, Clio on the free plan | The pricing page doesn't say |
+| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | AI, live backup | $50 for 25 calls, $150 for 75 | Calls | Lead qualification, call routing | The pricing page doesn't say |
 | [My AI Front Desk](https://www.myaifrontdesk.com/pricing) | AI | $99 for 200 min ($79 billed yearly) | Minutes and credits | Screens callers, books consultations; legal page names Clio, MyCase, PracticePanther | 20+ languages |
 
 ## Legal specialists with no published price
@@ -54,7 +54,7 @@ Here is a worked example, not a statistic: 30 new-lead calls a month at 5 minute
 
 | Service | Plan that covers it | Monthly cost |
 |---|---|---|
-| Smith.ai AI Receptionist | Free, 25 calls plus 5 at $3.00 | about $15 |
+| Smith.ai AI Receptionist | Basic, 25 calls plus 5 at $3.00 | about $65 |
 | My AI Front Desk | 200 minutes | $99 |
 | AnswerHero | Popular, 100 min plus 50 at $1.59 | about $228.50 |
 | Smith.ai live | Starter, 30 calls | $300 |
@@ -67,7 +67,7 @@ Adding conflict checks to all 30 Smith.ai live calls is about $15 more. More pla
 
 **My AI Front Desk**'s [legal page](https://www.myaifrontdesk.com/industries-we-serve/legal) says it answers 24/7, screens callers, collects case details and books consultations. It says it routes urgent matters, like court deadlines or restraining orders, to the right attorney or on-call team. It names Clio, MyCase and PracticePanther. The catch: the $99 plan lists "2 of each" agent action and 3 notification recipients. API access and custom integrations sit on the custom-priced Partner/Enterprise plan. The pricing page doesn't say which plan includes Clio. There is a 7-day trial.
 
-**Smith.ai's AI Receptionist** is free for 25 calls, then $3.00 a call. Pro costs $150 for 75 calls, then $2.50 a call. Clio and Zapier are on the free plan. A complex call can go to a live Smith.ai receptionist. Whether that transfer costs extra, the pricing page doesn't say. To cancel, you have to give 30 days' notice.
+**Smith.ai's AI Receptionist** is $50 for 25 calls on Basic, then $3.00 a call. Pro costs $150 for 75 calls, then $2.50 a call. A complex call can go to a live Smith.ai receptionist. Whether that transfer costs extra, the pricing page doesn't say. To cancel, you have to give 30 days' notice.
 
 LEX argues that intake is too important to automate. That's a sales pitch, but ask yourself the question anyway. Will someone who was just arrested talk to software? **Not for you if** your practice is criminal defense or family law and your callers are often in crisis. More on that tradeoff is in [AI receptionist vs answering service](/ai-receptionist-vs-answering-service/).
 

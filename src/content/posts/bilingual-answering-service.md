@@ -3,7 +3,7 @@ title: "Bilingual Answering Service: Spanish Prices Compared"
 description: "Which answering services and AI receptionists answer in Spanish, what it costs extra, how many languages each AI handles, and who sends English notes."
 type: pricing
 published: 2026-11-20
-pricesChecked: 2026-11-15
+pricesChecked: 2026-12-06
 keyword: bilingual answering service
 draft: false
 ---
@@ -29,7 +29,7 @@ An answering service means live people answer. An AI receptionist is software. B
 | [My AI Front Desk](https://www.myaifrontdesk.com/pricing) | AI | 20+ | The pricing page doesn't list one | $99 for 200 min | The pricing page doesn't say |
 | [RingCentral AI Receptionist](https://www.ringcentral.com/ai-receptionist.html) | AI | English, Spanish, French, Italian, German, Portuguese | No price shown | No price shown | Transcripts included, language not stated |
 
-Two pages don't list languages at all: [Smith.ai's AI Receptionist](https://smith.ai/pricing/ai-receptionist) ($0 for 25 calls) and VoiceNation's AI plans (from $99 for 50 calls). Ask before you count on Spanish there. If you manage rentals, our [property management answering service guide](/answering-service-for-property-management/) shows which tools can send Spanish-speaking tenants to a bilingual person.
+Two pages don't list languages at all: [Smith.ai's AI Receptionist](https://smith.ai/pricing/ai-receptionist) ($50 for 25 calls) and VoiceNation's AI plans (from $99 for 50 calls). Ask before you count on Spanish there. If you manage rentals, our [property management answering service guide](/answering-service-for-property-management/) shows which tools can send Spanish-speaking tenants to a bilingual person.
 
 ## Live Spanish speakers: what each one charges
 
