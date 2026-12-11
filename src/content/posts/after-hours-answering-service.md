@@ -3,7 +3,7 @@ title: "After Hours Answering Service: Night and Weekend Prices"
 description: "After hours answering service prices for nights, weekends and holidays: live and AI options, after-hours-only billing, and who takes a 2 a.m. emergency."
 type: pricing
 published: 2026-11-13
-pricesChecked: 2026-11-13
+pricesChecked: 2026-12-06
 keyword: after hours answering service
 draft: false
 ---
@@ -25,7 +25,7 @@ An AI receptionist is software that answers your phone. An answering service is 
 | [Ruby](https://www.ruby.com/pricing/) | Live | $250 for 50 min | None for "coverage during certain periods" | The pricing page doesn't say |
 | [Smith.ai](https://smith.ai/pricing) | Live | $300 for 30 calls | 2 a.m. costs the same as 2 p.m. | Text or Slack ping to accept a transfer, $0.50 a call |
 | [Continental Message Solution](https://www.continentalmessage.com/pricing/) | Live | $50 per 28 days, plus minutes | The pricing page doesn't say | Real-time on-call portal |
-| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | AI, live backup | $0 for 25 calls | 24/7 | Transfers to a Smith.ai live receptionist |
+| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | AI, live backup | $50 for 25 calls | 24/7 | Transfers to a Smith.ai live receptionist |
 | [Upfirst](https://www.upfirst.ai/pricing) | AI | $24.95 for 30 calls | After-hours-only setting, every plan | Warm and waterfall transfers to your team |
 | [Dialzara](https://www.dialzara.com/pricing) | AI | $99 for 220 min | After-hours rules start on this plan | Blind or warm transfer to your team |
 | [Rosie](https://heyrosie.com/pricing) | AI | $49 for 250 min | 24/7 | Messages only until the $149 plan |
@@ -72,7 +72,7 @@ AnswerHero has the lowest live entry prices and lists call dispatching on all pl
 
 ## When an AI receptionist covers nights
 
-Upfirst fits a shop that gets a few calls a night and has an on-call phone that gets answered. Smith.ai's free AI plan covers 25 calls a month, and hard calls can go to a Smith.ai live receptionist. VoiceNation's AI plans, from $99 for 50 calls, include "human escalation," but the page doesn't say whose staff takes the call.
+Upfirst fits a shop that gets a few calls a night and has an on-call phone that gets answered. Smith.ai's $50 Basic AI plan covers 25 calls a month, and hard calls can go to a Smith.ai live receptionist. VoiceNation's AI plans, from $99 for 50 calls, include "human escalation," but the page doesn't say whose staff takes the call.
 
 **Not for you if** a wrong call at night costs real money and nobody on your team will answer a transfer. A transfer to a sleeping tech is voicemail with extra steps. Property managers who need night maintenance triage and work orders in their property software can compare options in our [property management answering service guide](/answering-service-for-property-management/). To see which AI plans hand calls to a person, read [AI phone answering services with live backup](/ai-phone-answering-service/).
 

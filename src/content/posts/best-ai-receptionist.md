@@ -3,7 +3,7 @@ title: "Best AI Receptionist for Small Business, Picked by Job"
 description: "The best AI receptionist for each job: calendar booking, leads, after-hours FAQs, live handoff, Spanish and Jobber. Prices from each vendor's pricing page."
 type: pillar
 published: 2026-11-27
-pricesChecked: 2026-11-24
+pricesChecked: 2026-12-06
 keyword: best ai receptionist
 draft: false
 ---
@@ -18,9 +18,9 @@ An AI receptionist is software that answers your phone. An answering service is 
 | The job | Pick this | Starting price |
 |---|---|---|
 | Book into your calendar | [Upfirst](https://www.upfirst.ai/pricing) | $24.95 for 30 calls |
-| Qualify leads | [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $0 for 25 calls |
+| Qualify leads | [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $50 for 25 calls |
 | Answer FAQs after hours | [Rosie](https://heyrosie.com/pricing) | $49 for 250 minutes |
-| Hand a caller to a real person | [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $0 for 25 calls, $150 for 75 |
+| Hand a caller to a real person | [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $50 for 25 calls, $150 for 75 |
 | Text with callers | [My AI Front Desk](https://www.myaifrontdesk.com/pricing) | $99 for 200 minutes and 400 texts |
 | Bilingual callers | [Upfirst](https://www.upfirst.ai/pricing) | $24.95 for 30 calls |
 | Work inside Jobber | [Jobber Receptionist](https://www.getjobber.com/pricing/) | $99 add-on on a Jobber plan |
@@ -33,7 +33,7 @@ Upfirst books into Google, Outlook, Clio, Acuity, Calendly, Square and more, on 
 
 ## Qualifying leads
 
-Smith.ai lists lead qualification, call routing and native integrations with Clio and Zapier on its free plan. Free covers 25 calls, then $3.00 per extra call. Pro is $150 for 75 calls, then $2.50 each. It fits law firms and anyone whose leads need screening questions.
+Smith.ai lists lead qualification and call routing on its AI Receptionist. Basic is $50 for 25 calls, then $3.00 per extra call, with a 30-day money-back guarantee. Pro is $150 for 75 calls, then $2.50 each. It fits law firms and anyone whose leads need screening questions.
 
 **Not for you if** you get lots of short, low-value calls. Smith.ai's page lists Pro at $2.00 a call. Minute-based plans cost less for those. Canceling also takes 30 days' notice.
 
@@ -72,7 +72,7 @@ Jobber Receptionist answers calls and texts 24/7 and books jobs into your Jobber
 | Vendor | Starts at | Usage counted by | Live handoff | Calendar / CRM | Trial |
 |---|---|---|---|---|---|
 | [Upfirst](https://www.upfirst.ai/pricing) | $24.95, 30 calls | Calls | Warm and waterfall to your team | Google, Outlook, Calendly, Clio; Zapier, API | 14 days or 100 calls, no card |
-| [Smith.ai AI](https://smith.ai/pricing/ai-receptionist) | $0, 25 calls | Calls | Smith.ai live receptionist | Clio, Zapier | Free plan |
+| [Smith.ai AI](https://smith.ai/pricing/ai-receptionist) | $50, 25 calls | Calls | Smith.ai live receptionist | Pricing page doesn't say | 30-day money-back guarantee |
 | [Rosie](https://heyrosie.com/pricing) | $49, 250 min | Minutes | To your team from $149 | Calendar from $149; Zapier | 7 days |
 | [Answrr](https://tryanswrr.com/pricing) | $49, 250 min | Minutes | The pricing page doesn't say | The pricing page doesn't say | Yes, length not stated |
 | [Dialzara](https://www.dialzara.com/pricing) | $29, 60 min | Minutes | Blind; warm from $99 | Google/Outlook from $99; Zapier/Make | 7 days |

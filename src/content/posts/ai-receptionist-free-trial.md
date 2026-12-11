@@ -3,11 +3,11 @@ title: "AI Receptionist Free Trial: Every Vendor's Terms (2026)"
 description: "Free trials and free plans from every AI receptionist: length, call caps, card needed, setup fees, what happens when it ends, and a one-week test plan."
 type: pricing
 published: 2026-11-12
-pricesChecked: 2026-11-11
+pricesChecked: 2026-12-06
 keyword: ai receptionist free trial
 draft: false
 ---
-**Short answer:** the cleanest AI receptionist free trial is [Upfirst's](https://www.upfirst.ai/pricing): 14 days or 100 calls, no credit card, and no automatic billing at the end. After that it costs $24.95 a month for 30 calls. If you want something that stays free, [Smith.ai's AI Receptionist](https://smith.ai/pricing/ai-receptionist) has a $0 plan with 25 calls a month.
+**Short answer:** the cleanest AI receptionist free trial is [Upfirst's](https://www.upfirst.ai/pricing): 14 days or 100 calls, no credit card, and no automatic billing at the end. After that it costs $24.95 a month for 30 calls. [Smith.ai's AI Receptionist](https://smith.ai/pricing/ai-receptionist) no longer has a free plan. Its Basic plan is $50 a month for 25 calls, with a 30-day money-back guarantee.
 
 Prices come from each vendor's own pricing page, checked November 11, 2026.
 
@@ -18,7 +18,7 @@ An AI receptionist is software that answers your phone. An answering service is 
 | Vendor | Trial or free plan | Cap during trial | Card needed | Setup fee | When it ends | Price after |
 |---|---|---|---|---|---|---|
 | [Upfirst](https://www.upfirst.ai/pricing) | 14 days | 100 calls, 25 texts | No | Pricing page doesn't say | Not billed automatically; you pick a plan | $24.95/mo, 30 calls |
-| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | Free plan, no end date | 25 calls a month, then $3.00 per call | Pricing page doesn't say | Pricing page doesn't say | Stays free | $150/mo, 75 calls |
+| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | No free plan; Basic has a 30-day money-back guarantee | 25 calls a month, then $3.00 per call | Pricing page doesn't say | Pricing page doesn't say | Refund window closes after 30 days | $50/mo Basic, 25 calls |
 | [Goodcall](https://www.goodcall.com/pricing) | Free demo agent | Test calls only, no live number | Pricing page doesn't say | Pricing page doesn't say | You pay when you connect a number | $79/mo, 100 unique callers |
 | [Rosie](https://heyrosie.com/pricing) | 7 days | Pricing page doesn't say | Pricing page doesn't say | Pricing page doesn't say | Pricing page doesn't say | $49/mo, 250 minutes |
 | [Dialzara](https://www.dialzara.com/pricing) | 7 days | Pricing page doesn't say | Pricing page doesn't say | None | Pricing page doesn't say | $29/mo, 60 minutes |
@@ -42,8 +42,8 @@ Developer platforms give small credits instead of trials: [Retell](https://www.r
 **Upfirst** is the lowest-risk test. No card, no auto-billing, and 100 calls is about 7 calls a day across 14 days. There's also a free 30-minute onboarding call.
 **Not for you if** your phone rings more than about 7 times a day. You'll hit the 100-call cap before the two weeks are up.
 
-**Smith.ai's free plan** suits a low-volume office that may never need to pay. 25 calls a month covers light after-hours traffic. Hard calls can go to a Smith.ai live receptionist.
-**Not for you if** you get more than 25 calls a month. Extra calls cost $3.00 each on the free plan, and canceling needs 30 days' notice.
+**Smith.ai's Basic plan** suits a low-volume office: $50 a month for 25 calls, with a 30-day money-back guarantee instead of a free plan. 25 calls a month covers light after-hours traffic. Hard calls can go to a Smith.ai live receptionist.
+**Not for you if** you get more than 25 calls a month. Extra calls cost $3.00 each on Basic, and canceling needs 30 days' notice.
 
 **Goodcall's demo agent** lets you build and hear the receptionist before paying anything.
 **Not for you if** you want to see how it handles real customers. Nothing answers your actual line until you pay.

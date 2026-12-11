@@ -3,7 +3,7 @@ title: "Answering Service Cost in 2026: Prices From 7 Services"
 description: "What a live answering service costs per month and per minute, from seven services' own pricing pages, at 50, 200 and 500 minutes a month."
 type: pricing
 published: 2026-11-11
-pricesChecked: 2026-11-11
+pricesChecked: 2026-12-06
 keyword: answering service cost
 draft: false
 ---
@@ -18,7 +18,7 @@ These are live people answering your phone. If most of your calls are booking an
 | [PATLive](https://www.patlive.com/pricing/) | $99 | $349 | $759 | $2.29 to $1.79/min |
 | [Posh](https://www.posh.com/pricing) | $130 | $420 | $975 | $2.20 to $1.95/min |
 | [Abby Connect](https://www.abby.com/pricing/) | $164 | $599 | $1,380 | Your plan's minute rate |
-| [VoiceNation](https://www.voicenation.com/pricing/) | $165 | $422 | $985 | $2.85 to $2.09/min |
+| [VoiceNation](https://www.voicenation.com/pricing/) | $165 | $555 (250 min) | $985 | $2.85 to $2.09/min |
 | [Ruby](https://www.ruby.com/pricing/) | $250 | $720 | $1,725 | Not stated |
 | [Continental Message Solution](https://www.continentalmessage.com/pricing/) | $150 per 28 days (100 min) | $300 per 28 days (250 min) | $575 per 28 days | Ask for your plan's rate |
 

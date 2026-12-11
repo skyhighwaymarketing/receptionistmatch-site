@@ -3,7 +3,7 @@ title: "Cheap Answering Service: Lowest Live Prices in 2026"
 description: "The cheapest live answering services ranked by monthly entry price, plus no-minimum plans for under 20 calls a month and what each cheap tier leaves out."
 type: pricing
 published: 2026-11-17
-pricesChecked: 2026-11-15
+pricesChecked: 2026-12-06
 keyword: cheap answering service
 draft: false
 ---
@@ -63,7 +63,7 @@ When should you leave the no-minimum plan for a bigger one?
 If your calls are mostly hours, prices and booking, software costs a fraction of this.
 
 - **[AnswerHero AI](https://answerhero.com/pricing-plans/):** $19 a month, $0.79 per extra minute. The pricing page doesn't say how many minutes are included.
-- **[Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist):** $0 for 25 calls, then $3.00 a call. Hard calls can go to a Smith.ai live receptionist.
+- **[Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist):** $50 for 25 calls, then $3.00 a call. Hard calls can go to a Smith.ai live receptionist.
 - **[Upfirst](https://www.upfirst.ai/pricing):** $24.95 for 30 calls, then $1.50 a call. Warm transfers to your team on every plan.
 
 Full plan tables are in [how much an AI receptionist costs](/ai-receptionist-cost/). To weigh software against people, read [AI receptionist vs answering service](/ai-receptionist-vs-answering-service/).

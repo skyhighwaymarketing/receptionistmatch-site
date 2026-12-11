@@ -3,7 +3,7 @@ title: "How Much Does an AI Receptionist Cost? 2026 Prices"
 description: "AI receptionist prices from 13 vendors' own pricing pages: what the starting plan costs, what it includes, and what 500 minutes a month really runs."
 type: pricing
 published: 2026-11-11
-pricesChecked: 2026-11-11
+pricesChecked: 2026-12-06
 keyword: how much does an ai receptionist cost
 draft: false
 ---
@@ -22,7 +22,7 @@ The price that matters is what you pay at *your* call volume, because every vend
 | [Goodcall](https://www.goodcall.com/pricing) | $79/mo | 100 unique callers | $0.79 per extra caller | Free demo agent |
 | [My AI Front Desk](https://www.myaifrontdesk.com/pricing) | $99/mo ($79/mo billed yearly) | 200 minutes | $0.25/min | 7 days |
 | [Nextiva XBert](https://www.nextiva.com/pricing) | $100/mo (Premium) | 100 interactions | $0.99 per interaction | 10 free interactions |
-| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $0 (Free), then $150/mo | 25 calls free, 75 calls on Pro | $3.00 per call (Free), $2.50 (Pro) | Free plan instead |
+| [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $50/mo (Basic), then $150/mo | 25 calls on Basic, 75 calls on Pro | $3.00 per call (Basic), $2.50 (Pro) | 30-day money-back guarantee |
 
 Add-ons that need a software plan first:
 
@@ -79,7 +79,7 @@ At the entry level, a live service costs about **five to ten times more per minu
 
 | Your situation | Where to look |
 |---|---|
-| Under 30 calls a month, mostly after hours | Upfirst Starter ($24.95) or Smith.ai's free AI plan (25 calls) |
+| Under 30 calls a month, mostly after hours | Upfirst Starter ($24.95) or Smith.ai's $50 Basic AI plan (25 calls) |
 | A steady 5 to 15 calls a day | Answrr or Rosie at $49 for 250 minutes |
 | You already run Jobber | The $29 Jobber receptionist add-on |
 | Callers need a real person (legal intake, upset customers) | A live service; see our [answering service guide for small businesses](/answering-service-for-small-business/) |
