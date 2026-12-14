@@ -1,0 +1,15 @@
+{
+ "vendor": "My AI Front Desk for law firms",
+ "url": "https://www.myaifrontdesk.com/industries-we-serve/legal",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/my-ai-front-desk-legal/2026-12-14.txt",
+ "published": false,
+ "plans": [],
+ "dropped_untraced": [],
+ "notes": "This law-firm landing page lists no plan names, prices, included minutes or overage rates. Free-start wording appears on several lines: 'Start for Free' (lines 14, 113), 'Start free' (line 20), 'Try Frontdesk free' (line 106), 'Create your account for free.' (line 111), 'No credit card required' (lines 107, 117) and 'Cancel anytime' (lines 109, 121). Line 115 says trial usage and charges depend on the chosen plan or a written offer, but no plans are listed. Dollar amounts on the page are marketing stats, not prices: '$8,500 avg case value lost per missed call' (line 35), '$102,000 lost annually in missed cases' (line 43), a '$95,000' settlement example (lines 69, 84), and '$ 0 +' avg case value (line 28, a stat that didn't load). 'Pricing' appears only as a navigation link (lines 9, 279). No setup fee is mentioned.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Trial included usage and any usage charges depend on your chosen plan or agreed written offer. Review trial and cancellation terms",
+  "line": 115
+ }
+}

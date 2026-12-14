@@ -1,0 +1,24 @@
+{
+ "vendor": "RingCentral AI Receptionist",
+ "url": "https://www.ringcentral.com/ai-receptionist.html",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/ringcentral/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "AI Receptionist (AIR) monthly license (plan names not given)",
+   "price": "$39 to $49 monthly license",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 251
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page gives no named plans, included minutes or calls, or overage rates. Line 16 says \"Plans start at $39/month.\" Line 251 gives a \"$39 to $49 monthly license.\" The page does not say which price goes with which plan or region. Line 251 also says it is \"available standalone or as an add-on in the U.S. and Canada, and as an add-on in the U.K., Australia, and EU.\" The \"$100 to $200 per missed call\" on line 251 is the vendor's estimate of what a missed call costs a business, not a price. The trial is mentioned but its length and terms are not given. The full pricing is on a separate page (\"See RingCentral AI Receptionist plans and pricing,\" line 252) that is not in this snapshot. No setup fee is mentioned.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "You can start with a trial",
+  "line": 251
+ }
+}

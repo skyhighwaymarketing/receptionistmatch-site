@@ -1,0 +1,120 @@
+{
+ "vendor": "Nextiva",
+ "url": "https://www.nextiva.com/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/nextiva/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Go",
+   "price": "$ 10 /mo/user",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 304
+  },
+  {
+   "name": "Business",
+   "price": "$ 25 /mo/user",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 327
+  },
+  {
+   "name": "CX",
+   "price": "$ 75 /mo/user",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 351
+  },
+  {
+   "name": "AI Front Office",
+   "price": "$500/month",
+   "billing": "monthly",
+   "included": "AI Agents conversations: 100 included",
+   "overage": "",
+   "line": 391
+  },
+  {
+   "name": "AI Growth",
+   "price": "$3,500/month",
+   "billing": "monthly",
+   "included": "AI Agents conversations: 1000 included",
+   "overage": "Additional employees are $100 per user per month.",
+   "line": 411
+  },
+  {
+   "name": "AI Super Pack (add-on)",
+   "price": "$10 per user / month",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 448
+  },
+  {
+   "name": "AI Super Pack (add-on), billed monthly",
+   "price": "$15",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 450
+  },
+  {
+   "name": "Messaging Super Pack (add-on)",
+   "price": "$20 per user / month",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 485
+  },
+  {
+   "name": "Messaging Super Pack (add-on), billed monthly",
+   "price": "$25",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 487
+  },
+  {
+   "name": "CX Super Pack (add-on)",
+   "price": "Contact us",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 509
+  },
+  {
+   "name": "XBert Pay as you go",
+   "price": "$1.50 per interaction",
+   "billing": "usage",
+   "included": "10 free conversations to start",
+   "overage": "",
+   "line": 527
+  },
+  {
+   "name": "XBert Premium",
+   "price": "$100 per month",
+   "billing": "monthly",
+   "included": "100 conversations included",
+   "overage": "then $0.99",
+   "line": 533
+  },
+  {
+   "name": "XBert Premium+",
+   "price": "$2,500 per month",
+   "billing": "monthly",
+   "included": "1,000 conversations included",
+   "overage": "",
+   "line": 539
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has a Monthly/Annual toggle labeled \"Save up to 33%\" (lines 296-298, 442-444). The snapshot does not show which option is selected. Because of that, Go, Business and CX ($10, $25 and $75 /mo/user) are marked billing unknown. Line 909 says: \"Annual pricing reflects per-user, per-month rates with annual billing. Monthly billing rates are higher.\" The Super Pack cards show a lower price ($10 for AI, $20 for Messaging), then a higher price with \"Save 33%\"/\"Save 20%\" and \"Billed monthly\" ($15 and $25). The add-on summary on lines 502-503 shows \"AI Super Pack $15/mo\" and \"Messaging Super Pack $25/mo\". The CX Super Pack is \"Available with CX plans only\" (line 510). AI Front Office covers \"Up to 1,000 conversations a month\" with team access up to 5 (lines 389, 396). AI Growth covers \"Over 1,000 conversations a month\" with team access up to 30 employees (lines 409, 416). XBert overage on line 649: \"then $1.50 ($0.99 with Premium or Premium+)\". Every plan includes 10 free XBert conversations (lines 435, 909, 912). International calling is charged at \"Per-minute rates\" (lines 625-627); no amounts are listed. Line 1 has a promotion: \"Limited-time offer: Switch to Nextiva today and get up to 12 months free*\". The toll-free number is an add-on on Go, comes as \"1 + 2,000 min\" on Business and \"3 + 10,000 min\" on CX (lines 597-599). Virtual fax and professional services are listed as add-ons with no price. Desk phone hardware is sold separately (line 909). No setup fee is mentioned.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try XBert free with every plan.",
+  "line": 521
+ }
+}

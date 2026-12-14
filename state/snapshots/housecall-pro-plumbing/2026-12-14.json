@@ -1,0 +1,56 @@
+{
+ "vendor": "Housecall Pro for plumbers",
+ "url": "https://www.housecallpro.com/industries/plumbing-software/",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/housecall-pro-plumbing/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic",
+   "price": "$79 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 320
+  },
+  {
+   "name": "Essentials (Individual)",
+   "price": "$229 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 359
+  },
+  {
+   "name": "Essentials (Teams)",
+   "price": "$299 /mo",
+   "billing": "unknown",
+   "included": "5 users included",
+   "overage": "*$100/mo per additional user",
+   "line": 360
+  },
+  {
+   "name": "Max (Individual)",
+   "price": "$349 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 401
+  },
+  {
+   "name": "Max (Teams)",
+   "price": "$649 /mo",
+   "billing": "unknown",
+   "included": "8 users included",
+   "overage": "*$75/mo per additional user",
+   "line": 402
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has an Annual/Monthly billing switch (lines 299-302) and a Teams/Individual switch (lines 303-305). The snapshot doesn't show which prices go with annual or monthly billing, so billing is 'unknown'. The Individual/Teams split is inferred from the order of the price pairs and the '1 user' vs 'N users included' lines. Basic lists only $79 for both columns. Promo: '50% off for 3 months' (lines 315, 353-354, 395-396). Discounted prices: Basic $39.50 /mo (lines 317, 319), Essentials $114.50 /mo (line 356) and $149.50 /mo (line 358), Max $174.50 /mo (line 398) and $324.50 /mo (line 400). Banner at line 4: 'Last chance: 50% off 3 months + free coaching.' Lines 368 and 410 say 'Additional users available for an extra fee' for Essentials and Max but give no amount for that option. Max uses 'Book Demo' buttons. 'No credit card required.' (line 138). Line 481 also says 'Start a 14-day free trial.' The $XX /mo placeholders appear on lines 313-314, 351-352, 393-394.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "We also provide a 14-day free trial so you can explore our features before committing.",
+  "line": 458
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "vendor": "Ruby",
+ "url": "https://www.ruby.com/pricing/",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/ruby/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Virtual receptionist 50 minutes (set 1)",
+   "price": "$255/month",
+   "billing": "monthly",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 167
+  },
+  {
+   "name": "Virtual receptionist 100 minutes (set 1)",
+   "price": "$405/month",
+   "billing": "monthly",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 173
+  },
+  {
+   "name": "Virtual receptionist 200 minutes (set 1, Most popular)",
+   "price": "$740/month",
+   "billing": "monthly",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 180
+  },
+  {
+   "name": "Virtual receptionist 500 minutes (set 1)",
+   "price": "$1,770/month",
+   "billing": "monthly",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 186
+  },
+  {
+   "name": "Virtual receptionist 50 minutes (set 2)",
+   "price": "$250/month",
+   "billing": "unknown",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 192
+  },
+  {
+   "name": "Virtual receptionist 100 minutes (set 2)",
+   "price": "$395/month",
+   "billing": "unknown",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 198
+  },
+  {
+   "name": "Virtual receptionist 200 minutes (set 2)",
+   "price": "$720/month",
+   "billing": "unknown",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 204
+  },
+  {
+   "name": "Virtual receptionist 500 minutes (set 2)",
+   "price": "$1,725/month",
+   "billing": "unknown",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 210
+  },
+  {
+   "name": "Live chat 10 chats",
+   "price": "$143/month",
+   "billing": "monthly",
+   "included": "10 chats per month",
+   "overage": "",
+   "line": 250
+  },
+  {
+   "name": "Live chat 30 chats (Most popular)",
+   "price": "$335/month",
+   "billing": "monthly",
+   "included": "30 chats per month",
+   "overage": "",
+   "line": 256
+  },
+  {
+   "name": "Live chat 50 chats",
+   "price": "$520/month",
+   "billing": "monthly",
+   "included": "50 chats per month",
+   "overage": "",
+   "line": 263
+  },
+  {
+   "name": "Bundled 10 chats (add-on to virtual receptionist plan)",
+   "price": "$115",
+   "billing": "unknown",
+   "included": "Up to 10 chats",
+   "overage": "",
+   "line": 91
+  },
+  {
+   "name": "Bundled 30 chats (add-on to virtual receptionist plan)",
+   "price": "$268",
+   "billing": "unknown",
+   "included": "Up to 30 chats",
+   "overage": "",
+   "line": 98
+  },
+  {
+   "name": "Bundled 50 chats (add-on to virtual receptionist plan, Most popular)",
+   "price": "$416",
+   "billing": "unknown",
+   "included": "Up to 50 chats",
+   "overage": "",
+   "line": 106
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page shows two different sets of virtual receptionist prices for the same minute tiers: lines 167-186 and lines 189-210. Each price is followed by '/month'. The page doesn't say what separates the two sets (it may be a monthly vs. annual toggle, but that isn't stated), so the second set's billing is recorded as 'unknown'. The live chat plans are listed twice with the same prices (lines 250-263 and 269-281). The bundled chat add-ons are listed twice with the same prices (lines 88-108 and 111-128). Each bundled price is labeled '(a 20% savings)' and added to 'Your virtual receptionist plan'. The page doesn't say how often bundled prices are billed. Line 288-289: 'you can save 20% off chat pricing by adding chat to any virtual receptionist plan'. Line 217-218: optional AI enhancements come with all plans at no extra cost. The page doesn't state any overage or per-minute rates. Larger plans are available by talking to sales. The no-fee statement also appears on lines 137 and 292.",
+ "setup_fee": {
+  "text": "There are no additional or hidden fees for activation, onboarding, setup, customization, or coverage during certain periods.",
+  "line": 221
+ },
+ "free_trial": null
+}

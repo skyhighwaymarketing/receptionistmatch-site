@@ -1,0 +1,49 @@
+{
+ "vendor": "Goodcall",
+ "url": "https://www.goodcall.com/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/goodcall/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$79 a month",
+   "billing": "monthly",
+   "included": "100 unique customers a month (About 150 calls/month.)",
+   "overage": "then 79\u00a2 each",
+   "line": 13
+  },
+  {
+   "name": "Growth",
+   "price": "$129 a month",
+   "billing": "monthly",
+   "included": "500 unique customers a month (About 750 calls/month.)",
+   "overage": "then 26\u00a2 each",
+   "line": 28
+  },
+  {
+   "name": "Scale",
+   "price": "$299 a month",
+   "billing": "monthly",
+   "included": "2,000 unique customers a month (About 3,000 calls/month.)",
+   "overage": "then 15\u00a2 each",
+   "line": 42
+  }
+ ],
+ "dropped_untraced": [
+  {
+   "name": "Enterprise",
+   "price": "Volume pricing (Contact sales)",
+   "billing": "unknown",
+   "included": "More than 2,000 customers a month",
+   "overage": "",
+   "line": 55
+  }
+ ],
+ "notes": "Billing is per unique customer (one phone number, once a month), with no per-minute charges (lines 10, 58-59). Spam and wrong numbers don't count (line 58). Extra customers are billed at the plan's own rate with no penalty rate (line 60). A local number is included on every plan (line 62). AI usage test runs can be topped up \"$5 at a time\" (line 66). Enterprise has no published price: \"Volume pricing, onboarding and an SLA\", Contact sales (lines 55-56). The page does not mention a setup fee.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Is there a free trial? Better: a free demo agent. Build it, test it, hear it answer, and only pay when you connect a number. Nothing is locked while you're trying it out.",
+  "line": 67
+ }
+}

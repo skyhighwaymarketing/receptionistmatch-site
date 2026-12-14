@@ -1,0 +1,56 @@
+{
+ "vendor": "Rosie",
+ "url": "https://heyrosie.com/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/rosie/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Professional",
+   "price": "$49 per month",
+   "billing": "monthly",
+   "included": "250 minutes per month",
+   "overage": "",
+   "line": 20
+  },
+  {
+   "name": "Scale",
+   "price": "$149 per month",
+   "billing": "monthly",
+   "included": "1,000 minutes per month",
+   "overage": "",
+   "line": 31
+  },
+  {
+   "name": "Growth",
+   "price": "$299 per month",
+   "billing": "monthly",
+   "included": "2,000 minutes per month",
+   "overage": "",
+   "line": 44
+  },
+  {
+   "name": "Website Texting (Add-On)",
+   "price": "$50 per month",
+   "billing": "monthly",
+   "included": "25 conversations included per month",
+   "overage": "$1 per additional conversation",
+   "line": 93
+  },
+  {
+   "name": "Website Chat (Add-On)",
+   "price": "Free with all plans",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 81
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has a Pay Monthly / Pay Annually toggle with \"2 months free\" (lines 16-18), but no annual prices are shown. Only the monthly prices are listed. The FAQ asks \"What happens if I go over my minutes?\" (line 252), but the snapshot doesn't include the answer, so per-minute overage for the plans isn't recorded. The pricing block repeats at lines 97-175 with the same values. Line 302 also says \"7-day free trial. Cancel anytime.\"",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start your 7-day free trial.",
+  "line": 13
+ }
+}

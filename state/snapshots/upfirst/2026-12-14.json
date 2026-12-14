@@ -1,0 +1,88 @@
+{
+ "vendor": "Upfirst",
+ "url": "https://www.upfirst.ai/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/upfirst/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$24.95 billed monthly",
+   "billing": "monthly",
+   "included": "30 calls",
+   "overage": "$1.50 per extra call",
+   "line": 101
+  },
+  {
+   "name": "Starter",
+   "price": "$20 billed annually",
+   "billing": "annual",
+   "included": "30 calls",
+   "overage": "$1.50 per extra call",
+   "line": 102
+  },
+  {
+   "name": "Premium",
+   "price": "$59.95 billed monthly",
+   "billing": "monthly",
+   "included": "90 calls",
+   "overage": "$1 per extra call",
+   "line": 106
+  },
+  {
+   "name": "Premium",
+   "price": "$48 billed annually",
+   "billing": "annual",
+   "included": "90 calls",
+   "overage": "$1 per extra call",
+   "line": 107
+  },
+  {
+   "name": "Pro",
+   "price": "$159.95 billed monthly",
+   "billing": "monthly",
+   "included": "300 calls",
+   "overage": "75\u00a2 per extra call",
+   "line": 111
+  },
+  {
+   "name": "Pro",
+   "price": "$128 billed annually",
+   "billing": "annual",
+   "included": "300 calls",
+   "overage": "75\u00a2 per extra call",
+   "line": 112
+  },
+  {
+   "name": "Scale",
+   "price": "$299 billed monthly",
+   "billing": "monthly",
+   "included": "600 calls",
+   "overage": "70\u00a2 per extra call",
+   "line": 116
+  },
+  {
+   "name": "Scale",
+   "price": "$240 billed annually",
+   "billing": "annual",
+   "included": "600 calls",
+   "overage": "70\u00a2 per extra call",
+   "line": 117
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "1,000+ calls",
+   "overage": "",
+   "line": 121
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page shows the annual prices with \"/mo\" after them (lines 103, 108, 113, 118), so they are monthly rates when billed annually. Annual billing says \"Save 20%\" (line 98). All prices in USD, and spam doesn't count toward call volume (line 158). The page doesn't charge for calls under 15 seconds or calls where the caller never speaks (line 240). Trial details from line 244: \"Full access to every feature for 14 days or 100 calls, whichever comes first, plus 25 text messages,\" with no credit card required. The page names no setup fee. Porting your number has \"no extra charge\" (line 242), and there is a free 30-minute onboarding call (line 248). White-glove onboarding and done-for-you integrations are for Scale and Enterprise only (lines 146, 148). Each extra AI agent is \"$9.95 per month\" (line 254). There is no contract, and you can cancel anytime (line 246). Enterprise covers 1,000+ calls with volume discounts (lines 150-152). Line 256 says Pro and Scale get a priority support queue.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start using Upfirst for free for 14 days \u2014 no card required. Pick a plan when your trial is up.",
+  "line": 94
+ }
+}

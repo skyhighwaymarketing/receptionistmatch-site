@@ -1,0 +1,141 @@
+{
+ "vendor": "GoHighLevel AI Employee and Voice AI pricing",
+ "url": "https://help.gohighlevel.com/support/solutions/articles/155000006652-ai-product-pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/gohighlevel-ai-pricing/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "AI Employee Starter",
+   "price": "$20/month",
+   "billing": "monthly",
+   "included": "Ask AI / AI Studio / Creator Studio: Usage Included*; Content AI: Unlimited*; Voice AI: \u2014 (Not included; Pay-per-use)",
+   "overage": "Additional usage is billed at the applicable pay-per-use rates.",
+   "line": 203
+  },
+  {
+   "name": "AI Employee Growth",
+   "price": "$50/month",
+   "billing": "monthly",
+   "included": "Voice AI: 100 min/month; Conversation AI: 1,000 responses/month; Conversation AI Prompt Optimizer: 500 msg/month; Voice AI Prompt Optimizer: 100 min/month; Reviews AI: Unlimited*; Managed Agents: 100 runs/month; Ask AI / AI Studio / Creator Studio: 2x Usage Included*",
+   "overage": "Additional usage is billed at the applicable pay-per-use rates.",
+   "line": 209
+  },
+  {
+   "name": "AI Employee Unlimited",
+   "price": "$97/month",
+   "billing": "monthly",
+   "included": "Voice AI: Unlimited*; Conversation AI: Unlimited*; Prompt Optimizers: Unlimited*; Reviews AI: Unlimited*; Managed Agents: 2,500 runs/month; Ask AI / AI Studio / Creator Studio: 5x Usage Included*",
+   "overage": "Additional usage is billed at the applicable pay-per-use rates.",
+   "line": 214
+  },
+  {
+   "name": "Voice AI Pay-Per-Use \u2013 Voice Engine (May 20, 2026 onward)",
+   "price": "$0.045/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 680
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 Google Gemini 3.8 Live",
+   "price": "$0.10/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 609
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 Google Gemini 3.1 Flash Live Preview",
+   "price": "$0.10/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 612
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 OpenAI GPT Realtime 2.1",
+   "price": "$0.20/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 615
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 OpenAI GPT Realtime 2",
+   "price": "$0.20/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 618
+  },
+  {
+   "name": "Voice AI Speech-to-Speech \u2013 OpenAI GPT Live 1",
+   "price": "$0.12/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 621
+  },
+  {
+   "name": "Voice AI TTS \u2013 OpenAI TTS-1, GPT-4o Mini TTS",
+   "price": "$0.015/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 688
+  },
+  {
+   "name": "Voice AI TTS \u2013 Cartesia Sonic 3, Sonic 3 Latest",
+   "price": "$0.015/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 691
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs Flash V2.5, Flash V2",
+   "price": "$0.035/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 694
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs Multilingual V2",
+   "price": "$0.05/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 697
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs V3",
+   "price": "$0.17/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 700
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs V4",
+   "price": "$0.17/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 703
+  },
+  {
+   "name": "Voice AI TTS \u2013 ElevenLabs V4 Turbo",
+   "price": "$0.07/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 706
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The source is a HighLevel support article modified Thu, 10 Dec, 2026 (line 30). The AI Employee plans are subscriptions for each sub-account. The Starter plan is available only to agencies on the $497 Founder plan (lines 119, 203). Starter does not include any Voice AI allowance, so Voice AI on Starter is billed at pay-per-use rates (line 588). Growth's 100 Voice AI minutes/month cover inbound, outbound and widget calls combined (lines 582, 1033). 'Unlimited' allowances are subject to the Fair Use Policy (line 195). Extra usage is paused by default. To keep going past the allowance, Extra Usage must be enabled in AI Suite, and that usage is billed at pay-per-use rates (line 196). Phone System charges apply separately to all calls on every plan (lines 200, 596). Speech-to-Speech is one all-in-one per-minute rate. Traditional (TTS-based) Voice AI cost = minutes \u00d7 (Voice Engine $0.045/min + TTS rate) + LLM token cost + Phone System charges (line 640). Worked example: a 10-minute call with OpenAI TTS costs $0.60 before LLM and phone charges (lines 654-670). Voice AI LLM prices per 1M tokens (lines 712-750): Gemini 3.0 Flash $0.50; Gemini 3.1 Flash $0.25; GPT-4.1 Mini $0.40; GPT-4.1 $2.00; GPT-5 Nano $0.05; GPT-5 Mini $0.25; GPT-5 $1.25; GPT-5.1 $1.25; GPT-5.2 $1.75; GPT-5.6 Luna $0.20; Claude 4.5 Sonnet $3.00 (line 744); Claude 4.6 Sonnet $3.00. Inconsistency: 'Claude 4.5 Sonnet' is listed twice, at $3.00 (line 744) and at $1.00 (line 750). Voice AI Prompt Optimizer is billed at Voice AI pay-per-use rates (line 767). Prices before May 20, 2026 may show older bundled Voice AI pricing (line 676). The page does not mention a setup fee or a free trial for these plans. Managed Agents get 30 free test runs/month through the Test Section (line 955), but that is not a plan trial.",
+ "setup_fee": null,
+ "free_trial": null
+}

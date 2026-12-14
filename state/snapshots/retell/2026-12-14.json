@@ -1,0 +1,32 @@
+{
+ "vendor": "Retell AI",
+ "url": "https://www.retellai.com/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/retell/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay as you go",
+   "price": "$0.07-$0.31",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 104
+  },
+  {
+   "name": "Enterprise Plan",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 117
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Pay as you go is \"$0.07-$0.31 / min for AI Voice Agents\" (lines 104-105) with \"no commitments\". Lines 339-341 say \"No platform fees\" and \"No minimums, no contracts\". The page doesn't describe a time-limited trial. It only has the \"Try for free\" (line 87) and \"Sign up for free\" (line 107) buttons. The page doesn't state a setup fee. The only one-time fees are Twilio SMS registrations: $45.00 Standard Volume Brand (line 325), $4.00 Low Volume Brand (line 327) and $15.00 Campaign (line 329). Pay as you go includes \"20 Free Concurrent Calls\" (line 114). After that, concurrency is \"$8.00/month each\" (line 300; FAQ line 358). Enterprise is \"Custom Pricing\" for AI Voice Agents and AI Chat Agents (lines 117-118). It offers volume discounts, custom concurrency starting at 50+ calls (line 358), and add-ons for Dedicated Implementation Support and a Dedicated Stable Server. Stable Server is Enterprise only at \"+$0.02/min\" (line 185), and Stable Server Text is \"+$0.007/msg\" (line 188). Component rates: Retell Voice Infra $0.055/min (line 182), Tell-1 LLM $0.035/min (line 194), Retell Platform Voices $0.015/min (line 219), ElevenLabs $0.040+/min (line 232), US telephony through Twilio $0.015/min (line 255), US toll free $0.06/min (line 257), phone numbers $2.00/month (line 263), toll-free numbers $5.00/month (line 265), Verified Phone Number $10.00/month (line 267), Branded Call +$0.10/outbound call (line 269), Batch Call +$0.005/dial (line 296), and AI Quality Assurance $0.10/min after \"$10 of credits\" (lines 318-319). Conductor gives 30 free credits per user and 200 per workspace each day, then costs $0.20 per credit (lines 174-175). The calculator example is 550 calls at $0.105/min = $57.75 per month (lines 132-149). Model tiers in the estimator: $0.105/min, $0.134/min and $0.198/min (lines 138-142). Claude Startups members get 20% off Retell for 6 months (lines 334-335).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try for free",
+  "line": 87
+ }
+}

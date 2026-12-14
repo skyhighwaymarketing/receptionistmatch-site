@@ -1,0 +1,48 @@
+{
+ "vendor": "Smith.ai",
+ "url": "https://smith.ai/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/smith-ai/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$300 / month",
+   "billing": "monthly",
+   "included": "30 calls",
+   "overage": "$11.50/call over 30",
+   "line": 34
+  },
+  {
+   "name": "Basic",
+   "price": "$810 / month",
+   "billing": "monthly",
+   "included": "90 calls",
+   "overage": "$10.50/call over 90",
+   "line": 41
+  },
+  {
+   "name": "Pro",
+   "price": "$2,100 / month",
+   "billing": "monthly",
+   "included": "300 calls",
+   "overage": "$8.50/call over 300",
+   "line": 48
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 54
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The plans shown are for the Human-first (virtual receptionist) option. The page also shows AI-first and Hybrid options (lines 26-27) but gives no prices for them. Transfer destinations included: Starter 1, Basic 2, Pro 10 (lines 36-37, 43-44, 50-51). Enterprise: 'Ask about enterprise pricing... Price adjusted based on your needs' (lines 55-57). No free trial is mentioned. There is a 30-day money-back guarantee (line 58). The FAQ (line 194) also says 'If you decide Smith.ai isn't for you in the first two weeks, we'll refund your initial plan', which conflicts with 30 days. Refunds go up to $1,000, and overage is not covered (line 196). The service is month-to-month with no long-term contract (line 198). Paying for 12 months gets a 10% discount (line 213). Spam is not charged (lines 65, 203). Add-ons are charged per call (e.g., Book appointments $1.50, line 91; extra CRM $0.50/call, line 72) and per month (Additional transfer destinations $15.00, line 153; Business caller ID $10.00, line 149; Tracking numbers $5.00, line 157). The pricing block repeats at lines 357-371.",
+ "setup_fee": {
+  "text": "No setup fees",
+  "line": 62
+ },
+ "free_trial": null
+}

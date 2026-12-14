@@ -1,0 +1,69 @@
+{
+ "vendor": "Smith.ai AI Receptionist",
+ "url": "https://smith.ai/pricing/ai-receptionist",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/smith-ai-ai/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic",
+   "price": "$50/mo",
+   "billing": "monthly",
+   "included": "25 calls/month",
+   "overage": "$3.00 extra per real call",
+   "line": 39
+  },
+  {
+   "name": "Pro (75 calls)",
+   "price": "$150",
+   "billing": "monthly",
+   "included": "75 calls/month",
+   "overage": "$2.50 extra per real call",
+   "line": 56
+  },
+  {
+   "name": "Pro (150 calls)",
+   "price": "$270 -10%",
+   "billing": "monthly",
+   "included": "150",
+   "overage": "$2.30 extra per real call",
+   "line": 57
+  },
+  {
+   "name": "Pro (300 calls)",
+   "price": "$500 -17%",
+   "billing": "monthly",
+   "included": "300",
+   "overage": "$2.17 extra per real call",
+   "line": 58
+  },
+  {
+   "name": "Custom (300 calls)",
+   "price": "$500",
+   "billing": "monthly",
+   "included": "300 calls/month",
+   "overage": "$2.17 extra per real call",
+   "line": 71
+  },
+  {
+   "name": "Custom (500 calls)",
+   "price": "$800 -4%",
+   "billing": "monthly",
+   "included": "500",
+   "overage": "$2.10 extra per real call",
+   "line": 72
+  },
+  {
+   "name": "Custom (1000+ calls)",
+   "price": "$1,000+",
+   "billing": "monthly",
+   "included": "1000+",
+   "overage": "Custom",
+   "line": 73
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Billing is per call, not per minute (lines 229-230). The page lists these per-call rates: Basic $2.00, Pro $2.00/$1.80/$1.67, Custom $1.67/$1.60/Custom. The Feature guide's included-call counts (lines 100-107) match the $270, $500 and $800 tiers. Extra-call (overage) rates are on lines 119-129. Basic shows a '30-day money-back guarantee' (line 38). This is a refund guarantee, not a free trial. No setup fee is stated. 'Dedicated onboarding setup' is included in Pro tiers starting at $270/month (line 458). Service is month-to-month with no contract, and cancelling needs 30 days' notice (line 225). Up to 10% of calls can be removed from the bill each billing cycle as spam, and known spam calls are filtered out and don't count toward the quota (line 220). The '-10%', '-17%' and '-4%' labels are the page's per-call discount markers. The second rendering of the page (lines 455-465) repeats the same prices.",
+ "setup_fee": null,
+ "free_trial": null
+}

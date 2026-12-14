@@ -1,0 +1,64 @@
+{
+ "vendor": "Housecall Pro (AI Team / CSR AI)",
+ "url": "https://www.housecallpro.com/pricing/",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/housecall-pro/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic (annual)",
+   "price": "$59 /mo",
+   "billing": "annual",
+   "included": "1 user included",
+   "overage": "",
+   "line": 323
+  },
+  {
+   "name": "Basic (monthly)",
+   "price": "$79 /mo",
+   "billing": "monthly",
+   "included": "1 user included",
+   "overage": "",
+   "line": 324
+  },
+  {
+   "name": "Essentials (annual)",
+   "price": "$149 /mo",
+   "billing": "annual",
+   "included": "5 users included",
+   "overage": "",
+   "line": 360
+  },
+  {
+   "name": "Essentials (monthly)",
+   "price": "$189 /mo",
+   "billing": "monthly",
+   "included": "5 users included",
+   "overage": "",
+   "line": 361
+  },
+  {
+   "name": "Max (annual)",
+   "price": "$299 /mo",
+   "billing": "annual",
+   "included": "8 users included",
+   "overage": "*$35/mo per additional user",
+   "line": 397
+  },
+  {
+   "name": "Max (monthly)",
+   "price": "$329 /mo",
+   "billing": "monthly",
+   "included": "8 users included",
+   "overage": "*$35/mo per additional user",
+   "line": 398
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page gives no separate price for CSR AI or the AI Team. CSR AI appears only as an add-on under \"Get more done with Housecall Pro\" (lines 436-437), with no price. Line 430 lists \"AI team members to automate your work\" under \"Included in every Housecall Pro plan\". There are no per-minute or per-call prices. Promotion (lines 319-321, 356-358, 393-395): \"50% off for 3 months\". Discounted prices: Basic $39.50 /mo (from $79), Essentials $94.50 /mo (from $189), Max $164.50 /mo (from $329). Annual savings shown: Basic \"Saving $20/mo\" (line 322), Essentials \"Saving $40/mo\" (line 359), Max \"Saving $30/mo\" (line 396). The page marks the $59 Basic price \"(Billed annually)\" (lines 194-196). It does not label each annual or monthly price. The annual/monthly split above is inferred from the \"Saving\" lines and the Annual/Monthly toggle (lines 305-308). The other plan-card prices are placeholders shown as \"$XX /mo\". Max uses \"Book Demo\" instead of \"Get Started\". Line 407 says \"Additional users available for an extra fee\". Line 199: prices are in USD, excluding sales tax. Line 426: card processing as low as 2.59%. Line 502: 1% fee on bank payments. The free trial gives full access to the MAX plan for 14 days (line 507). No setup fee is mentioned.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try 14 days free. No credit card required. Cancel anytime.",
+  "line": 139
+ }
+}

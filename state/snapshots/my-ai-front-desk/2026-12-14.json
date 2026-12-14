@@ -1,0 +1,40 @@
+{
+ "vendor": "My AI Front Desk",
+ "url": "https://www.myaifrontdesk.com/pricing",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/my-ai-front-desk/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business-in-a-Box",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "200 voice minutes / month",
+   "overage": "Voice (per minute): 25 credits (1 credit = $0.01); 1,000 monthly overage credits + auto-reload ($10 for 1,000 credits)",
+   "line": 28
+  },
+  {
+   "name": "Business-in-a-Box (annual)",
+   "price": "$79/mo billed annually",
+   "billing": "annual",
+   "included": "200 voice minutes / month",
+   "overage": "Voice (per minute): 25 credits (1 credit = $0.01); 1,000 monthly overage credits + auto-reload ($10 for 1,000 credits)",
+   "line": 30
+  },
+  {
+   "name": "Partner / Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "Custom",
+   "overage": "Voice (per minute): As low as 7 credits",
+   "line": 44
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has no setup fee. Line 19 says \"No contracts, no hidden fees.\" Line 24 says \"Annually Save 20%.\" Line 33 says trial usage and charges \"depend on your chosen plan or agreed written offer.\" Line 422 says \"No credit card required.\" Line 392 says there is no permanently free plan. Overage credit rates on lines 182-196 for Business are: SMS 4 credits/message, Chatbot 5 credits/conversation, Form 4 credits/lead, Web Voicebot 25 credits/min. For Enterprise, SMS, Chatbot and Form rates are Custom, and voice and Web Voicebot are 'As low as 7 credits.' Unused pool credits expire monthly, and purchased credits never expire (line 120). The 'Most Popular' label (line 40) sits between the two plan cards, so it's unclear which plan it belongs to. Line 79 says 'all three plans,' but only two plans are listed. Competitor prices (lines 74, 388) and the $1,531/mo 'typical tech stack' figure (line 201) are not Frontdesk plans and were left out.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start 7-day free trial",
+  "line": 32
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "vendor": "VoiceNation",
+ "url": "https://www.voicenation.com/pricing/",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/voicenation/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "People Answering - 50 minutes",
+   "price": "$165/mo",
+   "billing": "monthly",
+   "included": "50 minutes",
+   "overage": "Extra minutes $2.85",
+   "line": 79
+  },
+  {
+   "name": "People Answering - 100 minutes",
+   "price": "$265/mo",
+   "billing": "monthly",
+   "included": "100 minutes",
+   "overage": "Extra minutes $2.65",
+   "line": 90
+  },
+  {
+   "name": "People Answering - 250 minutes",
+   "price": "$555/mo",
+   "billing": "monthly",
+   "included": "250 minutes",
+   "overage": "Extra minutes $2.39",
+   "line": 102
+  },
+  {
+   "name": "People Answering - 500 minutes",
+   "price": "$985/mo",
+   "billing": "monthly",
+   "included": "500 minutes",
+   "overage": "Extra minutes $2.09",
+   "line": 113
+  },
+  {
+   "name": "AI Answering - 50 calls",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "50 calls",
+   "overage": "Extra calls $2.39",
+   "line": 123
+  },
+  {
+   "name": "AI Answering - 100 calls",
+   "price": "$199/mo",
+   "billing": "monthly",
+   "included": "100 calls",
+   "overage": "Extra calls $2.19",
+   "line": 133
+  },
+  {
+   "name": "AI Answering - 250 calls",
+   "price": "$435/mo",
+   "billing": "monthly",
+   "included": "250 calls",
+   "overage": "Extra calls $1.89",
+   "line": 142
+  },
+  {
+   "name": "AI Answering - 500 calls",
+   "price": "$775/mo",
+   "billing": "monthly",
+   "included": "500 calls",
+   "overage": "Extra calls $1.69",
+   "line": 151
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The snapshot is branded Moneypenny, not VoiceNation (for example, lines 16, 177, 242). Each price has an \"Original price:\" label in front of it (lines 78, 89, 101, 112, 122, 132, 141, 150), but no sale or discounted price appears in the snapshot. Nothing on the page says whether plans are billed monthly or annually; prices are shown as /mo. No contract (line 81 and others). The FAQ says you need 30 days' notice to cancel, effective from your next billing date (line 184). The page says there are no feature tiers and no upsells (line 158). The page gives two phone numbers: 866-202-0005 (line 73) and a sales line, (877) 305-4386 (line 193). The FAQ prices (lines 178, 182, 188) match the plan cards.",
+ "setup_fee": null,
+ "free_trial": null
+}

@@ -1,0 +1,72 @@
+{
+ "vendor": "Jobber (AI Receptionist add-on)",
+ "url": "https://www.getjobber.com/pricing/",
+ "checked": "2026-12-14",
+ "source": "state/snapshots/jobber/2026-12-14.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Receptionist (add-on)",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 421
+  },
+  {
+   "name": "Grow (annual)",
+   "price": "$149/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 86
+  },
+  {
+   "name": "Grow (non-annual price shown)",
+   "price": "$199/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 84
+  },
+  {
+   "name": "Connect (annual)",
+   "price": "$99/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 103
+  },
+  {
+   "name": "Connect (non-annual price shown)",
+   "price": "$139/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 101
+  },
+  {
+   "name": "Core (annual)",
+   "price": "$29/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 119
+  },
+  {
+   "name": "Core (non-annual price shown)",
+   "price": "$49/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 117
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The Receptionist is a paid add-on at $99/mo (line 421). On the comparison table it shows as 'Add-on' for three plan columns (lines 167-169). The page gives no included minutes or calls, no overage rate and no per-minute price for Receptionist. The free trial leaves out paid add-ons, so Receptionist isn't part of the trial (line 444). The page shows each base plan at two prices while the toggle reads 'Applied: Annual' (line 81). The lower price is billed annually (lines 89, 106, 122). The higher price isn't labelled, so I'm guessing it's the monthly price. The page says 'Pricing displayed is Annual prepaid' (line 132). No price is shown for the Plus plan. All prices are in USD and exclude sales tax (line 132). The page lists 'Monthly Billing (no commitment)', 'Monthly Billing (1 year commitment)' and 'Annual (prepaid)' options (lines 435-440). Card processing is 2.9% + 30\u00a2, Tap to Pay is 2.7% + 30\u00a2 and ACH is 1%. No setup fee is mentioned. White glove onboarding is shown as a 'Value', not a fee.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "For 14 days you get full access to all of Jobber's features on the Plus plan, with the exception of paid add-ons\u2014no credit card required.",
+  "line": 444
+ }
+}

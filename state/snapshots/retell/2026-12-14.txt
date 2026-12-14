@@ -1,0 +1,447 @@
+# Retell AI | https://www.retellai.com/pricing | fetched 2026-12-14 | HTTP 200 | 53 price mentions
+Retell crosses $100M in revenue run rate.
+Read our story
+Product
+Build
+Tell-1
+Retell's LLM, the #1 model for contact centers
+Call Transfer
+Switch between human and AI
+Book Appointments
+Check availability and book
+Knowledge Base
+AI uses existing knowledge
+Navigate IVR
+Handle keypad menus
+Deploy
+Dialer
+Run high volume campaigns
+Branded Call ID
+Your business name as a caller ID
+Verified Phone Numbers
+Prevent spam flags
+Monitor
+Post Call Analysis
+Uncover what's working
+AI Quality Assurance
+Improve reliability at scale
+Simulation Testing Suite
+End to end test coverage
+Updated Simulation Testing Suite: audio simulations and ASR transcription tests
+See release notes
+Solutions
+Industries
+Healthcare
+Financial Services
+Insurance
+Logistics
+Retail & Consumer Goods
+Travel & Hospitality
+Debt Collection
+Use cases
+Overview
+AI Dispatch Service
+Lead Qualification
+AI Receptionist
+AI Customer Service
+AI Answering Service
+Hire a certified Retell solution partner
+See Customer Stories
+Hear from our customers
+See customer stories
+Developers
+Resources
+Documentation
+Status
+Glossary
+Learn
+Integrations
+Overview
+Make
+Twilio
+Vonage
+Go High Level
+n8n
+Hubspot
+Resources
+News
+Blog
+Changelog
+Community
+Events
+Customer Stories
+Company
+About Us
+Careers We’re hiring
+Newsroom
+Brand Assets
+Trust Center
+Partners
+Solution Partner Program
+Solution Partner Directory
+App Partner Directory
+Creator Partners
+Pricing
+Contact sales
+Login
+Contact sales
+Try for free
+Product
+Solutions
+Developers
+Resources
+Pricing
+Try for free
+Contact sales
+Build, deploy, and manage next-generation AI voice agents that sound human, execute tasks, and scale effortlessly.
+Product
+Solutions
+Developers
+Resources
+Overview
+Built to scale with you
+From quick-start simplicity to enterprise-grade security, compliance, and support. Retell meets you wherever you are.
+Pay as you go
+$0.07-$0.31
+min for AI Voice Agents
+Go live in minutes. Full platform access with no commitments. Build, test, deploy, and only pay for your usage.
+Sign up for free
+Key Features Include
+Full Platform Access
+Pre-built Agent Templates
+Call Analytics and Transcripts
+Simulation Testing
+Webhooks and API Access
+20 Free Concurrent Calls
+Community and Email Support
+Enterprise Plan
+Custom Pricing
+for AI Voice Agents and AI Chat Agents
+Custom pricing with volume discounts as you grow. Forward deployed engineers and deployment strategists build with you, backed by our best practices and a dedicated support line.
+Book a Demo
+Everything from pay as you go, plus
+Dedicated Implementation Support (add-on)
+Custom MSA/DPA terms
+Role-based Access Control
+Dedicated Stable Server (add-on)
+Custom SSO
+High Cap on Concurrent Calls
+24/7 Omnichannel Support with Dedicated Portal
+Estimate your monthly cost
+Set your call volume and pick a model. See your monthly cost in seconds.
+Calls per month
+550
+0
+5,000
+Average cost per call
+$0.105
+Best value
+$0.105/min
+Balanced
+$0.134/min
+Most powerful
+$0.198/min
+Assumptions
+LLM: Tell-1
+Voice: Retell
+Retell Voice Infra
+Average call length: 1 min
+Estimated monthly cost
+$57.75
+$0.105 per minute
+550 minutes
+For more detailed configurations, use the following full calculator.
+Full calculator
+Detailed
+component pricing
+Every unit price in one place, in the order you build an agent. Hover the info icon for details.
+Agent type
+Voice Agent
+Chat Agent
+01
+Build
+02
+Connect
+03
+Test
+04
+Deploy
+05
+Analyze
+06
+Additional Features
+Conductor
+Conductor, the AI assistant in your Retell workspace, runs on credits. Each message uses credits by its Conductor reasoning level.
+30 free credits per user and 200 per workspace, every day
+$0.20 per credit after that Overage bills only after a workspace admin turns it on.
+Build
+The voice engine, models, voices, and features inside your agent.
+Voice engine
+Rate
+Retell Voice Infra
+The Retell platform fee for every voice call. It covers speech recognition, turn taking, and the link between your LLM, voice, tools, and phone line. Billed per second for the full call, with any voice engine.
+$0.055/min
+Stable Server
+Enterprise only
++$0.02/min
+Stable Server Text
+Enterprise only
++$0.007/msg
+LLM
+Compare models on Retell Bench
+Tell-1
+Recommended
+Tell-1 product page
+$0.035/min
+OpenAI GPT
+21 models
+$0.0016+/min
+Anthropic Claude
+8 models
+$0.0032+/min
+Google Gemini
+9 models
+$0.0080+/min
+Speech to speech models
+Browse and test voices
+No charge for voice agents
+OpenAI GPT Realtime
+6 models
+$0.070+/min
+Grok Voice 3.0
+$0.135/min
+GPT-Live 1
+Plus the backend LLM price per minute.
+$0.05/min
+Text to speech
+Browse and test voices
+No charge for voice agents
+Retell Platform Voices
+$0.015/min
+Minimax Voices
+$0.015/min
+Fish Voices
+$0.015/min
+Cartesia Voices
+$0.015/min
+OpenAI Voices
+$0.015/min
+Inworld Voices
+$0.015/min
+ElevenLabs
+6 models
+$0.040+/min
+Agent features
+Knowledge Base (storage)
+First 10 - Free Allowance
+$8.00/month each
+Knowledge Base (usage)
++$0.005/min
+Advanced Denoising
++$0.005/min
+Safety Guardrails
++$0.005/min
+PII Removal
++$0.01/min
+Conversational Personality
+Applies when the agent uses the conversational personality setting.
++$0.005/min
+Connect
+Telephony, phone numbers, and SMS that link your agent to callers.
+Telephony
+Rate
+No charge for voice agents
+Retell Twilio/Telnyx
+United States (Twilio)
+$0.015/min
+US toll free (Twilio)
+$0.06/min
+SIP trunking or custom telephony
+No charge
+Phone numbers
+Retell Phone Numbers
+No charge for custom phone numbers
+$2.00/month
+US toll free phone number
+$5.00/month
+Verified Phone Number
+$10.00/month
+Branded Call
++$0.10/outbound call
+CPS upgrade (Twilio, Telnyx)
+$25.00/month each
+SMS
+SMS
+$0.01/msg
+Retell SMS
+No charge for custom telephony SMS
+$20.00/month
+Test
+Test your agent before it takes live calls.
+Testing
+Rate
+Simulated chat
+The agent and the simulated user each bill per message at their model chat rate.
+Chat rate per message
+Batch test
+Chat rates for every case, plus one Post Call Analysis unit per case for grading.
+Chat rate + 1 unit per case
+Web call test
+A test call to your agent from your browser in the dashboard. It bills like any web call: Retell Voice Infra, your LLM, your voice, and any add ons. No telephony charge.
+Voice rate per min, no telephony
+Deploy
+Run your agent at scale, with tools and contact data.
+Outbound calls
+Rate
+Batch Call
++$0.005/dial
+Concurrency
+Concurrency (active calls)
+First 20
+$8.00/month each
+Tools and contact data
+Pre and Post Session Tools
+$0.015/inference
+Contact Memory
+$0.005/update
+Merge Contact Field
+Bills each time a CRM sync or Post Call Analysis field mapping set to Merge combines a new value with a text field that already holds a value.
+$0.005/merge
+Analyze
+Review your calls and measure quality.
+Call analysis
+Rate
+Post Call Analysis
+Bills one analysis unit per call at the chat rate of the analysis model. Default model: GPT 5.6 Terra.
+Free on light models
+Model rate per call
+AI Quality Assurance
+$10 of credits
+$0.10/min
+Additional Features
+One time fees.
+One time fees
+Rate
+Twilio SMS Standard Volume Brand Registration
+$45.00 one time
+Twilio SMS Low Volume Brand Registration
+$4.00 one time
+Twilio SMS Campaign Registration
+$15.00 one time
+Some charges apply only under set conditions, for example surcharges. See the pricing docs
+for details
+Claude Startups
+Retell is now part of the Claude Startup Stack
+Claude Startups members get 20% off
+Retell for 6 months Claim the offer
+Advantages
+The go-to Voice AI platform speaks for itself
+All-In Features
+No platform fees, no feature gating. Every plan gets full access to the entire platform.
+Usage-Based Billing
+You pay only for what you consume. No minimums, no contracts, no surprises.
+Launch in Minutes
+Go from signup to live agent in minutes. Pre-built templates and simulation testing get you to production fast.
+Enterprise Ready
+SOC 2 certified, HIPAA-ready, with SSO and custom compliance terms. Built for teams that can’t compromise on security.
+Common questions
+How do you calculate the minutes?
+Each call is tracked to the nearest second. At the end of each billing cycle, we charge based on your total accumulated minutes. No rounding up per call, no inflated bills.
+Does billing continue after a transfer?
+Once the call is transferred, the AI voice agent fee stops. Only the telephony fee continues for the remainder of the transferred call.
+Am I charged during silence or hold time?
+Yes. Billing covers the entire duration of the call because the speech-to-text engine remains active and listening throughout, even during silence.
+How do I access invoices and add company details?
+Invoices are available in the Billing tab after each billing cycle. Make sure to add your company information before the billing date so it appears on your invoice.
+Do I get charged for failed calls or voicemails?
+You are only charged for connected calls. If a call fails to connect, you won’t be billed. For calls that reach voicemail, billing applies only for the duration the AI agent is active on the line.
+How do concurrent call limits work?
+Every account includes 20 concurrent calls for free. Need more? Additional capacity is $8 per concurrent call per month. Add or remove anytime as your volume changes. Enterprise plans offer custom concurrency starting at 50+ calls.
+Time to hire your AI call center
+Revolutionize your call operation with Retell.
+Try For Free
+Book a demo
+Products
+Build
+Call Transfer
+Book Appointments
+Knowledge Base
+Navigate IVR
+Deploy
+Batch Call
+Branded Call ID
+Verified Phone Numbers
+Monitor
+Post Call Analysis
+AI Quality Assurance
+Solutions
+Industries
+Overview
+Healthcare
+Financial Services
+Insurance
+Logistics
+Retail & Consumer Goods
+Travel & Hospitality
+Debt Collection
+Use Cases
+Overview
+AI Receptionist
+Lead Qualification
+AI Dispatch Service
+AI Auto Dialer
+AI Answering Service
+AI IVR
+AI Appointment Setter
+AI Telemarketing
+Resources
+Product & Support
+Documentation
+Model Benchmark
+Pricing
+Changelog
+Blog
+Customer Stories
+Events
+Area Code
+Glossary
+Learn
+Retell University
+Status Page
+AI Instructions
+Compare Products
+Competitors Overview
+VS
+Sierra
+VS
+Decagon
+VS
+Bland
+VS
+Vapi
+VS
+Synthflow
+VS
+Thoughtly
+Partners
+Solution Partner Program
+Solution Partner Directory
+App Partner Directory
+Creator Partners
+Company
+About Us
+Careers
+Newsroom
+Social Media
+LinkedIn
+X
+Youtube
+Community
+Discord
+© 2026 Retell AI
+Trust Center
+Privacy Policy
+HIPAA
+Terms Of Service
+Add Retell AI as a preferred source on Google
+Retell
