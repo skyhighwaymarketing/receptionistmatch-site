@@ -11,7 +11,7 @@ If you want a live person answering nights, weekends and holidays, [AnswerHero](
 
 Prices come from each vendor's own pricing page, checked November 13, 2026.
 
-An AI receptionist is software that answers your phone. An answering service is live people. Both can cover nights. The big difference is what happens when the 2 a.m. call is a real emergency.
+An AI receptionist is software that answers your phone. An answering service is live people. Both can cover nights. The big difference is what happens when the 2 a.m. call is a real emergency. If you only want night callers to get an automatic text, our [missed call text back guide](/missed-call-text-back/) shows what that covers and what it doesn't.
 
 ## After-hours coverage at a glance
 

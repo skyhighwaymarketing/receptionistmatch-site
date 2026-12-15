@@ -58,7 +58,7 @@ What that changes for you:
 
 ## Who it fits
 
-You also want the CRM, booking calendars, texting and review requests in one place. HighLevel's FAQ says most users replace their CRM, scheduler, SMS tools and review software with it. The AI Employee Growth plan includes Reviews AI on top of the 100 Voice AI minutes. A salon, dental office or home service shop paying for several of those tools now may come out ahead. So may a shop whose marketing agency already runs it on HighLevel.
+You also want the CRM, booking calendars, texting and review requests in one place. HighLevel's FAQ says most users replace their CRM, scheduler, SMS tools and review software with it. The AI Employee Growth plan includes Reviews AI on top of the 100 Voice AI minutes. A salon, dental office or home service shop paying for several of those tools now may come out ahead. So may a shop whose marketing agency already runs it on HighLevel. If you only want an automatic text sent to callers you miss, HighLevel's phone system has a setting for that, covered in our [missed call text back guide](/missed-call-text-back/).
 
 It also holds up at high volume. At 1,000 minutes, Starter plus AI Unlimited is about $194 plus phone charges, subject to fair use.
 

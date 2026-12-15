@@ -51,7 +51,7 @@ Smith.ai runs its AI first. Its page says a complex call "can be transferred to 
 
 ## Texting callers
 
-None of these pricing pages lists an automatic missed-call text-back by name. An AI receptionist answers the call first, so fewer calls are missed. If texting matters, My AI Front Desk's $99 plan includes 400 texts, two-way SMS and follow-up sequences, like texting a new lead and then emailing the next day. Extra texts cost 4 credits, about $0.04 each. Upfirst includes two-way texting on every plan.
+None of these pricing pages lists an automatic missed-call text-back by name. For how text-back works on its own and where GoHighLevel offers it, see our [missed call text back guide](/missed-call-text-back/). An AI receptionist answers the call first, so fewer calls are missed. If texting matters, My AI Front Desk's $99 plan includes 400 texts, two-way SMS and follow-up sequences, like texting a new lead and then emailing the next day. Extra texts cost 4 credits, about $0.04 each. Upfirst includes two-way texting on every plan.
 
 **Not for you if** you only want your phone answered. My AI Front Desk's plan bundles chat, a CRM and texting.
 

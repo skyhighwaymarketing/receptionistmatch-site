@@ -188,7 +188,7 @@
    "slug": "missed-call-text-back",
    "keyword": "missed call text back",
    "type": "pillar",
-   "status": "ready",
+   "status": "published",
    "gate": "passed",
    "gate_note": "2026-12-06 BF58 GATE PASSED (Michael 'Yes, queue GHL topics'): Google 480 KD9 (CPC $19), Bing 20. Top 10 = SaaS feature pages, GHL agency playbooks (pintox, responsebird, ghlstars), Kixie templates, a Reddit thread; no neutral page on when text-back is enough versus answering the call. Grounding: new snapshot of GHL's official missed call text back help article + vendors whose snapshots mention missed-call texting (Nextiva, Smith.ai AI, My AI Front Desk, Upfirst). DataForSEO Google US + Bing 13wk, 2026-12-06 BF58; files ~/blog-analytics/state/rm_topic_fill_2026-12-06/, log ~/blog-analytics/state/rm_top10_owners_2026-12-06.md",
    "angle": "Missed call text back, answer first: an automatic text sent to anyone whose call you miss, so the caller is not lost to the next business on the list. Explain how it works (call forwarding or a tracked number, the trigger, the message), what it can and cannot do (it does not answer the call, qualify an emergency or book a job unless someone replies), and the honest limits (callers who hang up and dial a competitor, landlines that cannot get texts, texting consent and A2P 10DLC registration). Then when text-back alone is enough, when you want an AI receptionist that answers and texts, and when you need a live answering service. Show who offers it from each vendor's own page: GoHighLevel's missed call text back setup, and the AI receptionists whose pages mention missed-call texting. Who it is NOT for: emergency trades where a 2 a.m. caller needs a person now (link /after-hours-answering-service/). No ranking by payout.",
@@ -199,7 +199,8 @@
     "smith-ai-ai",
     "my-ai-front-desk",
     "upfirst"
-   ]
+   ],
+   "published": "2026-12-15"
   },
   {
    "slug": "answering-service-for-plumbers",

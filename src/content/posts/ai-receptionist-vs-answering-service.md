@@ -31,7 +31,7 @@ Prices come from each vendor's own pricing page, checked November 11, 2026.
 ## Choose an AI receptionist if
 
 - Most calls are booking, hours, pricing and "do you service my area?"
-- You miss calls because you're on a job, not because callers need a person.
+- You miss calls because you're on a job, not because callers need a person. If a quick text to the caller would be enough, compare that cheaper route in our [missed call text back guide](/missed-call-text-back/).
 - Your budget is under $100 a month. See [how much an AI receptionist costs](/ai-receptionist-cost/).
 
 **Not for you if** a wrong answer is expensive, like emergency triage or legal intake, unless it passes those calls to a person. Law firms weighing an AI receptionist against live intake can see both side by side in our [legal answering service guide](/legal-answering-service/).
