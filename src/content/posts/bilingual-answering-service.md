@@ -3,7 +3,7 @@ title: "Bilingual Answering Service: Spanish Prices Compared"
 description: "Which answering services and AI receptionists answer in Spanish, what it costs extra, how many languages each AI handles, and who sends English notes."
 type: pricing
 published: 2026-11-20
-pricesChecked: 2026-12-06
+pricesChecked: 2026-12-14
 keyword: bilingual answering service
 draft: false
 ---
@@ -18,7 +18,7 @@ An answering service means live people answer. An AI receptionist is software. B
 | Service | Type | Languages | Extra cost for Spanish | Cheapest way in | Notes or transcript in your language |
 |---|---|---|---|---|---|
 | [PATLive](https://www.patlive.com/pricing/) | Live | English and Spanish | None, plus a free "press 1 or 2" auto attendant | $49 plus $2.99/min, or $99 for 50 min | The pricing page doesn't say |
-| [Posh](https://www.posh.com/pricing) | Live | English and Spanish | None, included in all plans | $65 plus $2.30/min, or $130 for 50 min | The pricing page doesn't say |
+| [Posh](https://www.posh.com/pricing) | Live | English and Spanish | None, included in all plans | $65 plus $2.35/min, or $135 for 50 min | The pricing page doesn't say |
 | [VoiceNation](https://www.voicenation.com/pricing/) | Live | "Bilingual answering," languages not listed | None, per its FAQ | $165 for 50 min | The pricing page doesn't say |
 | [Abby Connect](https://www.abby.com/pricing/) | Live, AI or both | English and Spanish | Included in every plan | $164 for 50 Abby Minutes | The pricing page doesn't say |
 | [Ruby](https://www.ruby.com/pricing/) | Live | Spanish and bilingual handling "available" | Listed as an optional feature | $250 for 50 min | Lists "AI-powered transcripts," language not stated |
@@ -35,7 +35,7 @@ Two pages don't list languages at all: [Smith.ai's AI Receptionist](https://smit
 
 **PATLive** charges nothing extra for Spanish. It includes a free auto attendant so callers can press 1 for English or 2 for Spanish. It bills only time a receptionist is live on your call. It has a 14-day free trial and no contracts.
 
-**Posh** includes bilingual English and Spanish receptionists on every plan. Chïc is $65 a month plus $2.30 a minute. Its minutes count task time for your account, not just talk time. Free trial: 7 days or 250 minutes, no card.
+**Posh** includes bilingual English and Spanish receptionists on every plan. Chïc is $65 a month plus $2.35 a minute. Its minutes count task time for your account, not just talk time. Free trial: 7 days or 250 minutes, no card.
 
 **VoiceNation** answers "Are there extra fees for bilingual answering or call transfers?" with "No." Plans start at $165 for 50 minutes, then $2.85 a minute.
 

@@ -3,7 +3,7 @@ title: "AI Receptionist Free Trial: Every Vendor's Terms (2026)"
 description: "Free trials and free plans from every AI receptionist: length, call caps, card needed, setup fees, what happens when it ends, and a one-week test plan."
 type: pricing
 published: 2026-11-12
-pricesChecked: 2026-12-06
+pricesChecked: 2026-12-14
 keyword: ai receptionist free trial
 draft: false
 ---
@@ -71,7 +71,7 @@ Seven days is enough if you plan it.
 If the test shows your callers need a person, live answering services offer trials too:
 
 - **[PATLive](https://www.patlive.com/pricing/):** 14 days free on any plan. When it ends, service continues and your plan begins. From $99 for 50 minutes.
-- **[Posh](https://www.posh.com/pricing):** 7 days or 250 minutes, whichever comes first, no card. From $130 for 50 minutes.
+- **[Posh](https://www.posh.com/pricing):** 7 days or 250 minutes, whichever comes first, no card. From $135 for 50 minutes.
 - **[Abby Connect](https://www.abby.com/pricing/):** a free trial on every plan, no setup fee. From $164 for 50 Abby Minutes.
 - **[Smith.ai live](https://smith.ai/pricing):** no trial, but a 30-day money-back guarantee, up to $1,000, overage excluded. From $300 for 30 calls.
 - **[Ruby](https://www.ruby.com/pricing/):** no trial mentioned. From $250 for 50 minutes.

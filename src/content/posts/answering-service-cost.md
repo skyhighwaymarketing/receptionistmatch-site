@@ -3,7 +3,7 @@ title: "Answering Service Cost in 2026: Prices From 7 Services"
 description: "What a live answering service costs per month and per minute, from seven services' own pricing pages, at 50, 200 and 500 minutes a month."
 type: pricing
 published: 2026-11-11
-pricesChecked: 2026-12-06
+pricesChecked: 2026-12-14
 keyword: answering service cost
 draft: false
 ---
@@ -16,7 +16,7 @@ These are live people answering your phone. If most of your calls are booking an
 | Service | 50 minutes | 200 minutes | 500 minutes | Past the limit |
 |---|---|---|---|---|
 | [PATLive](https://www.patlive.com/pricing/) | $99 | $349 | $759 | $2.29 to $1.79/min |
-| [Posh](https://www.posh.com/pricing) | $130 | $420 | $975 | $2.20 to $1.95/min |
+| [Posh](https://www.posh.com/pricing) | $135 | $435 | $1,005 | $2.25 to $2.00/min |
 | [Abby Connect](https://www.abby.com/pricing/) | $164 | $599 | $1,380 | Your plan's minute rate |
 | [VoiceNation](https://www.voicenation.com/pricing/) | $165 | $555 (250 min) | $985 | $2.85 to $2.09/min |
 | [Ruby](https://www.ruby.com/pricing/) | $250 | $720 | $1,725 | Not stated |
@@ -29,7 +29,7 @@ These are live people answering your phone. If most of your calls are booking an
 | Service | Entry plan | Cost per included minute |
 |---|---|---|
 | [PATLive](https://www.patlive.com/pricing/) | $99 for 50 min | $1.98 |
-| [Posh](https://www.posh.com/pricing) | $130 for 50 min | $2.60 |
+| [Posh](https://www.posh.com/pricing) | $135 for 50 min | $2.70 |
 | [Abby Connect](https://www.abby.com/pricing/) | $164 for 50 min | $3.28 |
 | [VoiceNation](https://www.voicenation.com/pricing/) | $165 for 50 min | $3.30 |
 | [Ruby](https://www.ruby.com/pricing/) | $250 for 50 min | $5.00 |
@@ -41,7 +41,7 @@ Bigger plans cost less per minute. At 200 minutes, PATLive works out to about $1
 If you get only a handful of calls, three services sell a plan with no minutes included:
 
 - [PATLive](https://www.patlive.com/pricing/): $49 a month plus $2.99 a minute.
-- [Posh](https://www.posh.com/pricing): $65 a month plus $2.30 a minute.
+- [Posh](https://www.posh.com/pricing): $65 a month plus $2.35 a minute.
 - [Continental Message Solution](https://www.continentalmessage.com/pricing/): $50 every 28 days, at your plan's additional-minute rate.
 
 At about 20 minutes a month or more, PATLive's 50-minute plan becomes cheaper than its pay-as-you-go plan. If you get only a handful of calls, our [cheap answering service](/cheap-answering-service/) ranking sorts every live plan by its lowest monthly entry price. If you only need nights and weekends covered, see [after-hours answering service prices](/after-hours-answering-service/) for which services charge extra for those hours.

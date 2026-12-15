@@ -3,7 +3,7 @@ title: "Cheap Answering Service: Lowest Live Prices in 2026"
 description: "The cheapest live answering services ranked by monthly entry price, plus no-minimum plans for under 20 calls a month and what each cheap tier leaves out."
 type: pricing
 published: 2026-11-17
-pricesChecked: 2026-12-06
+pricesChecked: 2026-12-14
 keyword: cheap answering service
 draft: false
 ---
@@ -20,10 +20,10 @@ An answering service means live people answer your phone. An AI receptionist is 
 | 1 | [AnswerHero](https://answerhero.com/pricing-plans/) Economy | $39 | 10 | $1.99 | Call routing and forwarding on all plans | 24/7/365, no holiday fees |
 | 2 | [PATLive](https://www.patlive.com/pricing/) Pay as you go | $49 | 0 | $2.99 | Call screening and transfers on every plan | No night or weekend fees |
 | 3 | [Continental Message Solution](https://www.continentalmessage.com/pricing/) Pay As You Go | $50 per 28 days | 0 | Not stated, ask your rep | The pricing page doesn't say | The pricing page doesn't say |
-| 4 | [Posh](https://www.posh.com/pricing) Chïc | $65 | 0 | $2.30 | To you, if your app status allows | 24/7, no extra fees |
+| 4 | [Posh](https://www.posh.com/pricing) Chïc | $65 | 0 | $2.35 | To you, if your app status allows | 24/7, no extra fees |
 | 5 | [AnswerHero](https://answerhero.com/pricing-plans/) Starter | $79 | 50 | $1.89 | Same as Economy | 24/7/365 |
 | 6 | [PATLive](https://www.patlive.com/pricing/) 50 minutes | $99 | 50 | $2.29 | Same as pay as you go | No night or weekend fees |
-| 7 | [Posh](https://www.posh.com/pricing) Vogue | $130 | 50 | $2.20 | Same as Chïc | 24/7 |
+| 7 | [Posh](https://www.posh.com/pricing) Vogue | $135 | 50 | $2.25 | Same as Chïc | 24/7 |
 | 8 | [Abby Connect](https://www.abby.com/pricing/) Starter | $164 | 50 Abby Minutes | Your plan's Abby Minute rate | Calls handled by your instructions | No weekend upcharge |
 | 9 | [VoiceNation](https://www.voicenation.com/pricing/) 50 minutes | $165 | 50 | $2.85 | Warm transfer included | 24/7 |
 | 10 | [Ruby](https://www.ruby.com/pricing/) 50 minutes | $250 | 50 | Not stated | The pricing page doesn't say | No fees for "coverage during certain periods" |
@@ -40,15 +40,15 @@ PATLive's page says 50 minutes is "about 20 calls." That's about 2.5 minutes a c
 | AnswerHero Starter | $79 | $79 |
 | PATLive Pay as you go | about $123.75 | about $198.50 |
 | PATLive 50 minutes | $99 | $99 |
-| Posh Chïc | about $122.50 | about $180 |
-| Posh Vogue | $130 | $130 |
+| Posh Chïc | about $123.75 | about $182.50 |
+| Posh Vogue | $135 | $135 |
 | Continental Pay As You Go | $50 per 28 days, plus minutes at a rate the page doesn't state | Same |
 
 When should you leave the no-minimum plan for a bigger one?
 
 - **AnswerHero:** past about 30 minutes, Starter beats Economy.
 - **PATLive:** past about 17 minutes, the 50-minute plan beats pay as you go.
-- **Posh:** past about 28 minutes, Vogue beats Chïc.
+- **Posh:** past about 30 minutes, Vogue beats Chïc.
 
 ## What the cheap tier leaves out
 
@@ -81,7 +81,7 @@ Full plan tables are in [how much an AI receptionist costs](/ai-receptionist-cos
 ## How to pick
 
 1. **Count last month's calls and minutes.** If you don't track minutes, multiply calls by 2.5.
-2. **Under about 30 minutes:** AnswerHero Economy costs least at every volume in the table above. Pick PATLive pay as you go (under about 17 minutes) if you want its listed emergency dispatch, or Posh Chïc (under about 28 minutes) if you want app-based transfers.
+2. **Under about 30 minutes:** AnswerHero Economy costs least at every volume in the table above. Pick PATLive pay as you go (under about 17 minutes) if you want its listed emergency dispatch, or Posh Chïc (under about 30 minutes) if you want app-based transfers.
 3. **Around 20 calls:** a 50-minute plan is cheaper. AnswerHero Starter has the lowest price for one.
 4. **Ask two questions:** what the cheap plan leaves out, and the extra-minute rate.
 

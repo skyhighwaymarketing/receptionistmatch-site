@@ -3,7 +3,7 @@ title: "After Hours Answering Service: Night and Weekend Prices"
 description: "After hours answering service prices for nights, weekends and holidays: live and AI options, after-hours-only billing, and who takes a 2 a.m. emergency."
 type: pricing
 published: 2026-11-13
-pricesChecked: 2026-12-06
+pricesChecked: 2026-12-14
 keyword: after hours answering service
 draft: false
 ---
@@ -19,7 +19,7 @@ An AI receptionist is software that answers your phone. An answering service is 
 |---|---|---|---|---|
 | [AnswerHero](https://answerhero.com/pricing-plans/) | Live | $79 for 50 min ($39 for 10) | None on weekends or holidays | Lists urgent call answering and call dispatching |
 | [PATLive](https://www.patlive.com/pricing/) | Live | $49 plus $2.99/min, or $99 for 50 min | None, holidays included | Emergency dispatch on every plan |
-| [Posh](https://www.posh.com/pricing) | Live | $65 plus $2.30/min | No extra fees, per the page | Transfers to you if your app status allows |
+| [Posh](https://www.posh.com/pricing) | Live | $65 plus $2.35/min | No extra fees, per the page | Transfers to you if your app status allows |
 | [Abby Connect](https://www.abby.com/pricing/) | Live, AI or both | $164 for 50 Abby Minutes | No weekend upcharge | Handled per your instructions; dispatch not mentioned |
 | [VoiceNation](https://www.voicenation.com/pricing/) | Live | $165 for 50 min | 24/7 included | Warm transfer included |
 | [Ruby](https://www.ruby.com/pricing/) | Live | $250 for 50 min | None for "coverage during certain periods" | The pricing page doesn't say |
@@ -44,7 +44,7 @@ If you only forward nights and weekends, your volume is small. That makes plan m
 When does pay-as-you-go stop making sense?
 
 - **PATLive:** past about 17 minutes a month, the $99 plan beats $49 plus $2.99 a minute.
-- **Posh:** past about 28 minutes, the $130 plan for 50 minutes beats $65 plus $2.30 a minute.
+- **Posh:** past about 30 minutes, the $135 plan for 50 minutes beats $65 plus $2.35 a minute.
 - **AnswerHero:** past about 30 minutes, the $79 plan beats the $39 plan with 10 minutes and $1.99 per extra minute.
 
 Continental Message Solution bills every 28 days, which means 13 bills a year. Its page also says setup fees vary. For every plan size, see [answering service cost](/answering-service-cost/).
