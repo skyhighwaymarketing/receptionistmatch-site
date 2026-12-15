@@ -3,11 +3,11 @@ title: "Answering Service for Small Business: 2026 Buyer's Guide"
 description: "How to pick an answering service for a small business: live vs AI, which plan size fits your calls, and real starting prices from each service's own page."
 type: pillar
 published: 2026-11-11
-pricesChecked: 2026-11-11
+pricesChecked: 2026-12-14
 keyword: answering service for small business
 draft: false
 ---
-**Short answer:** most small businesses need one of two things. **A live answering service** (real people) starts around $99 to $165 a month for 50 minutes: [PATLive](https://www.patlive.com/pricing/) at $99, [Posh](https://www.posh.com/pricing) at $130, [Abby Connect](https://www.abby.com/pricing/) at $164, [VoiceNation](https://www.voicenation.com/pricing/) at $165. **An AI receptionist** starts around $25 to $50 a month for far more calls: [Answrr](https://tryanswrr.com/pricing) at $49 for 250 minutes. Pick live people if your callers need judgment. Pick AI if most calls are booking, hours and pricing questions. If you go the AI route, our [best AI receptionist guide](/best-ai-receptionist/) picks one vendor for each job, from calendar booking to Jobber and CRM tools.
+**Short answer:** most small businesses need one of two things. **A live answering service** (real people) starts around $99 to $165 a month for 50 minutes: [PATLive](https://www.patlive.com/pricing/) at $99, [Posh](https://www.posh.com/pricing) at $135, [Abby Connect](https://www.abby.com/pricing/) at $164, [VoiceNation](https://www.voicenation.com/pricing/) at $165. **An AI receptionist** starts around $25 to $50 a month for far more calls: [Answrr](https://tryanswrr.com/pricing) at $49 for 250 minutes. Pick live people if your callers need judgment. Pick AI if most calls are booking, hours and pricing questions. If you go the AI route, our [best AI receptionist guide](/best-ai-receptionist/) picks one vendor for each job, from calendar booking to Jobber and CRM tools.
 
 Prices below come from each service's own pricing page, checked November 11, 2026.
 
@@ -16,7 +16,7 @@ Prices below come from each service's own pricing page, checked November 11, 202
 | Service | Type | Starts at | Included | Free trial |
 |---|---|---|---|---|
 | [PATLive](https://www.patlive.com/pricing/) | Live people | $99/mo | 50 minutes | Yes |
-| [Posh](https://www.posh.com/pricing) | Live people | $130/mo | 50 minutes | Yes |
+| [Posh](https://www.posh.com/pricing) | Live people | $135/mo | 50 minutes | Yes |
 | [Abby Connect](https://www.abby.com/pricing/) | Live people | $164/mo | 50 minutes | Yes, every plan |
 | [VoiceNation](https://www.voicenation.com/pricing/) | Live people | $165/mo | 50 minutes | Not mentioned |
 | [Ruby](https://www.ruby.com/pricing/) | Live people | $250/mo | 50 minutes | Not mentioned |
