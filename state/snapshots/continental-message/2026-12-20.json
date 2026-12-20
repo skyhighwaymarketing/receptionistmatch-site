@@ -1,0 +1,56 @@
+{
+ "vendor": "Continental Message Solution",
+ "url": "https://www.continentalmessage.com/pricing/",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/continental-message/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay As You Go",
+   "price": "$50 /28-day",
+   "billing": "unknown",
+   "included": "No included minutes",
+   "overage": "Billed at plan's Additional Minute rate (rate not stated; ask rep)",
+   "line": 65
+  },
+  {
+   "name": "Starter Plan",
+   "price": "$150 /28-day",
+   "billing": "unknown",
+   "included": "100 minutes included",
+   "overage": "Billed at plan's Additional Minute rate (rate not stated; ask rep)",
+   "line": 70
+  },
+  {
+   "name": "Small Biz Plan",
+   "price": "$300 /28-day",
+   "billing": "unknown",
+   "included": "250 minutes included",
+   "overage": "Billed at plan's Additional Minute rate (rate not stated; ask rep)",
+   "line": 75
+  },
+  {
+   "name": "Standard Plan",
+   "price": "$575 /28-day",
+   "billing": "unknown",
+   "included": "500 minutes included",
+   "overage": "Billed at plan's Additional Minute rate (rate not stated; ask rep)",
+   "line": 80
+  },
+  {
+   "name": "Custom Program (Enterprise)",
+   "price": "Personalized Quote",
+   "billing": "unknown",
+   "included": "For 1,000+ minute plans and multi-location accounts",
+   "overage": "",
+   "line": 85
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices are billed per 28-day cycle, not per calendar month. The billing field is 'unknown' because there is no 28-day option. Line 60 says 'Plans start as low as $50/month' and calls every quote tailored. Line 87 says all plans and prices can be customised and negotiated. Overage is billed at the plan's 'Additional Minute rate', but the page does not give the rate (line 128). Plans are month-to-month with a 28-day cancellation policy (line 132). You can move up or down a plan with no penalty (line 120). The page claims 'Zero hidden platform fees' (line 102).",
+ "setup_fee": {
+  "text": "Setup fees vary depending on account complexity. Your rep will walk you through this when you get your quote.",
+  "line": 124
+ },
+ "free_trial": null
+}

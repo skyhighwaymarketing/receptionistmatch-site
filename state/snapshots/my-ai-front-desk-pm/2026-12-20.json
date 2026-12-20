@@ -1,0 +1,12 @@
+{
+ "vendor": "My AI Front Desk for property management",
+ "url": "https://www.myaifrontdesk.com/property-management",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/my-ai-front-desk-pm/2026-12-20.txt",
+ "published": false,
+ "plans": [],
+ "dropped_untraced": [],
+ "notes": "No published plans or prices. The only pricing statement is line 685: \"Pricing reflects your interaction volume, integrations, and rollout needs. Book a demo with our team to scope a plan around your workflows.\" The snapshot is branded Bevado (\u00a9 2026 Bevado, Inc., line 785), not My AI Front Desk. Either the vendor rebranded or this is the wrong page, so check before relying on it. The footer's \"Free AI tools\" links (lines 751-767) are standalone free tools, not a stated free trial, so they are not recorded as a trial. The page does not mention a setup fee, included minutes, or overage rates.",
+ "setup_fee": null,
+ "free_trial": null
+}

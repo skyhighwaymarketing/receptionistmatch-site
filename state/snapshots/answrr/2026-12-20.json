@@ -1,0 +1,59 @@
+{
+ "vendor": "Answrr",
+ "url": "https://tryanswrr.com/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/answrr/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Solo",
+   "price": "$ 49 /month",
+   "billing": "monthly",
+   "included": "250 minutes included",
+   "overage": "top-ups at $ 0.25 /min",
+   "line": 14
+  },
+  {
+   "name": "Growth",
+   "price": "$ 99 /month",
+   "billing": "monthly",
+   "included": "700 minutes included",
+   "overage": "top-ups at $ 0.20 /min",
+   "line": 24
+  },
+  {
+   "name": "Pro",
+   "price": "$ 199 /month",
+   "billing": "monthly",
+   "included": "1,600 minutes included",
+   "overage": "top-ups at $ 0.15 /min",
+   "line": 33
+  },
+  {
+   "name": "Agency Reseller",
+   "price": "$ 247 /month",
+   "billing": "monthly",
+   "included": "2,000 pooled minutes",
+   "overage": "top-ups at $ 0.10 /min",
+   "line": 44
+  },
+  {
+   "name": "Agency White-Label",
+   "price": "$ 497 /month",
+   "billing": "monthly",
+   "included": "6,000 pooled minutes",
+   "overage": "top-ups at $ 0.08 /min",
+   "line": 53
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Each price is followed by \"/month\" on the next line (15, 25, 34, 45, 54). Setup: line 12 says \"Every plan includes every feature and a free setup call with our team.\" The page gives no explicit setup fee amount. Free trial: also on line 104, \"Try it free. We'll set it up with you.\" The page doesn't say how long the trial lasts. Receptionist limits: Solo up to 3 (line 17), Growth up to 10 (line 27), Pro up to 25 (line 36), and both agency plans up to 100 (lines 47 and 56). Agency plans include client portals on your domain and one minute pool shared between clients. Overage (line 96): you top up from the dashboard at your plan's top-up rate. The FAQ questions on rollover, cancellation and credit cards appear without answers in the snapshot. Lines 69-85 of the comparison table match the card prices.",
+ "setup_fee": {
+  "text": "Setup on us.",
+  "line": 11
+ },
+ "free_trial": {
+  "text": "Start free trial",
+  "line": 8
+ }
+}

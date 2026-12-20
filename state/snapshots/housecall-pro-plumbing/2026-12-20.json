@@ -1,0 +1,56 @@
+{
+ "vendor": "Housecall Pro for plumbers",
+ "url": "https://www.housecallpro.com/industries/plumbing-software/",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/housecall-pro-plumbing/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic (Individual)",
+   "price": "$79 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 320
+  },
+  {
+   "name": "Essentials (Individual)",
+   "price": "$229 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 359
+  },
+  {
+   "name": "Essentials (Teams)",
+   "price": "$299 /mo",
+   "billing": "unknown",
+   "included": "5 users included",
+   "overage": "*$100/mo per additional user",
+   "line": 360
+  },
+  {
+   "name": "Max (Individual)",
+   "price": "$349 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 401
+  },
+  {
+   "name": "Max (Teams)",
+   "price": "$649 /mo",
+   "billing": "unknown",
+   "included": "8 users included",
+   "overage": "*$75/mo per additional user",
+   "line": 402
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has an Annual/Monthly billing switch (lines 299-302) and an Individual/Teams switch (lines 303-305), but the snapshot does not say which price goes with which billing cycle, so billing is marked unknown. Basic shows $79 /mo twice (lines 320-321) and lists only 1 user, so it is recorded once. The Individual/Teams labels are inferred from the user counts: 1 user vs. 5 or 8 users included. The page also offers a limited-time promo of 50% off for 3 months: Basic $39.50 /mo (lines 317, 319), Essentials $114.50 /mo (356) and $149.50 /mo (358), Max $174.50 /mo (398) and $324.50 /mo (400). Placeholder '$XX /mo' entries also appear. Banner (line 4): 'Last chance: 50% off 3 months + free coaching.' Max uses 'Book Demo' instead of 'Get Started'. The page lists no call minutes or per-minute pricing for CSR AI or call answering. 'No credit card required.' appears at line 138.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "We also provide a 14-day free trial so you can explore our features before committing.",
+  "line": 458
+ }
+}

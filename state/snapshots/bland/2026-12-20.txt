@@ -1,0 +1,248 @@
+# Bland AI | https://www.bland.ai/pricing | fetched 2026-12-20 | HTTP 200 | 19 price mentions
+Skip to content
+Product
+Solutions
+Customers
+Pricing
+Docs
+Log in
+Book a demo
+Product
+Solutions
+Customers
+Pricing
+Docs
+Log in
+Clear pricing across every call
+No token charges, model-provider pass-throughs, or surprise bills.
+For small teams
+Start
+2 credits + an inbound number ($15/mo value).
+$0.14
+/min
+$0 platform fee. No card required.
+Start building
+$0.05/transfer min
+10 concurrent calls
+100 calls/day
+10 knowledge bases
+For teams
+Build
+Lower per-minute rates. Higher rate limits.
+$0.12
+/min
+$299/month platform fee
+Start building
+$0.04/transfer min
+50 concurrent calls
+2,000 calls/day
+50 knowledge bases
+For organizations
+Enterprise
+Dedicated infrastructure with the controls regulated teams require.
+Custom
+Contracted to your volume.
+Talk to our team
+Concurrency sized to your volume
+Isolated infrastructure, run by Bland
+Forward deployed engineer available
+BAA, SSO, data residency
+Included in your per-minute rate
+LLM
+No token charges
+STT
+Real-time transcription
+TTS
+Premium voices
+Compare plans
+Feature
+Start
+Build
+Enterprise
+Usage + scale
+Talk time rate
+$0.14/min
+$0.12/min
+Custom
+Transfer time rate
+$0.05/min
+$0.04/min
+Custom
+Daily cap
+100 calls
+2,000 calls
+Unlimited
+Hourly cap
+100 calls
+1,000 calls
+Unlimited
+Concurrent calls
+10 calls
+50 calls
+Custom
+Voice limit
+1
+5
+Unlimited
+Knowledge bases
+10
+50
+Unlimited
+Infrastructure & reliability
+Version lock
+Uptime SLA
+99.9%
+Dedicated orchestration server
+—
+—
+Priority call queue
+—
+—
+Isolated infrastructure, run by Bland
+—
+—
+Dedicated GPUs run by Bland
+—
+—
+Available
+Custom voice actor
+—
+—
+Available
+Core features
+Integrations
+Conversational pathways
+Automations
+SMS and web chat
+—
+—
+Appointment scheduling node
+—
+—
+SMS node (in-call texts)
+—
+—
+iMessage
+—
+—
+Advanced features
+Warm transfers
+—
+—
+Live transfers
+—
+—
+Guardrails (protected calls)
+—
+—
+Alarms and monitoring
+—
+—
+Knowledge base gaps
+—
+—
+Citations
+—
+—
+Outcomes
+—
+—
+Custom dialing
+—
+—
+Custom code extraction
+—
+—
+Compliance & security
+BAA
+—
+—
+SSO
+—
+—
+JWT signatures
+—
+—
+Data residency
+—
+—
+Support
+Account and billing support
+Slack channel with Bland team
+—
+—
+Forward deployed engineers
+—
+—
+Pricing questions
+How do I get started?
++
+Sign up on the Start plan and you get two credits plus an inbound number valued at $15/month, with no card required.
+How does Bland's pricing compare to platforms like Vapi or Retell?
++
+Vapi lists $0.05 a minute for hosting and Retell lists $0.055 a minute for voice infrastructure, as of November 2026, and each bills its language model, transcription, and speech on top. Bland's per-minute rate covers its language model, speech-to-text, and text-to-speech in one number, with no token charges and no model-provider pass-throughs. Phone is billed separately, on a customer's own carrier or Bland's at pass-through cost.
+Can we bring our own telephony provider?
++
+Yes. Bland integrates with your existing Twilio account, with SIP trunks from any contact-center or telephony provider, or you can use Bland's built-in Twilio at pass-through cost. BYOT customers do not pay transfer fees. You handle carrier costs directly and Bland charges only the per-minute AI rate.
+What does Bland cost in total?
++
+Bland's per-minute rate covers its language model, speech-to-text, and text-to-speech: $0.14 a minute on Start, a self-serve plan with no platform fee, or $0.12 a minute on Build, a self-serve plan with a $299 monthly platform fee. Transfer time is $0.05 a minute on Start and $0.04 on Build. Phone is billed separately, on a customer's own carrier or Bland's at pass-through cost. There are no token charges. Enterprise pricing is custom, set with Bland's sales team.
+Is Bland HIPAA, SOC 2, GDPR, and PCI compliant?
++
+Yes. SOC 2 Type II (independently audited), HIPAA compliant with a signed BAA, GDPR compliant with a DPA, and PCI DSS v4.0.1 self-attested. Bland's FedRAMP status: FedRAMP 20x Class C (Moderate), certified 17 November 2026, FedRAMP Marketplace FR2628647242. Compliance documentation is available under NDA on Enterprise.
+Who runs the implementation?
++
+Our forward-deployed engineering team works directly with yours to build, optimize, and scale the deployment. Enterprise plans include FDE support.
+Voice AI agents on Bland’s own models.
+Product
+Overview
+Pricing
+Agent Phone Plan
+Speech
+Integrations
+Norm
+Changelog
+Solutions
+AI receptionist
+Customer service
+Outbound sales
+Lead qualification
+Industries
+Solutions by need
+Enterprise call centers
+Government
+SMB answering service
+IVR replacement
+AI IVR
+No-code AI agents
+Conversational AI
+Compare
+Compare platforms
+Compare TTS
+Compare US vs EU vendors
+Compare full stack vs assembled
+Compare agent phone plans
+Resources
+Blog
+Documentation
+Customers
+Glossary
+Alternatives
+HIPAA voice AI
+ElevenLabs alternative
+Company
+About
+Enterprise
+Partners
+Careers
+Contact
+Legal
+Terms of service
+Privacy policy
+Cookie policy
+Your Privacy Choices
+DPA
+Subprocessors
+Trust & security
+© 2026 Bland. All rights reserved.
+SOC 2 · HIPAA · FedRAMP 20x Class C (Moderate)

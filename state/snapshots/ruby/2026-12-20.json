@@ -1,0 +1,128 @@
+{
+ "vendor": "Ruby",
+ "url": "https://www.ruby.com/pricing/",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/ruby/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Virtual receptionist 50 minutes (price set 1)",
+   "price": "$255/month",
+   "billing": "monthly",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 167
+  },
+  {
+   "name": "Virtual receptionist 100 minutes (price set 1)",
+   "price": "$405/month",
+   "billing": "monthly",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 173
+  },
+  {
+   "name": "Virtual receptionist 200 minutes (price set 1, Most popular)",
+   "price": "$740/month",
+   "billing": "monthly",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 180
+  },
+  {
+   "name": "Virtual receptionist 500 minutes (price set 1)",
+   "price": "$1,770/month",
+   "billing": "monthly",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 186
+  },
+  {
+   "name": "Virtual receptionist 50 minutes (price set 2)",
+   "price": "$250/month",
+   "billing": "unknown",
+   "included": "50 minutes per month",
+   "overage": "",
+   "line": 192
+  },
+  {
+   "name": "Virtual receptionist 100 minutes (price set 2)",
+   "price": "$395/month",
+   "billing": "unknown",
+   "included": "100 minutes per month",
+   "overage": "",
+   "line": 198
+  },
+  {
+   "name": "Virtual receptionist 200 minutes (price set 2)",
+   "price": "$720/month",
+   "billing": "unknown",
+   "included": "200 minutes per month",
+   "overage": "",
+   "line": 204
+  },
+  {
+   "name": "Virtual receptionist 500 minutes (price set 2)",
+   "price": "$1,725/month",
+   "billing": "unknown",
+   "included": "500 minutes per month",
+   "overage": "",
+   "line": 210
+  },
+  {
+   "name": "Live chat 10 chats",
+   "price": "$143/month",
+   "billing": "monthly",
+   "included": "10 chats per month",
+   "overage": "",
+   "line": 250
+  },
+  {
+   "name": "Live chat 30 chats (Most popular)",
+   "price": "$335/month",
+   "billing": "monthly",
+   "included": "30 chats per month",
+   "overage": "",
+   "line": 256
+  },
+  {
+   "name": "Live chat 50 chats",
+   "price": "$520/month",
+   "billing": "monthly",
+   "included": "50 chats per month",
+   "overage": "",
+   "line": 263
+  },
+  {
+   "name": "Bundled chat add-on 10 chats",
+   "price": "$115",
+   "billing": "unknown",
+   "included": "Up to 10 chats",
+   "overage": "",
+   "line": 91
+  },
+  {
+   "name": "Bundled chat add-on 30 chats",
+   "price": "$268",
+   "billing": "unknown",
+   "included": "Up to 30 chats",
+   "overage": "",
+   "line": 98
+  },
+  {
+   "name": "Bundled chat add-on 50 chats (Most popular)",
+   "price": "$416",
+   "billing": "unknown",
+   "included": "Up to 50 chats",
+   "overage": "",
+   "line": 106
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page shows two sets of prices for the virtual receptionist plans with no labels. Set 1 is on lines 164-188 and set 2 is on lines 189-212. Both say '/month', and the page does not say what separates them (it might be a monthly vs. annual toggle, but that is not stated). Bundled chat prices are added to 'Your virtual receptionist plan' and are described as '(a 20% savings)'. Line 288-289 says: 'you can save 20% off chat pricing by adding chat to any virtual receptionist plan'. Bundled prices are on lines 87-108 and repeated on lines 110-130. Live chat prices are repeated on lines 266-283. No overage rates are stated. For larger plans, the page says 'just talk to us'. Optional AI enhancements are offered at no extra cost (lines 217-218).",
+ "setup_fee": {
+  "text": "There are no additional or hidden fees for activation, onboarding, setup, customization, or coverage during certain periods.",
+  "line": 137
+ },
+ "free_trial": null
+}

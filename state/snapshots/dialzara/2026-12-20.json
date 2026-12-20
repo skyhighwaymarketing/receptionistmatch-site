@@ -1,0 +1,99 @@
+{
+ "vendor": "Dialzara",
+ "url": "https://www.dialzara.com/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/dialzara/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business Lite",
+   "price": "$ 29/month",
+   "billing": "monthly",
+   "included": "Up to 60 minutes of talk time included",
+   "overage": "$0.48/min",
+   "line": 13
+  },
+  {
+   "name": "Business Pro",
+   "price": "$ 99/month",
+   "billing": "monthly",
+   "included": "Up to 220 minutes of talk time included",
+   "overage": "$0.45/min",
+   "line": 32
+  },
+  {
+   "name": "Business Plus",
+   "price": "$ 199/month",
+   "billing": "monthly",
+   "included": "Up to 500 minutes of talk time included",
+   "overage": "$0.40/min",
+   "line": 52
+  },
+  {
+   "name": "Business Elite",
+   "price": "$ 349/month",
+   "billing": "monthly",
+   "included": "Up to 1000 minutes of talk time included",
+   "overage": "$0.35/min",
+   "line": 71
+  },
+  {
+   "name": "Done for You!",
+   "price": "$ 1,500 + per month",
+   "billing": "monthly",
+   "included": "Inquire for details",
+   "overage": "Inquire for details",
+   "line": 90
+  },
+  {
+   "name": "Outbound Starter",
+   "price": "$ 750/month",
+   "billing": "monthly",
+   "included": "1,500 contacts / month",
+   "overage": "",
+   "line": 238
+  },
+  {
+   "name": "Outbound Growth",
+   "price": "$ 1,000/month",
+   "billing": "monthly",
+   "included": "2,000 contacts / month",
+   "overage": "",
+   "line": 253
+  },
+  {
+   "name": "Outbound Scale",
+   "price": "$ 1,500/month",
+   "billing": "monthly",
+   "included": "3,000 contacts / month",
+   "overage": "",
+   "line": 267
+  },
+  {
+   "name": "AI SMS Agent",
+   "price": "$19/month + $0.05 per AI message",
+   "billing": "monthly",
+   "included": "",
+   "overage": "$0.05 per AI message",
+   "line": 286
+  },
+  {
+   "name": "AI Website Chatbot",
+   "price": "$39/month standalone \u00b7 Free with voice plans",
+   "billing": "monthly",
+   "included": "Standalone plan includes unlimited sessions. Bundled with any voice plan: 100 sessions/month free",
+   "overage": "$0.15 per additional session (bundled with voice plan)",
+   "line": 295
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices on the page are monthly. Line 330 says \"Annual pricing available\" but gives no annual prices. Done for You! is a starting price (\"Starting at $1,500 \u2014 inquire for a quote\", line 154). Outbound plans charge per contact, not per minute, and the page lists no overage rate for them. Custom outbound plans are available on request (line 281). For the SMS agent, carrier fees are passed through at $0.0083 per segment (line 288). White-label/partner pricing is custom, and the page lists no prices for it. Phone number costs are asked in an FAQ (line 316), but the answer isn't shown on the page. Conflict: on the Business Lite card, blind transfer has a check (line 23) and warm transfer has an \u2715 (line 25). The comparison table agrees: blind is checked and warm is a dash (lines 174/180).",
+ "setup_fee": {
+  "text": "No setup fees.",
+  "line": 331
+ },
+ "free_trial": {
+  "text": "7-day free trial",
+  "line": 11
+ }
+}

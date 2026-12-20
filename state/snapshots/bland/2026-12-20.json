@@ -1,0 +1,37 @@
+{
+ "vendor": "Bland AI",
+ "url": "https://www.bland.ai/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/bland/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Start",
+   "price": "$0.14/min",
+   "billing": "per-minute",
+   "included": "2 credits + an inbound number ($15/mo value).",
+   "overage": "",
+   "line": 20
+  },
+  {
+   "name": "Build",
+   "price": "$0.12/min",
+   "billing": "per-minute",
+   "included": "",
+   "overage": "",
+   "line": 31
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 42
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page shows each price split across two lines (\"$0.14\" on line 20, \"/min\" on line 21; \"$0.12\" on line 31, \"/min\" on line 32). Start: \"$0 platform fee. No card required.\" (line 22). Build: \"$299/month platform fee\" (line 33). Enterprise: \"Contracted to your volume.\" (line 43). Transfer time: Start \"$0.05/transfer min\" (line 24), Build \"$0.04/transfer min\" (line 35), Enterprise Custom (line 69). Limits: Start has 10 concurrent calls, 100 calls/day, 100 calls/hour, 1 voice, 10 knowledge bases. Build has 50 concurrent, 2,000/day, 1,000/hour, 5 voices, 50 knowledge bases. Enterprise has custom concurrency and unlimited caps, voices and knowledge bases. The per-minute rate includes LLM, STT and TTS, with no token charges (lines 49-55, 188). Phone is billed separately, either on your own carrier or on Bland's at pass-through cost (line 188). Customers who bring their own telephony (BYOT) pay no transfer fees (line 185). The page never says 'free trial', so the trial field is blank. Start includes 2 credits plus an inbound number ($15/month value) with no card required (lines 19, 22, 179). No setup fee is mentioned.",
+ "setup_fee": null,
+ "free_trial": null
+}

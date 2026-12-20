@@ -1,0 +1,80 @@
+{
+ "vendor": "Jobber (AI Receptionist add-on)",
+ "url": "https://www.getjobber.com/pricing/",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/jobber/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Receptionist (add-on)",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 421
+  },
+  {
+   "name": "Core",
+   "price": "$29/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 119
+  },
+  {
+   "name": "Core (non-annual / strikethrough price)",
+   "price": "$49/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 117
+  },
+  {
+   "name": "Connect",
+   "price": "$99/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 103
+  },
+  {
+   "name": "Connect (non-annual / strikethrough price)",
+   "price": "$139/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 101
+  },
+  {
+   "name": "Grow",
+   "price": "$149/mo",
+   "billing": "annual",
+   "included": "1 user",
+   "overage": "",
+   "line": 86
+  },
+  {
+   "name": "Grow (non-annual / strikethrough price)",
+   "price": "$199/mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 84
+  },
+  {
+   "name": "Plus",
+   "price": "$399/month",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 440
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The Receptionist add-on is $99/mo (line 421). The page lists no included minutes or calls and no overage rates for it. Add-ons are billed monthly even if the plan is paid annually, and can be cancelled at any time (line 467). The comparison table shows Receptionist as an 'Add-on' on three of the four plan columns (lines 167-169). It does not say which plan the remaining column is, and gives no Receptionist entry for it. The free trial leaves out paid add-ons, so Receptionist is not part of the trial (line 464). Base plan prices are shown with 'Applied: Annual' selected (line 81). The lower price on each card is marked 'Billed annually'. The higher price on each card ($199/$139/$49) is not labeled with a billing type, so I marked it unknown. Plus at $399/month (annual billing) appears only in the FAQ (line 440). Extra users cost $29/month each (lines 444, 450). All prices are in USD and exclude sales tax (line 132). Card processing is 2.9% + 30\u00a2, Tap to Pay is 2.7% + 30\u00a2, ACH is 1%, and instant payouts add a 1% fee. The page lists no setup fee. White glove onboarding is shown as a '$599 Value', not as a fee.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "For 14 days you get full access to all of Jobber's features on the Plus plan, with the exception of paid add-ons\u2014no credit card required.",
+  "line": 464
+ }
+}

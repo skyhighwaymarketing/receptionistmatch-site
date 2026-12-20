@@ -1,0 +1,48 @@
+{
+ "vendor": "Smith.ai",
+ "url": "https://smith.ai/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/smith-ai/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$300 / month",
+   "billing": "monthly",
+   "included": "30 calls",
+   "overage": "$11.50/call over 30",
+   "line": 19
+  },
+  {
+   "name": "Basic",
+   "price": "$810 / month",
+   "billing": "monthly",
+   "included": "90 calls",
+   "overage": "$10.50/call over 90",
+   "line": 26
+  },
+  {
+   "name": "Pro",
+   "price": "$2,100 / month",
+   "billing": "monthly",
+   "included": "300 calls",
+   "overage": "$8.50/call over 300",
+   "line": 33
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 39
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "These are the Human-first (virtual receptionist) plans. The page also has AI-first and Hybrid tabs (lines 11-12), but their prices are not in the snapshot. Free transfer destinations: Starter 1 (line 21-22), Basic 2 (line 28-29), Pro 10 (line 35-36). Enterprise says 'Ask about enterprise pricing' (line 40). There is no free trial. Instead there is a 30-day money-back guarantee (line 43): refund of the plan and add-ons up to $1,000, and overage is not included (line 181). The FAQ conflicts with itself: line 179 says 'If you decide Smith.ai isn't for you in the first two weeks', but line 180 says to email within 30 days. Month-to-month with no long-term contract (line 183). 10% discount for subscribing for 12 months (line 198). Spam is not charged if Caller ID passes (line 188). Per-call add-ons range from $0.25 to $1.50 (lines 74-131). Per-month add-ons: Business caller ID for outbound $10.00, additional transfer destinations $15.00, inbound call tracking numbers $5.00 (lines 132-144). Each additional CRM is $0.50/call (line 57).",
+ "setup_fee": {
+  "text": "No setup fees",
+  "line": 47
+ },
+ "free_trial": null
+}

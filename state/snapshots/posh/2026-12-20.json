@@ -1,0 +1,72 @@
+{
+ "vendor": "Posh",
+ "url": "https://www.posh.com/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/posh/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Ch\u00efc",
+   "price": "$65.00",
+   "billing": "monthly",
+   "included": "0 Receptionist minutes included",
+   "overage": "$2.35/ per minute",
+   "line": 71
+  },
+  {
+   "name": "Vogue",
+   "price": "$135.00",
+   "billing": "monthly",
+   "included": "50 Receptionist minutes included",
+   "overage": "$2.25/ per add. minute",
+   "line": 77
+  },
+  {
+   "name": "Elegant",
+   "price": "$220.00",
+   "billing": "monthly",
+   "included": "100 Receptionist minutes included",
+   "overage": "$2.20/ per add. minute",
+   "line": 83
+  },
+  {
+   "name": "Luxurious",
+   "price": "$435.00",
+   "billing": "monthly",
+   "included": "200 Receptionist minutes included",
+   "overage": "$2.15/ per add. minute",
+   "line": 89
+  },
+  {
+   "name": "Prestigious",
+   "price": "$725.00",
+   "billing": "monthly",
+   "included": "350 Receptionist minutes included",
+   "overage": "$2.05/ per add. minute",
+   "line": 95
+  },
+  {
+   "name": "Lavish",
+   "price": "$1,005.00",
+   "billing": "monthly",
+   "included": "500 Receptionist minutes included",
+   "overage": "$2.00/ per add. minute",
+   "line": 101
+  },
+  {
+   "name": "Exclusive",
+   "price": "$1,955.00",
+   "billing": "monthly",
+   "included": "1000 Receptionist minutes included",
+   "overage": "$1.95/ per add. minute",
+   "line": 107
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The same 7 plans appear three times with matching prices (lines 68-109, 118-188, 190-232). The second and third listings are marked \"*Effective 1/1/27\" (lines 189, 233), but the page footer says \u00a9 2026. These prices may not be in effect yet, and the page does not show any current pricing. Elegant is labeled \"Most popular\" (line 202), and the third listing says \"from\" before each price. The page does not mention a setup fee. The FAQ \"Are there any other fees?\" answers \"Nope... All our plans include all features at no additional cost.\" (lines 286-288). Billing is a true monthly cycle on month-to-month agreements, with no long-term contract (lines 290, 292). Account setup takes 24-48 hours (line 294). Chic example from the FAQ: (15 minutes x $2.35) + $65 = $100.25 (line 281). The page links to separate AI-enabled receptionist plans but gives no prices for them (line 234).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "The free trial period is good for seven days or 250 receptionist minutes, whichever comes first. This is an excellent opportunity to experience Posh with no obligations and zero strings attached. We don't even require any credit card info.",
+  "line": 296
+ }
+}

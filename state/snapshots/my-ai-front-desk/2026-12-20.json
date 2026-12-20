@@ -1,0 +1,40 @@
+{
+ "vendor": "My AI Front Desk",
+ "url": "https://www.myaifrontdesk.com/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/my-ai-front-desk/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business-in-a-Box (monthly)",
+   "price": "$99 /mo",
+   "billing": "monthly",
+   "included": "200 voice minutes / month; 100 chatbot convos \u00b7 400 SMS; 1,000 monthly overage credits + auto-reload",
+   "overage": "Voice (per minute) 25 credits; 1 credit = $0.01; Auto-reload: $10 for 1,000 credits",
+   "line": 66
+  },
+  {
+   "name": "Business-in-a-Box (annual)",
+   "price": "$79/mo",
+   "billing": "annual",
+   "included": "200 voice minutes / month; 100 chatbot convos \u00b7 400 SMS; 1,000 monthly overage credits + auto-reload",
+   "overage": "Voice (per minute) 25 credits; 1 credit = $0.01; Auto-reload: $10 for 1,000 credits",
+   "line": 30
+  },
+  {
+   "name": "Partner / Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "Custom",
+   "overage": "Voice (per minute) As low as 7 credits",
+   "line": 44
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Annual billing is listed as \"Annually Save 20%\" (line 24). The page says \"No contracts, no hidden fees\" (line 19) but does not mention a setup fee. Overage credits are 1 credit = $0.01 (line 175). Unused pool credits expire monthly, and purchased auto-reload credits never expire (lines 116, 120). Line 33 says trial usage and charges depend on the chosen plan or written offer. Line 422 says \"No credit card required\". Line 392 says there is no permanently free plan.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start 7-day free trial",
+  "line": 32
+ }
+}

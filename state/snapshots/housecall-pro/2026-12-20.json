@@ -1,0 +1,64 @@
+{
+ "vendor": "Housecall Pro (AI Team / CSR AI)",
+ "url": "https://www.housecallpro.com/pricing/",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/housecall-pro/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic (annual)",
+   "price": "$59 /mo",
+   "billing": "annual",
+   "included": "1 user included",
+   "overage": "",
+   "line": 323
+  },
+  {
+   "name": "Basic (monthly)",
+   "price": "$79 /mo",
+   "billing": "monthly",
+   "included": "1 user included",
+   "overage": "",
+   "line": 324
+  },
+  {
+   "name": "Essentials (annual)",
+   "price": "$149 /mo",
+   "billing": "annual",
+   "included": "5 users included",
+   "overage": "",
+   "line": 360
+  },
+  {
+   "name": "Essentials (monthly)",
+   "price": "$189 /mo",
+   "billing": "monthly",
+   "included": "5 users included",
+   "overage": "",
+   "line": 361
+  },
+  {
+   "name": "Max (annual)",
+   "price": "$299 /mo",
+   "billing": "annual",
+   "included": "8 users included",
+   "overage": "*$35/mo per additional user",
+   "line": 397
+  },
+  {
+   "name": "Max (monthly)",
+   "price": "$329 /mo",
+   "billing": "monthly",
+   "included": "8 users included",
+   "overage": "*$35/mo per additional user",
+   "line": 398
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "This snapshot lists no separate price for CSR AI / AI Team. CSR AI appears only as an add-on with no price (lines 436-437). \"AI team members to automate your work\" is listed as included in every plan (line 430). The page doesn't say which of each plan's two prices is annual and which is monthly. Annual vs. monthly is inferred from the \"Saving $X/mo\" lines next to the prices (lines 322, 359, 396) and the Annual/Monthly toggle (lines 307-308). Promo \"50% off for 3 months\": Basic $39.50 /mo (line 321), Essentials $94.50 /mo (line 358), Max $164.50 /mo (line 395). The page doesn't say which billing cycle the promo prices apply to. Placeholder prices \"$XX /mo\" appear on lines 325-326, 362-363 and 399-400. Max says \"Additional users available for an extra fee\" (line 407). All prices are in USD and exclude sales tax (line 199). Card processing rates are \"as low as 2.59%\" (line 426), and bank payments have a 1% fee (line 502). The FAQ says the trial gives full access to the MAX plan for 14 days (line 507). The page also mentions a $50 gift card for booking a demo (line 668).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Try 14 days free. No credit card required. Cancel anytime.",
+  "line": 139
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "vendor": "Retell AI",
+ "url": "https://www.retellai.com/pricing",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/retell/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay as you go",
+   "price": "$0.07-$0.44",
+   "billing": "per-minute",
+   "included": "20 Free Concurrent Calls",
+   "overage": "",
+   "line": 116
+  },
+  {
+   "name": "Enterprise Plan",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "High Cap on Concurrent Calls",
+   "overage": "",
+   "line": 129
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Pay as you go price unit on line 117: \"min for AI Voice Agents\". Enterprise line 130: \"for AI Voice Agents and AI Chat Agents\"; line 131 mentions volume discounts. Dedicated Implementation Support and Dedicated Stable Server are Enterprise add-ons (lines 134, 137). Stable Server is \"+$0.02/min\" (line 195). Line 515: chat agents start at \"$0.002 per message\". Line 519: no subscription or monthly minimum. Concurrency: first 20 free, then \"$8.00/month each\" (lines 448-449, 513). Line 513 says Enterprise custom concurrency starts \"at 50+ calls\". The component price table (lines 188-484) lists usage rates, e.g. Retell Voice Infra \"$0.055/min\" (line 192), Tell-1 \"$0.035/min\" (line 204), phone number \"$2.00/month\" (line 412), toll free number \"$5.00/month\" (line 414). The one-time fees on lines 475-480 are Twilio SMS registrations ($45.00, $4.00, $15.00). They are not general setup fees. Line 489 offers 20% off for 6 months to Claude Startups members. Inconsistencies on the page: (1) Line 494 says \"No platform fees\", but line 191 calls Retell Voice Infra \"The Retell platform fee for every voice call\" ($0.055/min). (2) Line 517 names \"GPT 6.2 Sol\" at $0.134/min, but that model is not in the LLM list. (3) The stated range tops out at $0.44/min, but the line 517 example for GPT Realtime 2.1 is $0.435/min.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Yes. New accounts get $10 in free credits at signup, with full platform access and no contract. Add a payment method when you are ready to keep calling, purchase phone numbers, or scale up.",
+  "line": 523
+ }
+}

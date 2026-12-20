@@ -1,0 +1,85 @@
+{
+ "vendor": "LEX Reception",
+ "url": "https://www.lexreception.com/plans",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/lex-reception/2026-12-20.txt",
+ "published": false,
+ "plans": [],
+ "dropped_untraced": [
+  {
+   "name": "Initio",
+   "price": "",
+   "billing": "monthly",
+   "included": "150 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Utilitas",
+   "price": "",
+   "billing": "monthly",
+   "included": "300 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Pactum",
+   "price": "",
+   "billing": "monthly",
+   "included": "500 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Amplio",
+   "price": "",
+   "billing": "monthly",
+   "included": "750 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Ordo",
+   "price": "",
+   "billing": "monthly",
+   "included": "950 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Validus",
+   "price": "",
+   "billing": "monthly",
+   "included": "1,250 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Magnus",
+   "price": "",
+   "billing": "monthly",
+   "included": "1,500 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Consilium",
+   "price": "",
+   "billing": "monthly",
+   "included": "2,000 minutes",
+   "overage": "",
+   "line": 0
+  },
+  {
+   "name": "Universum",
+   "price": "",
+   "billing": "monthly",
+   "included": "2,500 minutes",
+   "overage": "",
+   "line": 0
+  }
+ ],
+ "notes": "The snapshot shows no price for any plan, no per-minute overage rate, no setup fee and no free trial. Price and overage are left blank and line is 0 because no price appears on any line. Plan names and their included minutes are on these lines: Initio 13\u201314, Utilitas 18\u201320 ('Best value'), Pactum 24\u201325, Amplio 29\u201330, Ordo 34\u201335, Validus 39\u201340, Magnus 44\u201345, Consilium 49\u201350, Universum 54\u201355. Billing is monthly based on line 188 ('Plans are billed monthly'). The FAQ at line 186 says each plan shows its monthly price, any setup fee and its per-minute rate for additional minutes, but none of these appear in this snapshot. They may be loaded dynamically. Line 59: calls are rounded up and billed in 1-minute increments. Add-ons: call transcription is 'Only $30 per month' (line 141). International transfers use 'tiered, transparent pricing', with no amounts given (line 139). Spam screening: 'first 30 calls under 30 seconds each month are screened for free' (line 128). There is no charge to change plans (lines 179, 188).",
+ "setup_fee": null,
+ "free_trial": null
+}

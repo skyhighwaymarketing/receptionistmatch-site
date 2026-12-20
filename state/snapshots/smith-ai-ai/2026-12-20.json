@@ -1,0 +1,69 @@
+{
+ "vendor": "Smith.ai AI Receptionist",
+ "url": "https://smith.ai/pricing/ai-receptionist",
+ "checked": "2026-12-20",
+ "source": "state/snapshots/smith-ai-ai/2026-12-20.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic",
+   "price": "$50/mo",
+   "billing": "monthly",
+   "included": "25 calls/month",
+   "overage": "$3.00 extra per real call",
+   "line": 76
+  },
+  {
+   "name": "Pro (75 calls)",
+   "price": "$150/mo",
+   "billing": "monthly",
+   "included": "75 calls/month",
+   "overage": "$2.50 extra per real call",
+   "line": 77
+  },
+  {
+   "name": "Pro (150 calls)",
+   "price": "$270/mo",
+   "billing": "monthly",
+   "included": "150 calls/month",
+   "overage": "$2.30 extra per real call",
+   "line": 78
+  },
+  {
+   "name": "Pro (300 calls)",
+   "price": "$500/mo",
+   "billing": "monthly",
+   "included": "300 calls/month",
+   "overage": "$2.17 extra per real call",
+   "line": 79
+  },
+  {
+   "name": "Custom (300 calls)",
+   "price": "$500/mo",
+   "billing": "monthly",
+   "included": "300 calls/month",
+   "overage": "$2.17 extra per real call",
+   "line": 80
+  },
+  {
+   "name": "Custom (500 calls)",
+   "price": "$800/mo",
+   "billing": "monthly",
+   "included": "500 calls/month",
+   "overage": "$2.10 extra per real call",
+   "line": 81
+  },
+  {
+   "name": "Custom (1000+ calls)",
+   "price": "$1,000+",
+   "billing": "monthly",
+   "included": "1000+",
+   "overage": "Custom",
+   "line": 58
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "No free trial is mentioned. Basic offers a \"30-day money-back guarantee\" (line 23), which is not a trial. No setup fee is stated. \"Dedicated onboarding setup\" is a feature included on Pro \"from $270/month\" (lines 443, 510). Per real call rates: Basic $2.00, Pro $2.00/$1.80/$1.67, Custom $1.67/$1.60/Custom (lines 93-103). The 1000+ call Custom tier price is shown as \"$1,000+\" on line 58 and as \"Custom\" in the feature table (line 82). Month-to-month with no long-term contracts, and canceling requires 30 days' notice (line 210). Billing is per call, not per minute. Up to 10% of calls per billing cycle can be removed from the bill for spam, and calls from known spammers that are filtered out automatically do not count toward the quota (line 205). Plan changes take effect for billing the next month (line 213).",
+ "setup_fee": null,
+ "free_trial": null
+}
