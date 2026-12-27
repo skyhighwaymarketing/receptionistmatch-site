@@ -1,0 +1,48 @@
+{
+ "vendor": "Smith.ai",
+ "url": "https://smith.ai/pricing",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/smith-ai/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter",
+   "price": "$300 / month",
+   "billing": "monthly",
+   "included": "30 calls",
+   "overage": "$11.50/call over 30",
+   "line": 19
+  },
+  {
+   "name": "Basic",
+   "price": "$810 / month",
+   "billing": "monthly",
+   "included": "90 calls",
+   "overage": "$10.50/call over 90",
+   "line": 26
+  },
+  {
+   "name": "Pro",
+   "price": "$2,100 / month",
+   "billing": "monthly",
+   "included": "300 calls",
+   "overage": "$8.50/call over 300",
+   "line": 33
+  },
+  {
+   "name": "Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 39
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Plans shown are the Human-first (live receptionist) tier; AI-first and Hybrid tabs are listed (lines 11-12) but their prices are not in the snapshot. Enterprise: 'Ask about enterprise pricing' (line 40), 'Price adjusted based on your needs' (line 42). Free transfer destinations: Starter 1, Basic 2, Pro 10; additional transfer destinations $15.00 per month (line 138). No free trial stated; instead 'All plans include a 30-day money-back guarantee' (line 43), refund up to $1,000, overage excluded (line 181). FAQ text is inconsistent: says 30-day guarantee but also 'If you decide Smith.ai isn't for you in the first two weeks, we'll refund your initial plan' (line 179). 10% discount for subscribing for 12 months (line 198). Month-to-month, no long-term contracts (line 183). Spam not charged (line 50/188). Per-call add-ons e.g. Book appointments $1.50 (line 76), SMS/Slack notifications $0.50 (line 80), call recording & transcription $0.25 (line 96), Dedicated Spanish line $1.00 (line 100); additional CRM $0.50/call (line 57); per-month add-ons: Business caller ID $10.00 (line 134), inbound call tracking numbers $5.00 (line 142).",
+ "setup_fee": {
+  "text": "No setup fees",
+  "line": 47
+ },
+ "free_trial": null
+}

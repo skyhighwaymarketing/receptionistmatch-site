@@ -1,0 +1,83 @@
+{
+ "vendor": "VoiceNation",
+ "url": "https://www.voicenation.com/pricing/",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/voicenation/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "People Answering - 50 minutes",
+   "price": "$165/mo",
+   "billing": "monthly",
+   "included": "50 minutes",
+   "overage": "Extra minutes $2.85",
+   "line": 79
+  },
+  {
+   "name": "People Answering - 100 minutes",
+   "price": "$265/mo",
+   "billing": "monthly",
+   "included": "100 minutes",
+   "overage": "Extra minutes $2.65",
+   "line": 90
+  },
+  {
+   "name": "People Answering - 250 minutes (Most popular)",
+   "price": "$555/mo",
+   "billing": "monthly",
+   "included": "250 minutes",
+   "overage": "Extra minutes $2.39",
+   "line": 102
+  },
+  {
+   "name": "People Answering - 500 minutes",
+   "price": "$985/mo",
+   "billing": "monthly",
+   "included": "500 minutes",
+   "overage": "Extra minutes $2.09",
+   "line": 113
+  },
+  {
+   "name": "AI Answering - 50 calls",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "50 calls",
+   "overage": "Extra calls $2.39",
+   "line": 123
+  },
+  {
+   "name": "AI Answering - 100 calls (Most popular)",
+   "price": "$199/mo",
+   "billing": "monthly",
+   "included": "100 calls",
+   "overage": "Extra calls $2.19",
+   "line": 133
+  },
+  {
+   "name": "AI Answering - 250 calls",
+   "price": "$435/mo",
+   "billing": "monthly",
+   "included": "250 calls",
+   "overage": "Extra calls $1.89",
+   "line": 142
+  },
+  {
+   "name": "AI Answering - 500 calls",
+   "price": "$775/mo",
+   "billing": "monthly",
+   "included": "500 calls",
+   "overage": "Extra calls $1.69",
+   "line": 151
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page is branded Moneypenny, not VoiceNation. Every price has the label \"Original price:\" in front of it (e.g. line 78), but the page never shows a discounted or current price. Live plans are billed by the minute: talk time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds. Spam and silent calls count (line 192). AI plans are billed by the call. Line 194 gives this example: on the 50-call plan, 60 calls cost $122.90. Line 194 also says \"Any escalation charges in your bundle are extra\", and line 208 says escalation charges follow your chosen plan; no escalation rates are given. Line 221: if you use both, billing follows your agreed bundle. Line 219: from January 1, 2027, each subaccount costs $25 a month and each additional line costs $5 a month. Contract terms: no contract, cancel with 30 days' notice, downgrades take effect from the 1st of the month, and upgrades are charged the difference on the day you upgrade (lines 198, 217, 227). There is no charge for holidays or after-hours calls (line 219). HIPAA handling costs nothing extra on live plans, and the AI Receptionist isn't used for HIPAA calls (line 225). Larger programs get a custom quote (line 227).",
+ "setup_fee": {
+  "text": "No setup fees",
+  "line": 165
+ },
+ "free_trial": {
+  "text": "We don't offer free trials in the US. All plans are month-to-month with no contract, so you can cancel with 30 days' notice.",
+  "line": 229
+ }
+}

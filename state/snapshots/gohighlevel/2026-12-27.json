@@ -1,0 +1,88 @@
+{
+ "vendor": "GoHighLevel AI Employee",
+ "url": "https://www.gohighlevel.com/pricing",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/gohighlevel/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Starter (monthly)",
+   "price": "$97 /Month",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 44
+  },
+  {
+   "name": "Starter (annual)",
+   "price": "$970 /Year",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 45
+  },
+  {
+   "name": "Founder (monthly)",
+   "price": "$497 /Month",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 58
+  },
+  {
+   "name": "Founder (annual)",
+   "price": "$2970 /Year",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 59
+  },
+  {
+   "name": "Unlimited (monthly)",
+   "price": "$297 /Month",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 72
+  },
+  {
+   "name": "Unlimited (annual)",
+   "price": "$4970 /Year",
+   "billing": "annual",
+   "included": "",
+   "overage": "",
+   "line": 73
+  },
+  {
+   "name": "Enterprise plan",
+   "price": "Speak with Our Enterprise Team",
+   "billing": "unknown",
+   "included": "",
+   "overage": "",
+   "line": 82
+  },
+  {
+   "name": "AI Employee Growth Plan (add-on)",
+   "price": "$50/month per sub-account",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 121
+  },
+  {
+   "name": "AI Employee Unlimited Plan (add-on)",
+   "price": "$97/month per sub-account",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 123
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page names no minute or call allowances. Conversation AI, Voice AI, Reviews AI, Email + SMS and calling carry usage-based charges, but the page gives no rates (line 112 links out to them). The annual prices look odd as shown: Founder is $2970/Year (line 59) and Unlimited is $4970/Year (line 73), even though Founder costs more per month. They may be swapped on the page; they are recorded as shown. The FAQ calls the $497/mo plan 'Pro' (line 178), while the plan card says 'Founder'. The FAQ says Starter includes 3 Sub-Accounts and Unlimited includes unlimited Sub-Accounts (line 177). A promo banner reads '50% off for 3 months. Expires 12/27.' (line 31). Billing starts automatically when the trial ends unless canceled, and usage fees may apply during the trial (line 190). Contracts are month-to-month (line 169). Other add-ons are listed on lines 124-145, e.g. HIPAA compliance $297/month (line 131) and Premium support $500/month (line 137).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start with a FREE 14-day trial on any plan below!",
+  "line": 39
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "vendor": "Retell AI",
+ "url": "https://www.retellai.com/pricing",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/retell/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay as you go",
+   "price": "$0.07-$0.44",
+   "billing": "per-minute",
+   "included": "20 Free Concurrent Calls",
+   "overage": "Additional capacity is $8 per concurrent call per month (line 513)",
+   "line": 116
+  },
+  {
+   "name": "Enterprise Plan",
+   "price": "Custom Pricing",
+   "billing": "unknown",
+   "included": "High Cap on Concurrent Calls",
+   "overage": "",
+   "line": 129
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Pay as you go price is for AI Voice Agents, per minute (line 117: 'min for AI Voice Agents'). Chat agents start at $0.002 per message (line 515). Usage is built from component prices, e.g. Retell Voice Infra $0.055/min (line 192), Tell-1 LLM $0.035/min (line 204), Retell Platform Voices $0.015/min (line 356), US Twilio telephony $0.015/min (line 404). Optional monthly charges: Retell phone number $2.00/month (line 412), US toll free number $5.00/month (line 414). One-time Twilio SMS registration fees: $45.00, $4.00, and $15.00 (lines 476-480). These are not called setup fees, so setup_fee is left blank. No subscription or monthly minimum (line 519). Enterprise concurrency is custom, starting at 50+ calls (line 513). Inconsistencies on the page: (1) line 494 says 'No platform fees', but line 191 calls Retell Voice Infra 'The Retell platform fee'. (2) Line 517 names 'GPT 6.2 Sol' at $0.134/min, but that model is not in the LLM list. The 'Balanced' estimate on line 152 is also $0.134/min. (3) The calculator's 'Most powerful' option is $0.326/min (line 154), while the headline range goes up to $0.44, and line 517 gives $0.435/min for GPT Realtime 2.1. Claude Startups members get 20% off for 6 months (lines 489-490).",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Yes. New accounts get $10 in free credits at signup, with full platform access and no contract.",
+  "line": 523
+ }
+}

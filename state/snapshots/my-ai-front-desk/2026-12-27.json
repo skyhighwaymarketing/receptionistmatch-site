@@ -1,0 +1,40 @@
+{
+ "vendor": "My AI Front Desk",
+ "url": "https://www.myaifrontdesk.com/pricing",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/my-ai-front-desk/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Business-in-a-Box (monthly)",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "200 voice minutes / month",
+   "overage": "Voice 25 credits per minute (1 credit = $0.01); 1,000 monthly overage credits + auto-reload ($10 for 1,000 credits)",
+   "line": 28
+  },
+  {
+   "name": "Business-in-a-Box (annual)",
+   "price": "$79/mo billed annually",
+   "billing": "annual",
+   "included": "200 voice minutes / month",
+   "overage": "Voice 25 credits per minute (1 credit = $0.01); 1,000 monthly overage credits + auto-reload ($10 for 1,000 credits)",
+   "line": 30
+  },
+  {
+   "name": "Partner / Enterprise",
+   "price": "Custom",
+   "billing": "unknown",
+   "included": "Custom",
+   "overage": "Voice as low as 7 credits per minute; volume pricing",
+   "line": 44
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page doesn't mention a setup fee. Line 19 says \"No contracts, no hidden fees.\" Annual billing is labeled \"Save 20%\" (line 24). Line 33 says the trial's included usage and charges depend on your chosen plan or agreed written offer. Line 422 says \"No credit card required\". Line 392 says there's no permanently free plan. Overage rates for Business (lines 182-196): SMS 4 credits/message, chatbot 5 credits/conversation, form submission 4 credits/lead, web voicebot 25 credits/minute. Unused pool credits expire monthly. Purchased credits never expire. Line 186 says Business-in-a-Box covers 1\u201310 interactions/day, and line 41 says Partner/Enterprise is for 25+ interactions/day.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start 7-day free trial",
+  "line": 32
+ }
+}

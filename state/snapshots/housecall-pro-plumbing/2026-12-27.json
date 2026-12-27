@@ -1,0 +1,56 @@
+{
+ "vendor": "Housecall Pro for plumbers",
+ "url": "https://www.housecallpro.com/industries/plumbing-software/",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/housecall-pro-plumbing/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Basic",
+   "price": "$79 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 320
+  },
+  {
+   "name": "Essentials (Individual)",
+   "price": "$229 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 359
+  },
+  {
+   "name": "Essentials (Teams)",
+   "price": "$299 /mo",
+   "billing": "unknown",
+   "included": "5 users included",
+   "overage": "*$100/mo per additional user",
+   "line": 360
+  },
+  {
+   "name": "Max (Individual)",
+   "price": "$349 /mo",
+   "billing": "unknown",
+   "included": "1 user",
+   "overage": "",
+   "line": 401
+  },
+  {
+   "name": "Max (Teams)",
+   "price": "$649 /mo",
+   "billing": "unknown",
+   "included": "8 users included",
+   "overage": "*$75/mo per additional user",
+   "line": 402
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "The page has an Annual/Monthly billing toggle (\"Save with annual\", lines 299-302), but the snapshot shows only one set of prices and doesn't say which billing cycle they belong to, so billing is marked unknown. Teams vs. Individual mapping is inferred from the user counts: Essentials 1 user (line 365) and 5 users included (line 366); Max 1 user (line 407) and 8 users included (line 408). Basic shows only \"1 user\" (line 326) and the same $79 price in every column. Limited-time promo: \"50% off 3 months + free coaching\" (line 4). Promo prices are listed as \"50% off for 3 months\": Basic $39.50 /mo (line 317), Essentials $114.50 /mo (line 356) and $149.50 /mo (line 358), Max $174.50 /mo (line 398) and $324.50 /mo (line 400). The 14-day free trial is also mentioned on line 458. \"No credit card required.\" (line 138). The Max plan buttons say \"Book Demo\" instead of \"Get Started\". Line 368 also says \"Additional users available for an extra fee\". No setup fee is mentioned. Call answering and CSR AI are listed as products, but the page gives no per-minute or usage prices for them.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "Start a 14-day free trial.",
+  "line": 481
+ }
+}

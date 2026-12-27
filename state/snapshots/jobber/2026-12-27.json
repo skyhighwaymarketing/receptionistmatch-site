@@ -1,0 +1,24 @@
+{
+ "vendor": "Jobber (AI Receptionist add-on)",
+ "url": "https://www.getjobber.com/pricing/",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/jobber/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Receptionist (add-on)",
+   "price": "$99/mo",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 423
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Receptionist is an add-on available on Core, Connect, and Grow (lines 167-171) and is charged on top of a base Jobber plan. The page does not say how many minutes or calls are included and gives no overage rate for Receptionist. Add-ons are billed monthly at their regular monthly price even if the base plan is paid annually, and can be cancelled at any time (line 469). The free trial excludes paid add-ons, so Receptionist is not part of the trial (line 466). Base plan prices shown with Annual applied (line 81): Core $49/mo list, $22/mo promo for 12 months, then $29/mo billed annually (lines 118, 120, 123). Connect $139/mo list, $75/mo promo, then $99/mo (lines 102, 104, 107). Grow $199/mo list, $112/mo promo, then $149/mo (lines 85, 87, 90). Plus starts at $399/month with annual billing (line 442). Each additional user costs $29/mo (line 446). Promo is for new customers only and ends December 31, 2026 (line 134). All prices are in USD and exclude sales tax (line 133). No setup fee is mentioned. White glove onboarding is listed with '$599 Value' only for the first plan column (line 389), not as a fee.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "For 14 days you get full access to all of Jobber's features on the Plus plan, with the exception of paid add-ons\u2014no credit card required.",
+  "line": 466
+ }
+}

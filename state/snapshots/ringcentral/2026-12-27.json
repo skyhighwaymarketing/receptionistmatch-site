@@ -1,0 +1,24 @@
+{
+ "vendor": "RingCentral AI Receptionist",
+ "url": "https://www.ringcentral.com/ai-receptionist.html",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/ringcentral/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "AI Receptionist monthly license (page gives no plan names)",
+   "price": "$39 to $49 monthly license",
+   "billing": "monthly",
+   "included": "",
+   "overage": "",
+   "line": 251
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Line 16 says 'Plans start at $39/month.' The page names no individual plans and gives no included minutes/calls or overage rates. Line 251: available standalone or as an add-on in the U.S. and Canada, and as an add-on in the U.K., Australia, and EU. It doesn't say whether the trial is free or how long it lasts. Line 252 links to a separate plans and pricing page, which wasn't in this snapshot.",
+ "setup_fee": null,
+ "free_trial": {
+  "text": "You can start with a trial",
+  "line": 251
+ }
+}

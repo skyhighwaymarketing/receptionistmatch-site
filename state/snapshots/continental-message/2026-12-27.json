@@ -1,0 +1,56 @@
+{
+ "vendor": "Continental Message Solution",
+ "url": "https://www.continentalmessage.com/pricing/",
+ "checked": "2026-12-27",
+ "source": "state/snapshots/continental-message/2026-12-27.txt",
+ "published": true,
+ "plans": [
+  {
+   "name": "Pay As You Go",
+   "price": "$50 /28-day",
+   "billing": "unknown",
+   "included": "No included minutes",
+   "overage": "",
+   "line": 65
+  },
+  {
+   "name": "Starter Plan",
+   "price": "$150 /28-day",
+   "billing": "unknown",
+   "included": "100 minutes included",
+   "overage": "",
+   "line": 70
+  },
+  {
+   "name": "Small Biz Plan",
+   "price": "$300 /28-day",
+   "billing": "unknown",
+   "included": "250 minutes included",
+   "overage": "",
+   "line": 75
+  },
+  {
+   "name": "Standard Plan",
+   "price": "$575 /28-day",
+   "billing": "unknown",
+   "included": "500 minutes included",
+   "overage": "",
+   "line": 80
+  },
+  {
+   "name": "Custom Program",
+   "price": "Personalized Quote",
+   "billing": "unknown",
+   "included": "For 1,000+ minute plans and multi-location accounts",
+   "overage": "",
+   "line": 85
+  }
+ ],
+ "dropped_untraced": [],
+ "notes": "Prices are listed per 28-day period (\"/28-day\"), not per calendar month. None of the billing options fit that, so billing is set to 'unknown'. Line 60 says \"Plans start as low as $50/month\", and line 132 says plans are \"month-to-month, with a 28-day cancellation policy\". Overage (line 128): \"You're simply billed at your plan's Additional Minute rate, with no penalty and no interruption. Ask your rep for the exact rate on your plan.\" No per-minute overage rate is published, so overage is left blank for every plan. Line 87 says every plan and price can be customised and negotiated. The Standard Plan is labeled \"Most Common\" (line 77). The Enterprise/Custom Program has no published price. Line 102 says \"Zero hidden platform fees\". The page does not mention a free trial.",
+ "setup_fee": {
+  "text": "Setup fees vary depending on account complexity. Your rep will walk you through this when you get your quote.",
+  "line": 124
+ },
+ "free_trial": null
+}
